@@ -1,3 +1,9 @@
+<script setup lang="ts">
+import CountryInfo from "@/components/explore/CountryInfo.vue";
+</script>
+
 <template>
-    <h1>EXPLORE 1</h1>
+    <div class="contents">
+        <CountryInfo />
+    </div>
 </template>

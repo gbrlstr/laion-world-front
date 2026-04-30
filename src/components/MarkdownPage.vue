@@ -20,6 +20,8 @@ marked.setOptions({ gfm: true, breaks: true });
 onMounted(async () => {
     try {
         const { data } = await window.axios.get(`/api/page/${props.slug}`);
+        console.log("DATA TESTE", data);
+
         if (typeof data === "string") {
             html.value = data ? marked.parse(data) : "";
         } else {

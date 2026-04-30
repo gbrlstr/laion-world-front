@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import { useGlobalStore } from '@/stores/global'
 
-import App from '@/App.vue'
+
 
 /* Pages */
 import Explore from '@/pages/Explore.vue'
@@ -9,7 +9,7 @@ import Explore from '@/pages/Explore.vue'
 const routes = [
   {
     path: "/",
-    component: App,
+    component: () => import('@/App.vue'),
     children: [
       { path: "", name: "landing", component: { render: () => null } },
       { path: "explore", name: "explore", component: Explore },

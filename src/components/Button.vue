@@ -11,12 +11,13 @@ const props = defineProps({
 </script>
 
 <template>
-    <router-link v-if="to" class="button group" :disabled :to>
+    <router-link v-if="to" class="button group" :disabled :to v-bind="$attrs">
         <slot />
     </router-link>
     <component
         v-else
         :is="href ? 'a' : 'button'"
+        v-bind="$attrs"
         :class="[
             'body-md flex min-h-12 items-center justify-center gap-2 px-6 font-extrabold uppercase transition-colors',
             variant === 'secondary'

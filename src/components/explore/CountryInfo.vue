@@ -2,18 +2,17 @@
 import { ref, computed, watch, nextTick } from "vue";
 import { useMediaQuery } from "@vueuse/core";
 import { gsap } from "gsap";
-import { useGlobalStore } from "@stores/global";
-import { useGlobeStore } from "@stores/globe";
-import { useDataStore } from "@stores/data";
-import { useExpediaStore } from "@stores/expedia";
+import { useGlobalStore } from "@/stores/global";
+import { useGlobeStore } from "@/stores/globe";
+import { useDataStore } from "@/stores/data";
+import { useExpediaStore } from "@/stores/expedia";
 
-import IconX from "@components/icons/X.vue";
-import IconCalendar from "@components/icons/Calendar.vue";
-import IconPin from "@components/icons/Pin.vue";
-import Button from "@components/Button.vue";
-import IconArrowUpRight from "@components/icons/ArrowUpRight.vue";
-import IconExpediaMark from "@components/icons/ExpediaMark.vue";
-import IconEye from "@components/icons/Eye.vue";
+import IconX from "@/components/icons/X.vue";
+import IconPin from "@/components/icons/Pin.vue";
+import Button from "@/components/Button.vue";
+import IconArrowUpRight from "@/components/icons/ArrowUpRight.vue";
+import IconExpediaMark from "@/components/icons/ExpediaMark.vue";
+import IconEye from "@/components/icons/Eye.vue";
 import { Swiper, SwiperSlide } from "swiper/vue";
 import "swiper/css";
 
@@ -181,57 +180,37 @@ function trackFlight() {
 
 <template>
     <Transition name="panel" appear>
-        <div
-            v-if="globalStore.panelActive('countryInfo')"
-            ref="rootEl"
-            class="country-info bg-marine-800 border-marine-500 flex flex-col border-b"
-            :class="mode"
-        >
+        <div v-if="globalStore.panelActive('countryInfo')" ref="rootEl"
+            class="country-info bg-marine-800 border-marine-500 flex flex-col border-b" :class="mode">
             <div class="flex min-h-0 flex-1 flex-col overflow-y-auto">
-                <div
-                    class="relative flex shrink-0 flex-col gap-2 p-6 max-lg:pt-6"
-                >
+                <div class="relative flex shrink-0 flex-col gap-2 p-6 max-lg:pt-6">
                     <div class="flex items-start justify-between">
                         <div class="flex flex-col gap-0.5 lg:gap-2">
                             <div class="flex items-center gap-2">
                                 <p class="h8 font-bold uppercase">
                                     {{ continentLabel }}
                                 </p>
-                                <template
-                                    v-if="
-                                        showDetails && activeCity?.countryName
-                                    "
-                                >
-                                    <svg
-                                        class="size-4 text-yellow-400"
-                                        viewBox="0 0 16 16"
-                                        fill="none"
-                                        xmlns="http://www.w3.org/2000/svg"
-                                    >
-                                        <path
-                                            d="M6 4L10 8L6 12"
-                                            stroke="currentColor"
-                                            stroke-width="2"
-                                            stroke-linecap="round"
-                                            stroke-linejoin="round"
-                                        />
+                                <template v-if="
+                                    showDetails && activeCity?.countryName
+                                ">
+                                    <svg class="size-4 text-yellow-400" viewBox="0 0 16 16" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
                                     </svg>
                                     <p class="h8 font-bold uppercase">
                                         {{ activeCity.countryName }}
                                     </p>
                                 </template>
                             </div>
-                            <div
-                                class="country-name lg:h3 h4 leading-none font-extrabold text-yellow-400 uppercase"
-                            >
+                            <div class="country-name lg:h3 h4 leading-none font-extrabold text-yellow-400 uppercase">
                                 {{ activeCountry }}
                             </div>
                         </div>
                         <div class="size-8 shrink-0" v-if="showDetails">
                             <button
                                 class="text-marine-800 border-marine-600 flex size-full items-center justify-center rounded-sm border-2 bg-yellow-400 shadow-[0_4px_0_0_var(--color-marine-600)]"
-                                @click="close"
-                            >
+                                @click="close">
                                 <span class="sr-only">Close</span>
                                 <IconX class="size-3.5" />
                             </button>
@@ -239,72 +218,49 @@ function trackFlight() {
                     </div>
                 </div>
 
-                <div
-                    class="border-marine-400 hidden border-b max-lg:flex max-lg:px-4"
-                    v-if="showDetails"
-                >
-                    <button
-                        v-for="tab in [
-                            { id: 'info', label: 'Info' },
-                            ...(clips.length > 0
-                                ? [
-                                      {
-                                          id: 'clips',
-                                          label: `Clips (${clips.length})`,
-                                      },
-                                  ]
-                                : []),
-                            ...(activities.length > 0
-                                ? [{ id: 'speed', label: 'Activities' }]
-                                : []),
-                        ]"
-                        :key="tab.id"
-                        :class="[
-                            'body-sm flex h-10 flex-1 items-center justify-center border-b-2 px-2 py-4 font-medium uppercase transition-colors lg:px-6',
-                            activeTab === tab.id
-                                ? 'border-yellow-400 text-yellow-400'
-                                : 'faded-text border-transparent',
-                        ]"
-                        @click="activeTab = tab.id"
-                    >
+                <div class="border-marine-400 hidden border-b max-lg:flex max-lg:px-4" v-if="showDetails">
+                    <button v-for="tab in [
+                        { id: 'info', label: 'Info' },
+                        ...(clips.length > 0
+                            ? [
+                                {
+                                    id: 'clips',
+                                    label: `Clips (${clips.length})`,
+                                },
+                            ]
+                            : []),
+                        ...(activities.length > 0
+                            ? [{ id: 'speed', label: 'Activities' }]
+                            : []),
+                    ]" :key="tab.id" :class="[
+                        'body-sm flex h-10 flex-1 items-center justify-center border-b-2 px-2 py-4 font-medium uppercase transition-colors lg:px-6',
+                        activeTab === tab.id
+                            ? 'border-yellow-400 text-yellow-400'
+                            : 'faded-text border-transparent',
+                    ]" @click="activeTab = tab.id">
                         {{ tab.label }}
                     </button>
                 </div>
 
                 <!-- Summary block: description + stats (visible on hover & details) -->
-                <div
-                    v-if="!showDetails || !isMobile || activeTab === 'info'"
-                    class="flex shrink-0 flex-col gap-6 px-6 pb-4"
-                >
+                <div v-if="!showDetails || !isMobile || activeTab === 'info'"
+                    class="flex shrink-0 flex-col gap-6 px-6 pb-4">
                     <!-- Country description (hover/summary) -->
-                    <p
-                        v-if="!showDetails && activeCountryData?.description"
-                        class="body-sm max-lg:pt-4"
-                    >
+                    <p v-if="!showDetails && activeCountryData?.description" class="body-sm max-lg:pt-4">
                         {{ activeCountryData.description }}
                     </p>
                     <!-- City description (details) -->
-                    <p
-                        v-if="showDetails && activeCity?.description"
-                        class="body-sm max-lg:pt-4"
-                    >
+                    <p v-if="showDetails && activeCity?.description" class="body-sm max-lg:pt-4">
                         {{ activeCity.description }}
                     </p>
-                    <div
-                        v-if="!showDetails && activeCity"
-                        class="grid w-full grid-cols-2 gap-3"
-                    >
+                    <div v-if="!showDetails && activeCity" class="grid w-full grid-cols-2 gap-3">
                         <div v-if="placesVisited > 0">
                             <IconPin class="mb-3 size-4 text-yellow-400" />
                             <div class="flex flex-col gap-1.5">
-                                <p
-                                    class="body-sm leading-none font-bold uppercase"
-                                >
+                                <p class="body-sm leading-none font-bold uppercase">
                                     Places visited
                                 </p>
-                                <p
-                                    class="body-md leading-none font-bold text-yellow-400 uppercase"
-                                >
+                                <p class="body-md leading-none font-bold text-yellow-400 uppercase">
                                     {{ placesVisited }}
                                     {{
                                         placesVisited === 1 ? "place" : "places"
@@ -315,50 +271,25 @@ function trackFlight() {
                     </div>
                 </div>
 
-                <div
-                    v-if="showDetails"
-                    class="country-info__content px-6 pt-4 pb-0 lg:pb-6"
-                >
+                <div v-if="showDetails" class="country-info__content px-6 pt-4 pb-0 lg:pb-6">
                     <!-- Info tab (mobile) / full content (desktop) -->
-                    <div
-                        v-show="!isMobile || activeTab === 'info'"
-                        class="flex flex-col gap-10"
-                    >
+                    <div v-show="!isMobile || activeTab === 'info'" class="flex flex-col gap-10">
                         <!-- Hotel booking card: shown on both desktop and mobile info tab -->
-                        <div
-                            v-if="showDetails && activeCity?.guide_url"
-                            data-reveal
-                            class="flex flex-col gap-3"
-                        >
-                            <p
-                                class="body-sm faded-text leading-none font-bold uppercase"
-                            >
+                        <div v-if="showDetails && activeCity?.guide_url" data-reveal class="flex flex-col gap-3">
+                            <p class="body-sm faded-text leading-none font-bold uppercase">
                                 Stay like Speed
                             </p>
-                            <a
-                                :href="expediaStore.href(activeCity.guide_url)"
-                                target="_blank"
-                                class="flex w-full items-center overflow-clip"
-                                @click="trackHotel"
-                            >
-                                <img
-                                    v-if="activeCity.guide_image"
-                                    :src="activeCity.guide_image"
-                                    :alt="activeCountry"
-                                    class="bg-marine-400 size-16 shrink-0 object-cover"
-                                />
+                            <a :href="expediaStore.href(activeCity.guide_url)" target="_blank"
+                                class="flex w-full items-center overflow-clip" @click="trackHotel">
+                                <img v-if="activeCity.guide_image" :src="activeCity.guide_image" :alt="activeCountry"
+                                    class="bg-marine-400 size-16 shrink-0 object-cover" />
                                 <div
-                                    class="-hotel-card bg-marine-600 flex grow flex-col justify-center gap-2 px-6 py-4"
-                                >
-                                    <p
-                                        class="h8 leading-none font-extrabold text-yellow-400 uppercase"
-                                    >
+                                    class="-hotel-card bg-marine-600 flex grow flex-col justify-center gap-2 px-6 py-4">
+                                    <p class="h8 leading-none font-extrabold text-yellow-400 uppercase">
                                         Book hotels in
                                         {{ activeCountry }}
                                     </p>
-                                    <p
-                                        class="body-xs faded-text leading-none font-bold uppercase"
-                                    >
+                                    <p class="body-xs faded-text leading-none font-bold uppercase">
                                         Explore stays on Expedia
                                     </p>
                                 </div>
@@ -366,54 +297,32 @@ function trackFlight() {
                         </div>
 
                         <!-- Desktop also shows the Speed sections below; mobile splits them into tabs -->
-                        <template
-                            v-if="
-                                showDetails &&
-                                !isMobile &&
-                                activities.length > 0
-                            "
-                        >
+                        <template v-if="
+                            showDetails &&
+                            !isMobile &&
+                            activities.length > 0
+                        ">
                             <div data-reveal class="flex flex-col gap-3">
-                                <p
-                                    class="body-sm faded-text leading-none font-bold uppercase"
-                                >
+                                <p class="body-sm faded-text leading-none font-bold uppercase">
                                     Activities
                                 </p>
                                 <ul class="flex w-full flex-col gap-1">
-                                    <li
-                                        v-for="activity in activities"
-                                        :key="activity.id"
-                                        data-reveal
-                                    >
-                                        <a
-                                            :href="
-                                                expediaStore.href(
-                                                    activity.guide_url,
-                                                )
-                                            "
-                                            target="_blank"
-                                            class="flex w-full items-center overflow-clip"
-                                            @click="
+                                    <li v-for="activity in activities" :key="activity.id" data-reveal>
+                                        <a :href="expediaStore.href(
+                                            activity.guide_url,
+                                        )
+                                            " target="_blank" class="flex w-full items-center overflow-clip" @click="
                                                 trackActivity(activity.name)
-                                            "
-                                        >
-                                            <img
-                                                :src="activity.guide_image"
-                                                class="size-16 shrink-0 object-cover"
-                                                :alt="activity.name"
-                                            />
-                                            <div
-                                                class="flex grow flex-col gap-2 p-2"
-                                            >
-                                                <p
-                                                    class="body-md leading-none font-bold uppercase"
-                                                >
+                                                ">
+                                            <img :src="activity.guide_image" class="size-16 shrink-0 object-cover"
+                                                :alt="activity.name" />
+                                            <div class="flex grow flex-col gap-2 p-2">
+                                                <p class="body-md leading-none font-bold uppercase">
                                                     {{ activity.name }}
                                                 </p>
                                             </div>
                                             <IconExpediaMark
-                                                class="size-6 shrink-0 shadow-[0_10px_0_0_rgba(0,0,0,0.15)]"
-                                            />
+                                                class="size-6 shrink-0 shadow-[0_10px_0_0_rgba(0,0,0,0.15)]" />
                                         </a>
                                     </li>
                                 </ul>
@@ -422,44 +331,21 @@ function trackFlight() {
                     </div>
 
                     <!-- Clips tab (mobile only) -->
-                    <div
-                        v-if="isMobile && activeTab === 'clips' && showDetails"
-                        data-reveal
-                        class="-mx-6"
-                    >
-                        <Swiper
-                            :slides-per-view="1.2"
-                            :space-between="12"
-                            :slides-offset-before="24"
-                            :slides-offset-after="24"
-                        >
+                    <div v-if="isMobile && activeTab === 'clips' && showDetails" data-reveal class="-mx-6">
+                        <Swiper :slides-per-view="1.2" :space-between="12" :slides-offset-before="24"
+                            :slides-offset-after="24">
                             <SwiperSlide v-for="(clip, i) in clips" :key="i">
-                                <button
-                                    type="button"
-                                    class="flex w-full cursor-pointer flex-col text-left"
-                                    @click="openClip(clip)"
-                                >
-                                    <img
-                                        :src="clip.poster"
-                                        :alt="clip.title"
-                                        class="bg-marine-400 aspect-video w-full object-cover"
-                                    />
-                                    <div
-                                        class="bg-marine-600 flex flex-col gap-2 p-3"
-                                    >
-                                        <p
-                                            class="body-md leading-none font-bold uppercase"
-                                        >
+                                <button type="button" class="flex w-full cursor-pointer flex-col text-left"
+                                    @click="openClip(clip)">
+                                    <img :src="clip.poster" :alt="clip.title"
+                                        class="bg-marine-400 aspect-video w-full object-cover" />
+                                    <div class="bg-marine-600 flex flex-col gap-2 p-3">
+                                        <p class="body-md leading-none font-bold uppercase">
                                             {{ clip.title }}
                                         </p>
-                                        <div
-                                            v-if="clip.views"
-                                            class="flex items-center gap-1"
-                                        >
+                                        <div v-if="clip.views" class="flex items-center gap-1">
                                             <IconEye class="size-3" />
-                                            <p
-                                                class="body-sm leading-none font-bold uppercase"
-                                            >
+                                            <p class="body-sm leading-none font-bold uppercase">
                                                 {{ clip.views }} Views
                                             </p>
                                         </div>
@@ -470,53 +356,26 @@ function trackFlight() {
                     </div>
 
                     <!-- What Speed did tab (mobile only) -->
-                    <div
-                        v-if="isMobile && activeTab === 'speed' && showDetails"
-                        class="flex flex-col gap-10"
-                    >
-                        <div
-                            v-if="activities.length > 0"
-                            data-reveal
-                            class="flex flex-col gap-3"
-                        >
-                            <p
-                                class="body-sm faded-text leading-none font-bold uppercase"
-                            >
+                    <div v-if="isMobile && activeTab === 'speed' && showDetails" class="flex flex-col gap-10">
+                        <div v-if="activities.length > 0" data-reveal class="flex flex-col gap-3">
+                            <p class="body-sm faded-text leading-none font-bold uppercase">
                                 Speed inspired activities
                             </p>
                             <ul class="flex w-full flex-col gap-1">
-                                <li
-                                    v-for="activity in activities"
-                                    :key="activity.id"
-                                    data-reveal
-                                >
-                                    <a
-                                        :href="
-                                            expediaStore.href(
-                                                activity.guide_url,
-                                            )
-                                        "
-                                        target="_blank"
-                                        class="flex w-full items-center overflow-clip"
-                                        @click="trackActivity(activity.name)"
-                                    >
-                                        <img
-                                            :src="activity.guide_image"
-                                            class="size-16 shrink-0 object-cover"
-                                            :alt="activity.name"
-                                        />
-                                        <div
-                                            class="flex grow flex-col gap-2 p-2"
-                                        >
-                                            <p
-                                                class="body-md leading-none font-bold uppercase"
-                                            >
+                                <li v-for="activity in activities" :key="activity.id" data-reveal>
+                                    <a :href="expediaStore.href(
+                                        activity.guide_url,
+                                    )
+                                        " target="_blank" class="flex w-full items-center overflow-clip"
+                                        @click="trackActivity(activity.name)">
+                                        <img :src="activity.guide_image" class="size-16 shrink-0 object-cover"
+                                            :alt="activity.name" />
+                                        <div class="flex grow flex-col gap-2 p-2">
+                                            <p class="body-md leading-none font-bold uppercase">
                                                 {{ activity.name }}
                                             </p>
                                         </div>
-                                        <IconExpediaMark
-                                            class="size-6 shrink-0 shadow-[0_10px_0_0_rgba(0,0,0,0.15)]"
-                                        />
+                                        <IconExpediaMark class="size-6 shrink-0 shadow-[0_10px_0_0_rgba(0,0,0,0.15)]" />
                                     </a>
                                 </li>
                             </ul>
@@ -525,22 +384,12 @@ function trackFlight() {
                 </div>
             </div>
 
-            <div
-                v-if="showDetails && activeCity?.flight_url"
-                data-reveal
-                data-reveal-persistent
-                class="country-info__cta shrink-0 pt-4 max-lg:px-0 max-lg:pb-0 lg:p-6 lg:pt-4"
-            >
-                <Button
-                    :href="expediaStore.href(activeCity?.flight_url)"
-                    className="justify-between! px-4! w-full!"
-                    target="_blank"
-                    @click="trackFlight"
-                >
+            <div v-if="showDetails && activeCity?.flight_url" data-reveal data-reveal-persistent
+                class="country-info__cta shrink-0 pt-4 max-lg:px-0 max-lg:pb-0 lg:p-6 lg:pt-4">
+                <Button :href="expediaStore.href(activeCity?.flight_url)" className="justify-between! px-4! w-full!"
+                    target="_blank" @click="trackFlight">
                     <span>Book a flight on Expedia</span>
-                    <div
-                        class="bg-marine-600 flex size-8 items-center justify-center rounded-md text-yellow-400"
-                    >
+                    <div class="bg-marine-600 flex size-8 items-center justify-center rounded-md text-yellow-400">
                         <IconArrowUpRight class="size-5" />
                     </div>
                 </Button>
@@ -565,6 +414,7 @@ function trackFlight() {
 }
 
 @media (max-width: 1024px) {
+
     .country-info,
     .country-info.summary,
     .country-info.details {
@@ -584,12 +434,10 @@ function trackFlight() {
 }
 
 .-hotel-card {
-    background-image: repeating-linear-gradient(
-        135deg,
-        transparent 0,
-        transparent 5px,
-        var(--color-marine-700) 5px,
-        var(--color-marine-700) 6px
-    );
+    background-image: repeating-linear-gradient(135deg,
+            transparent 0,
+            transparent 5px,
+            var(--color-marine-700) 5px,
+            var(--color-marine-700) 6px);
 }
 </style>

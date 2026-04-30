@@ -1,4 +1,5 @@
 import { defineStore } from "pinia";
+import toursData from "../assets/data/tours.json";
 
 export const useTourStore = defineStore("tour", {
     state: () => {
@@ -14,14 +15,8 @@ export const useTourStore = defineStore("tour", {
             this.getTours();
         },
         getTours() {
-            return axios
-                .get("/api/tours")
-                .then((tours) => {
-                    this.tours = tours.data;
-                })
-                .catch((error) => {
-                    console.error(error);
-                });
+            this.tours = toursData;
+            return Promise.resolve(this.toursData);
         },
     },
 });

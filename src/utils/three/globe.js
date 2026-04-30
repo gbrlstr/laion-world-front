@@ -48,6 +48,8 @@ import {
     HEATMAP_PAINT_STRENGTH,
 } from "./config";
 
+import worlddData from "@/assets/data/world-main.json"
+
 function lerpToward(current, target, speed, delta, threshold = 0.001) {
     const diff = target - current;
     if (Math.abs(diff) <= threshold) return target;
@@ -274,16 +276,13 @@ export default class ThreeGlobe {
 
     async fetchGeodata() {
         try {
-            const response = await fetch(
-                "~assets/threejs/data/world.json",
-            );
-            const data = await response.json();
+            const data = worlddData
 
             const countriesMap = new Map();
             const features = [];
             const usStateCoords = [];
 
-            for (const feature of data.features) {
+            for (const feature of data) {
                 const code = feature.properties?.code;
                 if (!code) continue;
 
@@ -349,19 +348,19 @@ export default class ThreeGlobe {
     async fetchTextures() {
         try {
             const colorMap = await this.textureLoader.loadAsync(
-                "~assets/threejs/textures/color_map.webp",
+                new URL("@/assets/threejs/textures/color_map.webp", import.meta.url).href,
             );
             const seaMap = await this.textureLoader.loadAsync(
-                "~assets/threejs/textures/sea_map.webp",
+                new URL("@/assets/threejs/textures/sea_map.webp", import.meta.url).href,
             );
             const specularMap = await this.textureLoader.loadAsync(
-                "~assets/threejs/textures/specular_map.webp",
+                new URL("@/assets/threejs/textures/specular_map.webp", import.meta.url).href,
             );
             const bumpMap = await this.textureLoader.loadAsync(
-                "~assets/threejs/textures/bump_map.webp",
+                new URL("@/assets/threejs/textures/bump_map.webp", import.meta.url).href,
             );
             const normalMap = await this.textureLoader.loadAsync(
-                "~assets/threejs/textures/normal_map.webp",
+                new URL("@/assets/threejs/textures/normal_map.webp", import.meta.url).href,
             );
 
             for (const tex of [
