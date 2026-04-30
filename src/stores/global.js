@@ -1,5 +1,4 @@
 import { defineStore } from "pinia";
-import router from "@/router";
 import { useAchievementsStore } from "@/stores/achievements";
 import { LAUNCH_AT } from "@/utils/launch";
 
@@ -36,8 +35,8 @@ export const useGlobalStore = defineStore("global", {
         isPlaying: (state) => state.mode === "playing",
         isLanding: (state) => state.mode === "landing",
 
-        activePage: () => {
-            const name = router.currentRoute.value.name;
+        activePage() {
+            const name = this.router?.currentRoute?.value?.name;
             return !name || name === "landing" ? "explore" : name;
         },
 
@@ -52,7 +51,7 @@ export const useGlobalStore = defineStore("global", {
 
     actions: {
         setPage(page) {
-            router.push({ name: page });
+            this.router.push({ name: page });
         },
 
         toggleMobile(delta) {
@@ -97,7 +96,7 @@ export const useGlobalStore = defineStore("global", {
 
         startPlaying() {
             this.mode = "playing";
-            router.push({ name: "explore" });
+            this.router.push({ name: "explore" });
             useAchievementsStore().onEnterApp();
         },
 
@@ -107,7 +106,7 @@ export const useGlobalStore = defineStore("global", {
 
         exitToLanding() {
             this.mode = "landing";
-            router.push({ name: "landing" });
+            this.router.push({ name: "landing" });
         },
 
         toggleSound() {

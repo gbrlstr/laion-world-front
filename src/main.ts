@@ -10,6 +10,9 @@ import { useWorldStore } from '@/stores/world';
 import { useTourStore } from '@/stores/tour';
 
 const pinia = createPinia();
+pinia.use(({ store }) => {
+  store.router = router;
+});
 const app = createApp({ render: () => h(RouterView) }).use(router).use(pinia);
 
 const world = useWorldStore();

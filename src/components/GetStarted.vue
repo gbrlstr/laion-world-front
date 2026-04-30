@@ -46,10 +46,9 @@ const GET_STARTED_PAGES = ["explore", "achievements", "settings"];
                     iShowSpeed. All rights reserved.
                 </p>
                 <div class="flex flex-wrap gap-3">
-                    <router-link :to="{ name: 'about' }"
-                        class="faded-text uppercase underline transition-opacity hover:opacity-100">
+                    <span class="faded-text uppercase underline transition-opacity hover:opacity-100 cursor-pointer">
                         About
-                    </router-link>
+                    </span>
                     <a href="https://www.expedia.com/lp/b/terms-of-service" target="_blank"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
                         Terms and Conditions
