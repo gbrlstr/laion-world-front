@@ -19,7 +19,7 @@ const TRAIL_DURATION = 250;
 const globalStore = useGlobalStore();
 const triviaStore = useTriviaStore();
 
-const grid = ref(null);
+const grid: any = ref(null);
 const cols = ref(1);
 const rows = ref(1);
 const cell_count = computed(() => cols.value * rows.value);
@@ -63,7 +63,7 @@ function randomizeStripedCells() {
 const trailCells = ref(new Set());
 const trailTimers = new Map();
 
-function addTrailCell(index) {
+function addTrailCell(index: number) {
   clearTimeout(trailTimers.get(index));
 
   const next = new Set(trailCells.value);
@@ -81,7 +81,7 @@ function addTrailCell(index) {
   );
 }
 
-function handleMouseMove(event) {
+function handleMouseMove(event: MouseEvent) {
   if (!grid.value) return;
 
   const rect = grid.value.getBoundingClientRect();
@@ -97,9 +97,9 @@ function handleMouseMove(event) {
   addTrailCell(row * cols.value + col + 1);
 }
 
-let stripeInterval = null;
+let stripeInterval: ReturnType<typeof setInterval> | null = null;
 
-const cloudsLayer = ref(null);
+const cloudsLayer: any = ref(null);
 
 const CLOUD_EXIT = [
   { x: 700, y: -700 },
@@ -107,18 +107,18 @@ const CLOUD_EXIT = [
   { x: -800, y: 600 },
 ];
 
-function setCloudsState(landing, animated = true) {
+function setCloudsState(landing: boolean, animated: boolean = true) {
   if (!cloudsLayer.value) return;
   const clouds = cloudsLayer.value.querySelectorAll(".cloud");
   if (!clouds.length) return;
 
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  clouds.forEach((cloud, i) => {
-    const exit = CLOUD_EXIT[i] ?? CLOUD_EXIT[0];
+  clouds.forEach((cloud: any, i: number) => {
+    const exit: { x: number; y: number } | undefined = CLOUD_EXIT[i] ?? CLOUD_EXIT[0];
     const target = landing
       ? { x: 0, y: 0, scale: 1, opacity: 0.1 }
-      : { x: exit.x, y: exit.y, scale: 2.4, opacity: 0 };
+      : { x: exit!.x, y: exit!.y, scale: 2.4, opacity: 0 };
 
     gsap.killTweensOf(cloud);
     if (!animated || reduce) {
@@ -172,7 +172,7 @@ onMounted(async () => {
 onUnmounted(() => {
   window.removeEventListener("resize", updateCellSize);
   window.removeEventListener("mousemove", handleMouseMove);
-  clearInterval(stripeInterval);
+  clearInterval(stripeInterval!);
 });
 </script>
 
