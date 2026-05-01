@@ -2435,530 +2435,1183 @@
     {
         "name": "South America Tour",
         "slug": "south-america-tour",
+        "team": {
+            "name": "Fortaleza Esporte Clube",
+            "slug": "fortaleza"
+        },
+        "year": 2025,
         "stops": [
-            {
-                "arrives_at": "2025-01-29T00:00:00.000000Z",
-                "speed": false,
-                "city": {
-                    "id": "01kqaxdd4f1ep09bhcfxt1gtwp",
-                    "name": "Santa Cruz de la Sierra",
-                    "latitude": "-17.78330000",
-                    "longitude": "-63.18210000"
-                },
-                "clips": [
-                    {
-                        "id": "01kqaxppqt6a9t3cj5s63d9mnh",
-                        "title": "Speed tries masaco",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007X7KVHRNCMT0W3B4F0Q3.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ007X7KVHRNCMT0W3B4F0Q3.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007X7KVHRNCMT0W3B4F0Q3.jpg"
-                    },
-                    {
-                        "id": "01kqaxppy5s998cmyv4pv2d7sa",
-                        "title": "Speed eats Bolivian salchipapa",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007XRST4WV3RM4G9RFDD52.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ007XRST4WV3RM4G9RFDD52.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007XRST4WV3RM4G9RFDD52.jpg"
-                    },
-                    {
-                        "id": "01kqaxpq4hrye52n68mnhrqnz1",
-                        "title": "Speed puts on traditional Bolivian clothing",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0099EKS565WV7R5B6DS747.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ0099EKS565WV7R5B6DS747.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0099EKS565WV7R5B6DS747.jpg"
-                    },
-                    {
-                        "id": "01kqaxpqaydn4a2mw4nnjdtfch",
-                        "title": "Speed dances with locals",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009Q03GJESTZWT9WG6N8QF.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009Q03GJESTZWT9WG6N8QF.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009Q03GJESTZWT9WG6N8QF.jpg"
-                    }
-                ]
-            },
-            {
-                "arrives_at": "2025-01-28T00:00:00.000000Z",
-                "speed": false,
-                "city": {
-                    "id": "01kqaxddat17g8vy4368s4mpjx",
-                    "name": "Lima",
-                    "latitude": "-12.04640000",
-                    "longitude": "-77.04280000"
-                },
-                "clips": [
-                    {
-                        "id": "01kqaxpycr62s7npxx1aq2k45w",
-                        "title": "Speed becomes Mayor of Peru",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0092TZ1MTWKYB1RH72XXK9.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ0092TZ1MTWKYB1RH72XXK9.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0092TZ1MTWKYB1RH72XXK9.jpg"
-                    },
-                    {
-                        "id": "01kqaxpyk33hba5v5n3her3vyk",
-                        "title": "Speed tries many of Peru's top dishes",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009F4MSQJ6AZG527V5BNF8.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009F4MSQJ6AZG527V5BNF8.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009F4MSQJ6AZG527V5BNF8.jpg"
-                    },
-                    {
-                        "id": "01kqaxpyscpk1a1gt6wknsb7qw",
-                        "title": "Speed gets a quick bite in the palace",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009ABFVQ6HGQVZZJB04T6N.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009ABFVQ6HGQVZZJB04T6N.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009ABFVQ6HGQVZZJB04T6N.jpg"
-                    },
-                    {
-                        "id": "01kqaxpyzwpj45mr6q3ze54rx7",
-                        "title": "Speed joins a stage performance",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0097MF919JN9R5FCHP831Y.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ0097MF919JN9R5FCHP831Y.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0097MF919JN9R5FCHP831Y.jpg"
-                    }
-                ]
-            },
-            {
-                "arrives_at": "2025-01-27T00:00:00.000000Z",
-                "speed": false,
-                "city": {
-                    "id": "01kqaxddqqgytmvdtk7jbtfcwa",
-                    "name": "Ciudad del Este",
-                    "latitude": "-25.50850000",
-                    "longitude": "-54.61320000"
-                },
-                "clips": [
-                    {
-                        "id": "01kqaxpxsa8kcx2h4san0pdp5p",
-                        "title": "Speed eats chipa",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009A6ES56GFZ5KTGWHH661.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009A6ES56GFZ5KTGWHH661.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009A6ES56GFZ5KTGWHH661.jpg"
-                    },
-                    {
-                        "id": "01kqaxpxzrdx2mw9t90rkn6fvk",
-                        "title": "Speed tries alfajor cookies",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009KR4RK4QF859M0JXGG7E.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009KR4RK4QF859M0JXGG7E.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009KR4RK4QF859M0JXGG7E.jpg"
-                    },
-                    {
-                        "id": "01kqaxpy62s6y89ax31ne7bkm5",
-                        "title": "Speed drinks tereré",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009AF9198022PFTMMNB172.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009AF9198022PFTMMNB172.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009AF9198022PFTMMNB172.jpg"
-                    }
-                ]
-            },
-            {
-                "arrives_at": "2025-01-27T00:00:00.000000Z",
-                "speed": false,
-                "city": {
-                    "id": "01kqaxde4dy564dvfrv9rjc3v1",
-                    "name": "São Paulo",
-                    "latitude": "-23.55050000",
-                    "longitude": "-46.63330000"
-                },
-                "clips": []
-            },
-            {
-                "arrives_at": "2025-01-25T00:00:00.000000Z",
-                "speed": false,
-                "city": {
-                    "id": "01kqaxdeb7g0bvdkv3yqsxpntf",
-                    "name": "Montevideo",
-                    "latitude": "-34.90110000",
-                    "longitude": "-56.16450000"
-                },
-                "clips": [
-                    {
-                        "id": "01kqaxpz66kwn3xc3cmt0vp96z",
-                        "title": "Speed has fun with candomberos",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008R63CZXFF9JK30X4EHAX.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ008R63CZXFF9JK30X4EHAX.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008R63CZXFF9JK30X4EHAX.jpg"
-                    },
-                    {
-                        "id": "01kqaxpzcrt4nrkdkk8693rnb1",
-                        "title": "Speed has more fun with candomberos",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007XB6J5SYJ8564HEMYFZ5.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ007XB6J5SYJ8564HEMYFZ5.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007XB6J5SYJ8564HEMYFZ5.jpg"
-                    },
-                    {
-                        "id": "01kqaxpzk62psw4qxjqjg36rtr",
-                        "title": "Speed tries Uruguayan mate",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ00850508VHSWFJGS89K140.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ00850508VHSWFJGS89K140.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ00850508VHSWFJGS89K140.jpg"
-                    },
-                    {
-                        "id": "01kqaxpzsgfkwr9mqgbtzwe2qa",
-                        "title": "Speed shares fried chicken with fans",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009QYMG65B76B3D1C9V62V.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009QYMG65B76B3D1C9V62V.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009QYMG65B76B3D1C9V62V.jpg"
-                    },
-                    {
-                        "id": "01kqaxpzzy7ynpfdbshszn6r2m",
-                        "title": "Speed tries Uruguayan steak",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008SJ9XHBD6EP1RT2N8YGZ.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ008SJ9XHBD6EP1RT2N8YGZ.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008SJ9XHBD6EP1RT2N8YGZ.jpg"
-                    }
-                ]
-            },
             {
                 "arrives_at": "2025-01-23T00:00:00.000000Z",
                 "speed": false,
                 "city": {
-                    "id": "01kqaxdej9k7avy9vc6kc6h1rj",
-                    "name": "Santiago",
-                    "latitude": "-33.44890000",
-                    "longitude": "-70.66930000"
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
                 },
-                "clips": [
-                    {
-                        "id": "01kqaxprqd8bhpsyryevm78cvk",
-                        "title": "Speed tries a Chilean sandwich",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0099PZ3FRBGC3XXVXD3M7F.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ0099PZ3FRBGC3XXVXD3M7F.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0099PZ3FRBGC3XXVXD3M7F.jpg"
-                    },
-                    {
-                        "id": "01kqaxprxwvmdfe19hwykve2e4",
-                        "title": "Speed tries Chilean juice",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007VEFM1QR2WYJ1PD8MT1W.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ007VEFM1QR2WYJ1PD8MT1W.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007VEFM1QR2WYJ1PD8MT1W.jpg"
-                    },
-                    {
-                        "id": "01kqaxps5wp94j6bxcdy2s305t",
-                        "title": "Speed tries Chilean soup",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009G37PH49GZ1X640N35KG.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009G37PH49GZ1X640N35KG.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009G37PH49GZ1X640N35KG.jpg"
-                    },
-                    {
-                        "id": "01kqaxpsc7z79f4w0y8dt0hdye",
-                        "title": "Speed tries a traditional meat dish",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ00930KSGV0R0D7KCHZ6PS0.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ00930KSGV0R0D7KCHZ6PS0.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ00930KSGV0R0D7KCHZ6PS0.jpg"
-                    },
-                    {
-                        "id": "01kqaxpsjp2dzyvqwzaj1qpm18",
-                        "title": "Speed does backflips with Spider-Man",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009J93B0TRSBV64NXWYJQT.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009J93B0TRSBV64NXWYJQT.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009J93B0TRSBV64NXWYJQT.jpg"
-                    }
-                ]
-            },
-            {
-                "arrives_at": "2025-01-21T00:00:00.000000Z",
-                "speed": false,
-                "city": {
-                    "id": "01kqaxderqjr3252nefv2gwfhz",
-                    "name": "Buenos Aires",
-                    "latitude": "-34.60370000",
-                    "longitude": "-58.38160000"
-                },
-                "clips": [
-                    {
-                        "id": "01kqaxpnyj791t0zcfcg1ghgbm",
-                        "title": "Speed makes a bet with a cuber",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0084YK4XQXAS38WGRJG6VE.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ0084YK4XQXAS38WGRJG6VE.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0084YK4XQXAS38WGRJG6VE.jpg"
-                    },
-                    {
-                        "id": "01kqaxpp4wdfv1tbkadsqqtkrg",
-                        "title": "Speed meets footballers on the street",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007XTS124MYBGPN6ZE65FY.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ007XTS124MYBGPN6ZE65FY.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007XTS124MYBGPN6ZE65FY.jpg"
-                    },
-                    {
-                        "id": "01kqaxppb68n52794v6bz5vgsk",
-                        "title": "Speed meets a living statue",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009FWXRXQVQXX1P5QWERBF.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009FWXRXQVQXX1P5QWERBF.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009FWXRXQVQXX1P5QWERBF.jpg"
-                    },
-                    {
-                        "id": "01kqaxpphg9nc0exe3amj3a79p",
-                        "title": "Speed hits 35 million subs and celebrates",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008NVP9M0WTGPC8FN9FE3M.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ008NVP9M0WTGPC8FN9FE3M.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008NVP9M0WTGPC8FN9FE3M.jpg"
-                    }
-                ]
-            },
-            {
-                "arrives_at": "2024-01-08T00:00:00.000000Z",
-                "speed": false,
-                "city": {
-                    "id": "01kqaxddy32vdbgga56njhapyb",
-                    "name": "Rio de Janeiro",
-                    "latitude": "-22.90680000",
-                    "longitude": "-43.17290000"
-                },
-                "clips": [
-                    {
-                        "id": "01kqaxpqhfgbygfgk6xptvsfwk",
-                        "title": "Speed crosses the border into Brazil",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008X9CXXHPY1D5XXHFGKFH.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ008X9CXXHPY1D5XXHFGKFH.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008X9CXXHPY1D5XXHFGKFH.jpg"
-                    },
-                    {
-                        "id": "01kqaxpqqshbkz0t68jbw8fgax",
-                        "title": "Speed plays soccer with fans",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007X15XH4ABKP43DZ2DKYT.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ007X15XH4ABKP43DZ2DKYT.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007X15XH4ABKP43DZ2DKYT.jpg"
-                    },
-                    {
-                        "id": "01kqaxpqy65gxrdfsj11exy18e",
-                        "title": "Speed rides a motorcycle in Rio",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008XWZKMK7WABHBJ62CJ75.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ008XWZKMK7WABHBJ62CJ75.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008XWZKMK7WABHBJ62CJ75.jpg"
-                    },
-                    {
-                        "id": "01kqaxpr4fqe7k6acg4apend4k",
-                        "title": "Speed hangs at the beach",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009EZCQX8YJA5NZ9N2VGF7.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009EZCQX8YJA5NZ9N2VGF7.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009EZCQX8YJA5NZ9N2VGF7.jpg"
-                    },
-                    {
-                        "id": "01kqaxpras66xjd23y89v1gfg1",
-                        "title": "Speed loses a fight",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009KGZB9PBMR6CCYPQ5419.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009KGZB9PBMR6CCYPQ5419.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009KGZB9PBMR6CCYPQ5419.jpg"
-                    }
-                ]
+                "stadium": "Estádio Presidente Vargas",
+                "competition": "Copa do Nordeste",
+                "round": "Group stage",
+                "match": "Fortaleza 2-0 Moto Club",
+                "opponent": "Moto Club",
+                "home_away": "home",
+                "result": "win",
+                "score": "2-0"
             },
             {
                 "arrives_at": "2025-01-25T00:00:00.000000Z",
                 "speed": false,
                 "city": {
-                    "id": "01kqaxdezkgnzcwtjjnn017pmv",
-                    "name": "Iguazu Falls",
-                    "latitude": "-25.69530000",
-                    "longitude": "-54.43670000"
+                    "id": "city-horizonte-ce-br",
+                    "name": "Horizonte",
+                    "latitude": "-4.12000000",
+                    "longitude": "-38.47000000"
                 },
-                "clips": [
-                    {
-                        "id": "01kqaxprh3h287q7v42dqydnq8",
-                        "title": "Speed visits the Iguazu Falls",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ00816K73PAYGCKVJXGQR0H.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ00816K73PAYGCKVJXGQR0H.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ00816K73PAYGCKVJXGQR0H.jpg"
-                    }
-                ]
+                "stadium": "Estádio Olímpico Horácio Domingos de Sousa",
+                "competition": "Campeonato Cearense",
+                "round": "First stage",
+                "match": "Horizonte 1-3 Fortaleza",
+                "opponent": "Horizonte",
+                "home_away": "away",
+                "result": "win",
+                "score": "3-1"
             },
             {
-                "arrives_at": "2025-01-18T00:00:00.000000Z",
+                "arrives_at": "2025-01-27T00:00:00.000000Z",
                 "speed": false,
                 "city": {
-                    "id": "01kqaxdf5wfnr43myrvjkw1mv1",
-                    "name": "Panama City",
-                    "latitude": "8.99360000",
-                    "longitude": "-79.51970000"
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
                 },
-                "clips": [
-                    {
-                        "id": "01kqaxpwrcvq4fj7dzdfr2tpn4",
-                        "title": "Speed tries raspado",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009H0BEN38NFV2ZN9HSJFG.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009H0BEN38NFV2ZN9HSJFG.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009H0BEN38NFV2ZN9HSJFG.jpg"
-                    },
-                    {
-                        "id": "01kqaxpwypaj8xcyp668zqw0ar",
-                        "title": "Speed becomes the mayor of Panama",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0099Z5R9PS2TTWVVXQP360.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ0099Z5R9PS2TTWVVXQP360.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0099Z5R9PS2TTWVVXQP360.jpg"
-                    },
-                    {
-                        "id": "01kqaxpx53hpqweyp0z0rfmncx",
-                        "title": "Speed does a traditional dance of Panama",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009SBD6FMWWJ3DZP6Y1KA7.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009SBD6FMWWJ3DZP6Y1KA7.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009SBD6FMWWJ3DZP6Y1KA7.jpg"
-                    },
-                    {
-                        "id": "01kqaxpxbdfw6eph1j4jteywg9",
-                        "title": "Speed backflips from a bridge",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009NFF3C1D432AHY5T71GB.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009NFF3C1D432AHY5T71GB.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009NFF3C1D432AHY5T71GB.jpg"
-                    },
-                    {
-                        "id": "01kqaxpxjp8de8t2ck5ngpnxdg",
-                        "title": "Speed ziplines between buildings",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008S27V3ZDTXEKPD0DD16T.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ008S27V3ZDTXEKPD0DD16T.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008S27V3ZDTXEKPD0DD16T.jpg"
-                    }
-                ]
+                "stadium": "Estádio Presidente Vargas",
+                "competition": "Campeonato Cearense",
+                "round": "First stage",
+                "match": "Fortaleza 7-0 Cariri",
+                "opponent": "Cariri",
+                "home_away": "home",
+                "result": "win",
+                "score": "7-0"
             },
             {
-                "arrives_at": "2025-01-16T00:00:00.000000Z",
+                "arrives_at": "2025-01-30T00:00:00.000000Z",
                 "speed": false,
                 "city": {
-                    "id": "01kqaxdfc9xj5acntvz8xfprfr",
-                    "name": "Quito",
-                    "latitude": "-0.18070000",
-                    "longitude": "-78.46780000"
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
                 },
-                "clips": [
-                    {
-                        "id": "01kqaxptrq3h37pn36fwekp9h1",
-                        "title": "Speed does a traditional Ecuadorian dance",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008SQJJ9RFADR1Q2TDS437.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ008SQJJ9RFADR1Q2TDS437.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ008SQJJ9RFADR1Q2TDS437.jpg"
-                    },
-                    {
-                        "id": "01kqaxptz2qam4f02e9pdxmm7p",
-                        "title": "Speed makes a wish",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009S6T13CQHG6RFF8BGKTK.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009S6T13CQHG6RFF8BGKTK.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009S6T13CQHG6RFF8BGKTK.jpg"
-                    },
-                    {
-                        "id": "01kqaxpvbrq8rwgfrvf679ajn1",
-                        "title": "Speed tries to balance an egg",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009SE4M3C5XXGN37VPCDGG.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009SE4M3C5XXGN37VPCDGG.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009SE4M3C5XXGN37VPCDGG.jpg"
-                    },
-                    {
-                        "id": "01kqaxpvj4hkp9bvpa6zqaf0cn",
-                        "title": "Speed gets shocked at fans chanting",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0086ASTHXEAFP1279CQVKP.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ0086ASTHXEAFP1279CQVKP.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0086ASTHXEAFP1279CQVKP.jpg"
-                    }
-                ]
+                "stadium": "Estádio Presidente Vargas",
+                "competition": "Campeonato Cearense",
+                "round": "First stage",
+                "match": "Fortaleza 1-0 Maracanã",
+                "opponent": "Maracanã",
+                "home_away": "home",
+                "result": "win",
+                "score": "1-0"
             },
             {
-                "arrives_at": "2025-01-17T00:00:00.000000Z",
+                "arrives_at": "2025-02-01T00:00:00.000000Z",
                 "speed": false,
                 "city": {
-                    "id": "01kqaxdfjk7cpam7k5nsgwa3v0",
-                    "name": "Guayaquil",
-                    "latitude": "-2.19620000",
-                    "longitude": "-79.88620000"
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
                 },
-                "clips": [
-                    {
-                        "id": "01kqaxpv5d2d7wr255tbsggnm7",
-                        "title": "Speed tries encebollado",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009KH479CZ6999GWZFEX5W.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009KH479CZ6999GWZFEX5W.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009KH479CZ6999GWZFEX5W.jpg"
-                    }
-                ]
+                "stadium": "Estádio Presidente Vargas",
+                "competition": "Campeonato Cearense",
+                "round": "First stage",
+                "match": "Floresta 0-1 Fortaleza",
+                "opponent": "Floresta",
+                "home_away": "away",
+                "result": "win",
+                "score": "1-0"
             },
             {
-                "arrives_at": "2025-01-14T00:00:00.000000Z",
+                "arrives_at": "2025-02-04T00:00:00.000000Z",
                 "speed": false,
                 "city": {
-                    "id": "01kqaxdfs3v07a0a9y8bfax5s8",
-                    "name": "Antigua",
-                    "latitude": "14.55860000",
-                    "longitude": "-90.72950000"
+                    "id": "city-recife-pe-br",
+                    "name": "Recife",
+                    "latitude": "-8.04760000",
+                    "longitude": "-34.87700000"
                 },
-                "clips": [
-                    {
-                        "id": "01kqaxpvrmz1tt3qa3mhakypm7",
-                        "title": "Speed plays a flute",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009T1A3GKVVN017012789W.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009T1A3GKVVN017012789W.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009T1A3GKVVN017012789W.jpg"
-                    },
-                    {
-                        "id": "01kqaxpvyyw58p2wvttcwnbk0j",
-                        "title": "Speed learns how they make coffee in Guatemala",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ00815AQ8HWG8TF9YKT5QYG.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ00815AQ8HWG8TF9YKT5QYG.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ00815AQ8HWG8TF9YKT5QYG.jpg"
-                    },
-                    {
-                        "id": "01kqaxpw5b9ydx3mp36w1dwrtk",
-                        "title": "Speed tries Guatemala fried chicken",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007XTDBARF8Z5TNS5YSV4D.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ007XTDBARF8Z5TNS5YSV4D.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007XTDBARF8Z5TNS5YSV4D.jpg"
-                    },
-                    {
-                        "id": "01kqaxpwbp0wfxv8hxv8k74axd",
-                        "title": "Speed has a conversation with locals",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009SCG00KGZSS2J7J3G7DF.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009SCG00KGZSS2J7J3G7DF.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009SCG00KGZSS2J7J3G7DF.jpg"
-                    },
-                    {
-                        "id": "01kqaxpwj1cy09e50nwqxx66sy",
-                        "title": "Speed tries Guatemalan juice",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007VGT99QN6QJYC3NAHTGH.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ007VGT99QN6QJYC3NAHTGH.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ007VGT99QN6QJYC3NAHTGH.jpg"
-                    }
-                ]
+                "stadium": "Estádio Adelmar da Costa Carvalho (Ilha do Retiro)",
+                "competition": "Copa do Nordeste",
+                "round": "Group stage",
+                "match": "Sport 0-2 Fortaleza",
+                "opponent": "Sport",
+                "home_away": "away",
+                "result": "win",
+                "score": "2-0"
             },
             {
-                "arrives_at": "2025-01-12T00:00:00.000000Z",
+                "arrives_at": "2025-02-08T00:00:00.000000Z",
                 "speed": false,
                 "city": {
-                    "id": "01kqaxdg60qd28jaspcgrje8en",
-                    "name": "Cartagena",
-                    "latitude": "10.39100000",
-                    "longitude": "-75.47940000"
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
                 },
-                "clips": [
-                    {
-                        "id": "01kqaxpss07387x22p78nh9k13",
-                        "title": "Speed plays drums with locals",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009SV0QRNQRCRNNTNT1CZV.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009SV0QRNQRCRNNTNT1CZV.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009SV0QRNQRCRNNTNT1CZV.jpg"
-                    },
-                    {
-                        "id": "01kqaxpszadnkwhvd08dypa1kx",
-                        "title": "Speed meets a man dressed as a historical pirate",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009CXT15QKFVQ9J64KEYGH.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009CXT15QKFVQ9J64KEYGH.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009CXT15QKFVQ9J64KEYGH.jpg"
-                    },
-                    {
-                        "id": "01kqaxpt5qxbkx8xbff7pbx9q7",
-                        "title": "Speed does a traditional Colombian dance",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0099EHXASMBD0FSX9433KP.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ0099EHXASMBD0FSX9433KP.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0099EHXASMBD0FSX9433KP.jpg"
-                    },
-                    {
-                        "id": "01kqaxptc1dvy1ackbref9k88x",
-                        "title": "Speed finds a massive sand castle",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0083RJ5RG6GAFMEZR7185R.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ0083RJ5RG6GAFMEZR7185R.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ0083RJ5RG6GAFMEZR7185R.jpg"
-                    },
-                    {
-                        "id": "01kqaxptjbb7s0kb89kkzmrvkh",
-                        "title": "Speed plays soccer on the beach",
-                        "video": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009F4ARK71KR1921N60JM6.mp4",
-                        "thumb": "https://cloud.papercrowns.com/video/upload/so_0,c_thumb,w_128,h_128,q_auto:eco/v1/exspeedia/clips/01KQ009F4ARK71KR1921N60JM6.jpg",
-                        "poster": "https://cloud.papercrowns.com/video/upload/w_768,q_auto:eco/v1/exspeedia/clips/01KQ009F4ARK71KR1921N60JM6.jpg"
-                    }
-                ]
+                "stadium": "Castelão",
+                "competition": "Campeonato Cearense",
+                "round": "First stage",
+                "match": "Fortaleza 1-2 Ceará",
+                "opponent": "Ceará",
+                "home_away": "home",
+                "result": "loss",
+                "score": "1-2"
+            },
+            {
+                "arrives_at": "2025-02-11T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-teresina-pi-br",
+                    "name": "Teresina",
+                    "latitude": "-5.09190000",
+                    "longitude": "-42.80340000"
+                },
+                "stadium": "Estádio Lindolfo Monteiro",
+                "competition": "Copa do Nordeste",
+                "round": "Group stage",
+                "match": "Altos 2-1 Fortaleza",
+                "opponent": "Altos",
+                "home_away": "away",
+                "result": "loss",
+                "score": "1-2"
+            },
+            {
+                "arrives_at": "2025-02-19T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Castelão",
+                "competition": "Copa do Nordeste",
+                "round": "Group stage",
+                "match": "Fortaleza 1-2 Vitória",
+                "opponent": "Vitória",
+                "home_away": "home",
+                "result": "loss",
+                "score": "1-2"
+            },
+            {
+                "arrives_at": "2025-03-01T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Presidente Vargas",
+                "competition": "Campeonato Cearense",
+                "round": "Semi-finals first leg",
+                "match": "Ferroviário 0-0 Fortaleza",
+                "opponent": "Ferroviário",
+                "home_away": "away",
+                "result": "draw",
+                "score": "0-0"
+            },
+            {
+                "arrives_at": "2025-03-05T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Castelão",
+                "competition": "Copa do Nordeste",
+                "round": "Group stage",
+                "match": "Fortaleza 4-0 Ferroviário",
+                "opponent": "Ferroviário",
+                "home_away": "home",
+                "result": "win",
+                "score": "4-0"
+            },
+            {
+                "arrives_at": "2025-03-08T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Presidente Vargas",
+                "competition": "Campeonato Cearense",
+                "round": "Semi-finals second leg",
+                "match": "Fortaleza 1-0 Ferroviário",
+                "opponent": "Ferroviário",
+                "home_away": "home",
+                "result": "win",
+                "score": "1-0"
+            },
+            {
+                "arrives_at": "2025-03-15T00:00:00.000000Z",
+                "speed": true,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Castelão",
+                "competition": "Campeonato Cearense",
+                "round": "Final first leg",
+                "match": "Fortaleza 0-1 Ceará",
+                "opponent": "Ceará",
+                "home_away": "home",
+                "result": "loss",
+                "score": "0-1"
+            },
+            {
+                "arrives_at": "2025-03-19T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-sousa-pb-br",
+                    "name": "Sousa",
+                    "latitude": "-6.75920000",
+                    "longitude": "-38.22810000"
+                },
+                "stadium": null,
+                "competition": "Copa do Nordeste",
+                "round": "Group stage",
+                "match": "Sousa 2-1 Fortaleza",
+                "opponent": "Sousa",
+                "home_away": "away",
+                "result": "loss",
+                "score": "1-2"
+            },
+            {
+                "arrives_at": "2025-03-22T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Castelão",
+                "competition": "Campeonato Cearense",
+                "round": "Final second leg",
+                "match": "Ceará 1-1 Fortaleza",
+                "opponent": "Ceará",
+                "home_away": "away",
+                "result": "draw",
+                "score": "1-1"
+            },
+            {
+                "arrives_at": "2025-03-26T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Castelão",
+                "competition": "Copa do Nordeste",
+                "round": "Group stage",
+                "match": "Fortaleza 0-1 CRB",
+                "opponent": "CRB",
+                "home_away": "home",
+                "result": "loss",
+                "score": "0-1"
+            },
+            {
+                "arrives_at": "2025-03-30T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 1",
+                "match": "Fortaleza 2-0 Fluminense",
+                "opponent": "Fluminense",
+                "home_away": "home",
+                "result": "win",
+                "score": "2-0"
+            },
+            {
+                "arrives_at": "2025-04-01T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Castelão",
+                "competition": "Copa Libertadores",
+                "round": "Group stage",
+                "match": "Fortaleza 0-3 Racing",
+                "opponent": "Racing",
+                "home_away": "home",
+                "result": "loss",
+                "score": "0-3"
+            },
+            {
+                "arrives_at": "2025-04-06T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-mirassol-sp-br",
+                    "name": "Mirassol",
+                    "latitude": "-20.81690000",
+                    "longitude": "-49.52060000"
+                },
+                "stadium": "Estádio José Maria de Campos Maia",
+                "competition": "Série A",
+                "round": "Matchday 2",
+                "match": "Mirassol 1-1 Fortaleza",
+                "opponent": "Mirassol",
+                "home_away": "away",
+                "result": "draw",
+                "score": "1-1"
+            },
+            {
+                "arrives_at": "2025-04-10T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-santiago-cl",
+                    "name": "Santiago",
+                    "latitude": "-33.44890000",
+                    "longitude": "-70.66930000"
+                },
+                "stadium": "Estadio Monumental David Arellano",
+                "competition": "Copa Libertadores",
+                "round": "Group stage",
+                "match": "Colo-Colo 0-3 Fortaleza",
+                "opponent": "Colo-Colo",
+                "home_away": "away",
+                "result": "win",
+                "score": "3-0",
+                "note": "Resultado concedido pela CONMEBOL após abandono da partida."
+            },
+            {
+                "arrives_at": "2025-04-13T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 3",
+                "match": "Fortaleza 0-0 Internacional",
+                "opponent": "Internacional",
+                "home_away": "home",
+                "result": "draw",
+                "score": "0-0"
+            },
+            {
+                "arrives_at": "2025-04-16T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-salvador-ba-br",
+                    "name": "Salvador",
+                    "latitude": "-12.97770000",
+                    "longitude": "-38.50160000"
+                },
+                "stadium": "Estádio Manoel Barradas (Barradão)",
+                "competition": "Série A",
+                "round": "Matchday 4",
+                "match": "Vitória 2-1 Fortaleza",
+                "opponent": "Vitória",
+                "home_away": "away",
+                "result": "loss",
+                "score": "1-2"
+            },
+            {
+                "arrives_at": "2025-04-20T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Arena Castelão",
+                "competition": "Série A",
+                "round": "Matchday 5",
+                "match": "Fortaleza 1-2 Palmeiras",
+                "opponent": "Palmeiras",
+                "home_away": "home",
+                "result": "loss",
+                "score": "1-2"
+            },
+            {
+                "arrives_at": "2025-04-23T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-bucaramanga-co",
+                    "name": "Bucaramanga",
+                    "latitude": "7.11930000",
+                    "longitude": "-73.12270000"
+                },
+                "stadium": "Estadio Américo Montanini",
+                "competition": "Copa Libertadores",
+                "round": "Group stage",
+                "match": "Atlético Bucaramanga 1-1 Fortaleza",
+                "opponent": "Atlético Bucaramanga",
+                "home_away": "away",
+                "result": "draw",
+                "score": "1-1"
+            },
+            {
+                "arrives_at": "2025-04-27T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-recife-pe-br",
+                    "name": "Recife",
+                    "latitude": "-8.04760000",
+                    "longitude": "-34.87700000"
+                },
+                "stadium": "Estádio Adelmar da Costa Carvalho (Ilha do Retiro)",
+                "competition": "Série A",
+                "round": "Matchday 6",
+                "match": "Sport 0-0 Fortaleza",
+                "opponent": "Sport",
+                "home_away": "away",
+                "result": "draw",
+                "score": "0-0"
+            },
+            {
+                "arrives_at": "2025-04-29T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-sao-lourenco-da-mata-pe-br",
+                    "name": "São Lourenço da Mata",
+                    "latitude": "-8.00220000",
+                    "longitude": "-35.01830000"
+                },
+                "stadium": "Arena Pernambuco",
+                "competition": "Copa do Brasil",
+                "round": "Third round first leg",
+                "match": "Retrô 1-1 Fortaleza",
+                "opponent": "Retrô",
+                "home_away": "away",
+                "result": "draw",
+                "score": "1-1"
+            },
+            {
+                "arrives_at": "2025-05-02T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-sao-paulo-sp-br",
+                    "name": "São Paulo",
+                    "latitude": "-23.55050000",
+                    "longitude": "-46.63330000"
+                },
+                "stadium": "Estádio Cícero Pompeu de Toledo (Morumbi)",
+                "competition": "Série A",
+                "round": "Matchday 7",
+                "match": "São Paulo 0-0 Fortaleza",
+                "opponent": "São Paulo",
+                "home_away": "away",
+                "result": "draw",
+                "score": "0-0"
+            },
+            {
+                "arrives_at": "2025-05-06T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Castelão",
+                "competition": "Copa Libertadores",
+                "round": "Group stage",
+                "match": "Fortaleza 4-0 Colo-Colo",
+                "opponent": "Colo-Colo",
+                "home_away": "home",
+                "result": "win",
+                "score": "4-0"
+            },
+            {
+                "arrives_at": "2025-05-10T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 8",
+                "match": "Fortaleza 5-0 Juventude",
+                "opponent": "Juventude",
+                "home_away": "home",
+                "result": "win",
+                "score": "5-0"
+            },
+            {
+                "arrives_at": "2025-05-13T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Castelão",
+                "competition": "Copa Libertadores",
+                "round": "Group stage",
+                "match": "Fortaleza 0-0 Atlético Bucaramanga",
+                "opponent": "Atlético Bucaramanga",
+                "home_away": "home",
+                "result": "draw",
+                "score": "0-0"
+            },
+            {
+                "arrives_at": "2025-05-18T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-rio-de-janeiro-rj-br",
+                    "name": "Rio de Janeiro",
+                    "latitude": "-22.90680000",
+                    "longitude": "-43.17290000"
+                },
+                "stadium": "Estádio Vasco da Gama (São Januário)",
+                "competition": "Série A",
+                "round": "Matchday 9",
+                "match": "Vasco da Gama 3-0 Fortaleza",
+                "opponent": "Vasco da Gama",
+                "home_away": "away",
+                "result": "loss",
+                "score": "0-3"
+            },
+            {
+                "arrives_at": "2025-05-21T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Castelão",
+                "competition": "Copa do Brasil",
+                "round": "Third round second leg",
+                "match": "Fortaleza 1-1 Retrô",
+                "opponent": "Retrô",
+                "home_away": "home",
+                "result": "draw",
+                "score": "1-1",
+                "note": "Fortaleza eliminado nos pênaltis por 4-1."
+            },
+            {
+                "arrives_at": "2025-05-25T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 10",
+                "match": "Fortaleza 0-2 Cruzeiro",
+                "opponent": "Cruzeiro",
+                "home_away": "home",
+                "result": "loss",
+                "score": "0-2"
+            },
+            {
+                "arrives_at": "2025-05-29T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-avellaneda-ar",
+                    "name": "Avellaneda",
+                    "latitude": "-34.66110000",
+                    "longitude": "-58.36690000"
+                },
+                "stadium": "El Cilindro",
+                "competition": "Copa Libertadores",
+                "round": "Group stage",
+                "match": "Racing 1-0 Fortaleza",
+                "opponent": "Racing",
+                "home_away": "away",
+                "result": "loss",
+                "score": "0-1"
+            },
+            {
+                "arrives_at": "2025-06-01T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-rio-de-janeiro-rj-br",
+                    "name": "Rio de Janeiro",
+                    "latitude": "-22.90680000",
+                    "longitude": "-43.17290000"
+                },
+                "stadium": "Estádio Jornalista Mário Filho (Maracanã)",
+                "competition": "Série A",
+                "round": "Matchday 11",
+                "match": "Flamengo 5-0 Fortaleza",
+                "opponent": "Flamengo",
+                "home_away": "away",
+                "result": "loss",
+                "score": "0-5"
+            },
+            {
+                "arrives_at": "2025-06-12T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 12",
+                "match": "Fortaleza 2-3 Santos",
+                "opponent": "Santos",
+                "home_away": "home",
+                "result": "loss",
+                "score": "2-3"
+            },
+            {
+                "arrives_at": "2025-07-09T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-salvador-ba-br",
+                    "name": "Salvador",
+                    "latitude": "-12.97770000",
+                    "longitude": "-38.50160000"
+                },
+                "stadium": "Arena Fonte Nova",
+                "competition": "Copa do Nordeste",
+                "round": "Quarter-finals",
+                "match": "Bahia 2-1 Fortaleza",
+                "opponent": "Bahia",
+                "home_away": "away",
+                "result": "loss",
+                "score": "1-2"
+            },
+            {
+                "arrives_at": "2025-07-13T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 13",
+                "match": "Fortaleza 0-1 Ceará",
+                "opponent": "Ceará",
+                "home_away": "home",
+                "result": "loss",
+                "score": "0-1"
+            },
+            {
+                "arrives_at": "2025-07-19T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 15",
+                "match": "Fortaleza 1-1 Bahia",
+                "opponent": "Bahia",
+                "home_away": "home",
+                "result": "draw",
+                "score": "1-1"
+            },
+            {
+                "arrives_at": "2025-07-26T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 17",
+                "match": "Fortaleza 3-1 Red Bull Bragantino",
+                "opponent": "Red Bull Bragantino",
+                "home_away": "home",
+                "result": "win",
+                "score": "3-1"
+            },
+            {
+                "arrives_at": "2025-07-29T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-porto-alegre-rs-br",
+                    "name": "Porto Alegre",
+                    "latitude": "-30.03460000",
+                    "longitude": "-51.21770000"
+                },
+                "stadium": "Arena do Grêmio",
+                "competition": "Série A",
+                "round": "Matchday 14",
+                "match": "Grêmio 2-1 Fortaleza",
+                "opponent": "Grêmio",
+                "home_away": "away",
+                "result": "loss",
+                "score": "1-2"
+            },
+            {
+                "arrives_at": "2025-08-01T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-sao-paulo-sp-br",
+                    "name": "São Paulo",
+                    "latitude": "-23.55050000",
+                    "longitude": "-46.63330000"
+                },
+                "stadium": "Neo Química Arena",
+                "competition": "Série A",
+                "round": "Matchday 18",
+                "match": "Corinthians 1-1 Fortaleza",
+                "opponent": "Corinthians",
+                "home_away": "away",
+                "result": "draw",
+                "score": "1-1"
+            },
+            {
+                "arrives_at": "2025-08-09T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 19",
+                "match": "Fortaleza 0-5 Botafogo",
+                "opponent": "Botafogo",
+                "home_away": "home",
+                "result": "loss",
+                "score": "0-5"
+            },
+            {
+                "arrives_at": "2025-08-12T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Castelão",
+                "competition": "Copa Libertadores",
+                "round": "Round of 16 first leg",
+                "match": "Fortaleza 0-0 Vélez Sarsfield",
+                "opponent": "Vélez Sarsfield",
+                "home_away": "home",
+                "result": "draw",
+                "score": "0-0"
+            },
+            {
+                "arrives_at": "2025-08-16T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-rio-de-janeiro-rj-br",
+                    "name": "Rio de Janeiro",
+                    "latitude": "-22.90680000",
+                    "longitude": "-43.17290000"
+                },
+                "stadium": "Estádio Jornalista Mário Filho (Maracanã)",
+                "competition": "Série A",
+                "round": "Matchday 20",
+                "match": "Fluminense 2-1 Fortaleza",
+                "opponent": "Fluminense",
+                "home_away": "away",
+                "result": "loss",
+                "score": "1-2"
+            },
+            {
+                "arrives_at": "2025-08-19T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-buenos-aires-ar",
+                    "name": "Buenos Aires",
+                    "latitude": "-34.60370000",
+                    "longitude": "-58.38160000"
+                },
+                "stadium": "Estadio José Amalfitani",
+                "competition": "Copa Libertadores",
+                "round": "Round of 16 second leg",
+                "match": "Vélez Sarsfield 2-0 Fortaleza",
+                "opponent": "Vélez Sarsfield",
+                "home_away": "away",
+                "result": "loss",
+                "score": "0-2"
+            },
+            {
+                "arrives_at": "2025-08-24T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 21",
+                "match": "Fortaleza 0-1 Mirassol",
+                "opponent": "Mirassol",
+                "home_away": "home",
+                "result": "loss",
+                "score": "0-1"
+            },
+            {
+                "arrives_at": "2025-08-29T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-porto-alegre-rs-br",
+                    "name": "Porto Alegre",
+                    "latitude": "-30.03460000",
+                    "longitude": "-51.21770000"
+                },
+                "stadium": "Estádio José Pinheiro Borda (Beira-Rio)",
+                "competition": "Série A",
+                "round": "Matchday 22",
+                "match": "Internacional 2-1 Fortaleza",
+                "opponent": "Internacional",
+                "home_away": "away",
+                "result": "loss",
+                "score": "1-2"
+            },
+            {
+                "arrives_at": "2025-09-13T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 23",
+                "match": "Fortaleza 2-0 Vitória",
+                "opponent": "Vitória",
+                "home_away": "home",
+                "result": "win",
+                "score": "2-0"
+            },
+            {
+                "arrives_at": "2025-09-20T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-sao-paulo-sp-br",
+                    "name": "São Paulo",
+                    "latitude": "-23.55050000",
+                    "longitude": "-46.63330000"
+                },
+                "stadium": "Allianz Parque",
+                "competition": "Série A",
+                "round": "Matchday 24",
+                "match": "Palmeiras 4-1 Fortaleza",
+                "opponent": "Palmeiras",
+                "home_away": "away",
+                "result": "loss",
+                "score": "1-4"
+            },
+            {
+                "arrives_at": "2025-09-27T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 25",
+                "match": "Fortaleza 1-0 Sport",
+                "opponent": "Sport",
+                "home_away": "home",
+                "result": "win",
+                "score": "1-0"
+            },
+            {
+                "arrives_at": "2025-10-02T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 26",
+                "match": "Fortaleza 0-2 São Paulo",
+                "opponent": "São Paulo",
+                "home_away": "home",
+                "result": "loss",
+                "score": "0-2"
+            },
+            {
+                "arrives_at": "2025-10-05T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-caxias-do-sul-rs-br",
+                    "name": "Caxias do Sul",
+                    "latitude": "-29.16780000",
+                    "longitude": "-51.17940000"
+                },
+                "stadium": "Estádio Alfredo Jaconi",
+                "competition": "Série A",
+                "round": "Matchday 27",
+                "match": "Juventude 1-2 Fortaleza",
+                "opponent": "Juventude",
+                "home_away": "away",
+                "result": "win",
+                "score": "2-1"
+            },
+            {
+                "arrives_at": "2025-10-15T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 28",
+                "match": "Fortaleza 0-2 Vasco da Gama",
+                "opponent": "Vasco da Gama",
+                "home_away": "home",
+                "result": "loss",
+                "score": "0-2"
+            },
+            {
+                "arrives_at": "2025-10-18T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-belo-horizonte-mg-br",
+                    "name": "Belo Horizonte",
+                    "latitude": "-19.91670000",
+                    "longitude": "-43.93450000"
+                },
+                "stadium": "Estádio Governador Magalhães Pinto (Mineirão)",
+                "competition": "Série A",
+                "round": "Matchday 29",
+                "match": "Cruzeiro 1-0 Fortaleza",
+                "opponent": "Cruzeiro",
+                "home_away": "away",
+                "result": "loss",
+                "score": "0-1"
+            },
+            {
+                "arrives_at": "2025-10-25T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 30",
+                "match": "Fortaleza 1-0 Flamengo",
+                "opponent": "Flamengo",
+                "home_away": "home",
+                "result": "win",
+                "score": "1-0"
+            },
+            {
+                "arrives_at": "2025-11-01T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-santos-sp-br",
+                    "name": "Santos",
+                    "latitude": "-23.96080000",
+                    "longitude": "-46.33360000"
+                },
+                "stadium": "Estádio Urbano Caldeira (Vila Belmiro)",
+                "competition": "Série A",
+                "round": "Matchday 31",
+                "match": "Santos 1-1 Fortaleza",
+                "opponent": "Santos",
+                "home_away": "away",
+                "result": "draw",
+                "score": "1-1"
+            },
+            {
+                "arrives_at": "2025-11-06T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 32",
+                "match": "Ceará 1-1 Fortaleza",
+                "opponent": "Ceará",
+                "home_away": "away",
+                "result": "draw",
+                "score": "1-1"
+            },
+            {
+                "arrives_at": "2025-11-09T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 33",
+                "match": "Fortaleza 2-2 Grêmio",
+                "opponent": "Grêmio",
+                "home_away": "home",
+                "result": "draw",
+                "score": "2-2"
+            },
+            {
+                "arrives_at": "2025-11-12T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-belo-horizonte-mg-br",
+                    "name": "Belo Horizonte",
+                    "latitude": "-19.91670000",
+                    "longitude": "-43.93450000"
+                },
+                "stadium": "Arena MRV",
+                "competition": "Série A",
+                "round": "Matchday 16",
+                "match": "Atlético Mineiro 3-3 Fortaleza",
+                "opponent": "Atlético Mineiro",
+                "home_away": "away",
+                "result": "draw",
+                "score": "3-3"
+            },
+            {
+                "arrives_at": "2025-11-20T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-salvador-ba-br",
+                    "name": "Salvador",
+                    "latitude": "-12.97770000",
+                    "longitude": "-38.50160000"
+                },
+                "stadium": "Casa de Apostas Arena Fonte Nova (Fonte Nova)",
+                "competition": "Série A",
+                "round": "Matchday 34",
+                "match": "Bahia 2-3 Fortaleza",
+                "opponent": "Bahia",
+                "home_away": "away",
+                "result": "win",
+                "score": "3-2"
+            },
+            {
+                "arrives_at": "2025-11-26T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-braganca-paulista-sp-br",
+                    "name": "Bragança Paulista",
+                    "latitude": "-22.95190000",
+                    "longitude": "-46.54190000"
+                },
+                "stadium": "Estádio Nabi Abi Chedid",
+                "competition": "Série A",
+                "round": "Matchday 36",
+                "match": "Red Bull Bragantino 0-1 Fortaleza",
+                "opponent": "Red Bull Bragantino",
+                "home_away": "away",
+                "result": "win",
+                "score": "1-0"
+            },
+            {
+                "arrives_at": "2025-11-30T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 35",
+                "match": "Fortaleza 1-0 Atlético Mineiro",
+                "opponent": "Atlético Mineiro",
+                "home_away": "home",
+                "result": "win",
+                "score": "1-0"
+            },
+            {
+                "arrives_at": "2025-12-03T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-fortaleza-ce-br",
+                    "name": "Fortaleza",
+                    "latitude": "-3.73190000",
+                    "longitude": "-38.52670000"
+                },
+                "stadium": "Estádio Governador Plácido Castelo (Castelão)",
+                "competition": "Série A",
+                "round": "Matchday 37",
+                "match": "Fortaleza 2-1 Corinthians",
+                "opponent": "Corinthians",
+                "home_away": "home",
+                "result": "win",
+                "score": "2-1"
+            },
+            {
+                "arrives_at": "2025-12-07T00:00:00.000000Z",
+                "speed": false,
+                "city": {
+                    "id": "city-rio-de-janeiro-rj-br",
+                    "name": "Rio de Janeiro",
+                    "latitude": "-22.90680000",
+                    "longitude": "-43.17290000"
+                },
+                "stadium": "Estádio Olímpico Nilton Santos (Engenhão)",
+                "competition": "Série A",
+                "round": "Matchday 38",
+                "match": "Botafogo 4-2 Fortaleza",
+                "opponent": "Botafogo",
+                "home_away": "away",
+                "result": "loss",
+                "score": "2-4"
             }
         ]
     },
@@ -4374,7 +5027,7 @@
             },
             {
                 "arrives_at": "2026-04-29T21:35:00.000000Z",
-                "speed": true,
+                "speed": false,
                 "city": {
                     "id": "01kqcv4asre18vdadrsdv37csx",
                     "name": "St. Maarten",
