@@ -64,8 +64,8 @@
                 />
             </g>
         </svg>
-        <p class="loading--text font-extrabold text-yellow-400 uppercase">
-            Loading
+        <p class="loading--text font-extrabold text-fortaleza-red uppercase">
+            Carregando
         </p>
     </div>
 </template>
@@ -86,11 +86,11 @@
 }
 
 .loading--base path {
-    fill: #323b53;
+    fill: var(--color-fortaleza-blue);
 }
 
 .loading--pulse path {
-    fill: #fddb32;
+    fill: var(--color-fortaleza-red);
     animation: loading-pulse 1s linear infinite;
 }
 

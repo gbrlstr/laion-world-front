@@ -21,53 +21,47 @@ const GET_STARTED_PAGES = ["explore", "achievements", "settings"];
             class="get-started bg-marine-800 border-marine-500 relative isolate flex flex-col justify-between border-r p-6">
             <div class="border-marine-500 flex flex-col gap-2.5 lg:gap-8 lg:border-b lg:pb-7.5">
                 <p class="h5 leading-[0.9] font-bold uppercase">
-                    Go places
+                    Acompanhe o Leão
                     <br />
-                    <span class="font-extrabold text-yellow-400">
-                        like ishowspeed
+                    <span class="font-extrabold text-fortaleza-red">
+                        de onde estiver
                     </span>
                 </p>
                 <p class="body-sm leading-none">
-                    <a :href="expediaStore.href('')" target="_blank" class="text-white underline">Book a trip today</a>
-                    to win a chance to meet Speed. Follow
-                    <span class="text-yellow-400 underline">@Expedia</span>
-
-                    on
-                    <a href="https://www.instagram.com/expedia/" target="_blank" class="underline">Instagram</a>
-                    and
-
-                    <a href="https://www.tiktok.com/@expedia" target="_blank" class="underline">TikTok</a>
-                    for updates.
+                    <a href="https://fortaleza1918.com.br" target="_blank" class="text-white underline">Apoie o seu time</a>
+                    e faça parte dessa história. Siga o
+                    <span class="text-fortaleza-blue underline">@FortalezaEC</span>
+                    nas redes sociais para atualizações.
                 </p>
             </div>
             <div class="body-xs flex w-full flex-col gap-2 leading-tight lg:gap-3">
                 <p>
-                    &copy; {{ new Date().getFullYear() }} Expedia Group &amp;
-                    iShowSpeed. All rights reserved.
+                    &copy; {{ new Date().getFullYear() }} GBRLDEV &amp;
+                    Fortaleza EC. Todos os direitos reservados.
                 </p>
                 <div class="flex flex-wrap gap-3">
                     <span class="faded-text uppercase underline transition-opacity hover:opacity-100 cursor-pointer">
-                        About
+                        Sobre
                     </span>
-                    <a href="https://www.expedia.com/lp/b/terms-of-service" target="_blank"
+                    <a href="#" target="_blank"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
-                        Terms and Conditions
+                        Termos e Condições
                     </a>
-                    <a href="https://www.expedia.com/legal/privacy" target="_blank"
+                    <a href="#" target="_blank"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
-                        Privacy Policy
+                        Política de Privacidade
                     </a>
                     <button id="ot-sdk-btn"
                         class="ot-sdk-show-settings faded-text uppercase underline transition-opacity hover:opacity-100">
-                        Cookie Settings
+                        Configurações de Cookies
                     </button>
-                    <a href="mailto:ishowspeed@expediagroup.com"
+                    <a href="mailto:gabriel.developed@gmail.com"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
-                        Contact Us
+                        Fale Conosco
                     </a>
                 </div>
             </div>
-            <IconArrowUpRight class="absolute top-4 right-4 h-5 text-yellow-400" />
+            <IconArrowUpRight class="absolute top-4 right-4 h-5 text-fortaleza-red" />
         </div>
     </Transition>
 </template>

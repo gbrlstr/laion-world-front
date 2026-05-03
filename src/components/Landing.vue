@@ -104,8 +104,9 @@ function trackYouTubeClick() {
                     </div> -->
 
                     <h1 class="leading-[0.9] font-extrabold tracking-[-0.11em] uppercase lg:tracking-[-0.22em]">
-                        <span class="display-md font-normal">ACOMPANHE O MAIOR TIME DO NORDESTE</span><br />
-                        <FortalezaText class="mt-2 h-auto w-full text-yellow-400" />
+                        <span class="display-md font-normal text-fortaleza-blue">ACOMPANHE O MAIOR TIME DO
+                            NORDESTE</span><br />
+                        <FortalezaText class="mt-2 h-auto w-full text-fortaleza-red" />
                     </h1>
                 </div>
 
@@ -202,12 +203,14 @@ function trackYouTubeClick() {
 
             <div v-else class="flex h-svh flex-col items-center justify-center gap-12 text-center">
                 <h1 data-reveal class="leading-[0.9] font-extrabold tracking-[-0.11em] uppercase lg:tracking-[-0.22em]">
-                    <span class="display-md font-normal">ACOMPANHE O MAIOR TIME DO NORDESTE</span><br />
-                    <FortalezaText class="mt-2 h-auto w-full text-yellow-400" />
+                    <span class="display-md font-normal text-fortaleza-gradient">ACOMPANHE O MAIOR TIME DO
+                        NORDESTE</span><br />
+                    <FortalezaText class="mt-2 h-auto w-full text-fortaleza-red" />
                 </h1>
 
                 <div data-reveal class="flex flex-col items-center justify-center gap-4">
-                    <h2 class="display-sm leading-[0.9] font-extrabold tracking-[-0.02em] uppercase">
+                    <h2
+                        class="display-sm leading-[0.9] font-extrabold tracking-[-0.02em] uppercase text-fortaleza-blue">
                         Time de glória e tradição
                     </h2>
                     <!-- <div class="flex items-center gap-4">
@@ -221,7 +224,7 @@ function trackYouTubeClick() {
                     @click="globalStore.startPlaying()">
                     <Transition name="fade" mode="out-in">
                         <span v-if="globalStore.globeReady" key="start">
-                            Start now
+                            ACOMPANHAR AGORA
                         </span>
                         <span v-else key="loading" class="loading-dots">
                             Loading<span class="transition-opacity duration-200"

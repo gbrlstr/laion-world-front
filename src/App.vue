@@ -232,7 +232,7 @@ onUnmounted(() => {
 }
 
 .cell.hovered {
-  background-color: var(--color-marine-700);
+  background-color: var(--color-fortaleza-blue-dark);
 }
 
 .cell::before {
@@ -242,8 +242,8 @@ onUnmounted(() => {
   background-image: repeating-linear-gradient(135deg,
       transparent 0,
       transparent 5px,
-      var(--color-marine-500) 5px,
-      var(--color-marine-500) 6px);
+      var(--color-fortaleza-red) 5px,
+      var(--color-fortaleza-red) 6px);
   opacity: 0;
   transition: opacity 0.5s ease-in-out;
   pointer-events: none;
