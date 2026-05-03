@@ -1573,6 +1573,10 @@
     background-color: var(--color-yellow-400);
   }
 
+  .bg-red-400 {
+    background-color: var(--color-fortaleza-red);
+  }
+
   .bg-linear-to-t {
     --tw-gradient-position: to top;
   }
@@ -2116,7 +2120,12 @@
   }
 
   .text-fortaleza-gradient {
-    background: linear-gradient(to right, #ffffff, var(--color-fortaleza-blue), var(--color-fortaleza-red));
+    background: linear-gradient(
+      to right,
+      #ffffff,
+      var(--color-fortaleza-blue),
+      var(--color-fortaleza-red)
+    );
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
