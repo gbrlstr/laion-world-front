@@ -9,6 +9,7 @@ import Landing from "@/components/Landing.vue";
 import Scene from "@/components/Scene.vue";
 import GetStarted from "@/components/GetStarted.vue";
 import Header from "@/components/Header.vue"
+import MobileMenu from "@/components/MobileMenu.vue";
 
 const CELL_SIZE_DESKTOP = 68;
 const CELL_SIZE_MOBILE = 48;
@@ -188,6 +189,7 @@ onUnmounted(() => {
         src="@/assets/images/elements/clouds.png" alt="" />
     </div>
     <Header v-if="!globalStore.isLanding" />
+    <MobileMenu v-if="!globalStore.isLanding" />
     <Scene :class="[
       'scene transition-opacity duration-500',
       triviaStore.gameState === 'results'
