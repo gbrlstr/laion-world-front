@@ -5,6 +5,8 @@ import Expedia from "@/components/logos/Expedia.vue";
 import Speed from "@/components/logos/Speed.vue";
 import IconX from "@/components/icons/X.vue";
 import SpeedText from "@/components/logos/SpeedText.vue";
+import FortalezaText from "@/components/logos/FortalezaText.vue";
+
 import Button from "@/components/Button.vue";
 import MarkdownPage from "@/components/MarkdownPage.vue";
 import { useGlobalStore } from "@/stores/global";
@@ -95,15 +97,15 @@ function trackYouTubeClick() {
         <Transition name="landing-fade" mode="out-in">
             <div v-if="globalStore.countdown" class="landing-grid">
                 <div data-reveal class="landing-grid__top flex flex-col items-center justify-center gap-10 text-center">
-                    <div class="flex items-center justify-center gap-4">
+                    <!-- <div class="flex items-center justify-center gap-4">
                         <Expedia class="h-6 w-auto" />
                         <IconX class="size-5 text-yellow-400" />
                         <Speed class="h-6 w-auto" />
-                    </div>
+                    </div> -->
 
                     <h1 class="leading-[0.9] font-extrabold tracking-[-0.11em] uppercase lg:tracking-[-0.22em]">
-                        <span class="display-md font-normal">Conheça os lugares</span><br />
-                        <SpeedText class="mt-2 h-auto w-full text-yellow-400" />
+                        <span class="display-md font-normal">ACOMPANHE O MAIOR TIME DO NORDESTE</span><br />
+                        <FortalezaText class="mt-2 h-auto w-full text-yellow-400" />
                     </h1>
                 </div>
 
@@ -139,7 +141,7 @@ function trackYouTubeClick() {
 
                     <div class="flex w-full items-center justify-center gap-4 md:gap-10">
                         <div>
-                            <a href="https://www.youtube.com/@ishowspeed" target="_blank" rel="noopener"
+                            <a href="https://www.youtube.com/@TVLeão" target="_blank" rel="noopener"
                                 class="flex h-10 items-stretch md:h-16" @click="trackYouTubeClick">
                                 <div
                                     class="bg-marine-600 border-marine-500 flex aspect-square shrink-0 items-center justify-center border-r">
@@ -153,26 +155,17 @@ function trackYouTubeClick() {
                                 </div>
                                 <div class="bg-marine-600 flex items-center justify-center px-3 md:px-6">
                                     <span class="body-lg leading-none font-extrabold tracking-[0.2px] uppercase">
-                                        @Ishowspeed
+                                        @TVLeão
                                     </span>
                                 </div>
                             </a>
-                        </div>
-
-                        <div class="flex flex-col gap-1 leading-[0.9]">
-                            <p class="body-lg font-bold tracking-[-0.02em] uppercase">
-                                Watch live
-                            </p>
-                            <p class="body-lg font-bold tracking-[-0.02em] text-yellow-400 uppercase">
-                                4.29.26 7:40AM ET
-                            </p>
                         </div>
                     </div>
 
                     <div class="body-xs flex w-full flex-col items-center gap-3 text-center leading-tight">
                         <p>
-                            &copy; {{ new Date().getFullYear() }} Expedia Group
-                            &amp; iShowSpeed. All rights reserved.
+                            &copy; {{ new Date().getFullYear() }} GBRLDEV
+                            &amp; Fortaleza EC. Todos os direitos reservados.
                         </p>
                         <div class="flex flex-wrap justify-center gap-3">
                             <!-- <button
@@ -182,21 +175,21 @@ function trackYouTubeClick() {
                         >
                             About
                         </button> -->
-                            <a href="https://www.expedia.com/lp/b/terms-of-service" target="_blank"
+                            <a href="#" target="_blank"
                                 class="uppercase underline faded-text transition-opacity hover:opacity-100">
-                                Terms and Conditions
+                                Termos e Condições
                             </a>
-                            <a href="https://www.expedia.com/legal/privacy" target="_blank"
+                            <a href="#" target="_blank"
                                 class="uppercase underline faded-text transition-opacity hover:opacity-100">
-                                Privacy Policy
+                                Política de Privacidade
                             </a>
                             <button id="ot-sdk-btn"
                                 class="ot-sdk-show-settings uppercase underline faded-text transition-opacity hover:opacity-100">
                                 Cookie Settings
                             </button>
-                            <a href="mailto:ishowspeed@expediagroup.com"
+                            <a href="mailto:gabriel.developed@gmail.com"
                                 class="uppercase underline faded-text transition-opacity hover:opacity-100">
-                                Contact Us
+                                Fale Conosco
                             </a>
                         </div>
                     </div>
@@ -209,14 +202,19 @@ function trackYouTubeClick() {
 
             <div v-else class="flex h-svh flex-col items-center justify-center gap-12 text-center">
                 <h1 data-reveal class="leading-[0.9] font-extrabold tracking-[-0.11em] uppercase lg:tracking-[-0.22em]">
-                    <span class="display-md font-normal">Conheça os lugares</span><br />
-                    <SpeedText class="mt-2 h-auto w-full text-yellow-400" />
+                    <span class="display-md font-normal">ACOMPANHE O MAIOR TIME DO NORDESTE</span><br />
+                    <FortalezaText class="mt-2 h-auto w-full text-yellow-400" />
                 </h1>
 
-                <div data-reveal class="flex items-center justify-center gap-4">
-                    <!-- <Expedia class="h-6 w-auto" /> -->
-                    <IconX class="size-5 text-yellow-400" />
-                    <!-- <Speed class="h-6 w-auto" /> -->
+                <div data-reveal class="flex flex-col items-center justify-center gap-4">
+                    <h2 class="display-sm leading-[0.9] font-extrabold tracking-[-0.02em] uppercase">
+                        Time de glória e tradição
+                    </h2>
+                    <!-- <div class="flex items-center gap-4">
+                        <Expedia class="h-6 w-auto" />
+                        <IconX class="size-5 text-yellow-400" />
+                        <Speed class="h-6 w-auto" />
+                    </div> -->
                 </div>
 
                 <Button data-reveal class="min-w-40" :disabled="!globalStore.globeReady"
