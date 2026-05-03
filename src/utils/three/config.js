@@ -45,9 +45,9 @@ export const CLIP_CARD_STACK_SCALE = 0.15; // stack offset relative to card size
 export const CHIP_SCALE = 0.45; // count chip size relative to card size
 
 // ─── Globe colours & fill ────────────────────────────────────────────────────
-export const COUNTRIES_FILL_COLOR = 0xffe679;
-export const COUNTRIES_HOVER_COLOR = 0xfff4c2;
-export const COUNTRIES_BORDER_COLOR = 0x6b9fdb;
+export const COUNTRIES_FILL_COLOR = 0xe1251b;
+export const COUNTRIES_HOVER_COLOR = 0xffffff;
+export const COUNTRIES_BORDER_COLOR = 0x005696;
 export const RESTING_BORDER_OPACITY = 0.5;
 export const FILL_MAX_OPACITY = 0.55;
 export const FILL_ELEVATION = 1;
