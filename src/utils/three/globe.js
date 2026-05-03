@@ -281,12 +281,14 @@ export default class ThreeGlobe {
             const countriesMap = new Map();
             const features = [];
             const usStateCoords = [];
+            const braStateCoords = [];
 
             for (const feature of data) {
                 const code = feature.properties?.code;
                 if (!code) continue;
 
                 const isUS = code === "USA";
+                const isBRA = code === "BRA";
                 let lines = [];
 
                 if (feature.geometry.type === "Polygon") {
@@ -302,6 +304,8 @@ export default class ThreeGlobe {
                     });
                     if (isUS) {
                         usStateCoords.push(feature.geometry.coordinates);
+                    } else if (isBRA) {
+                        braStateCoords.push(feature.geometry.coordinates);
                     } else {
                         this.rawFeatures.set(code, feature.geometry);
                     }
@@ -319,6 +323,8 @@ export default class ThreeGlobe {
                     });
                     if (isUS) {
                         usStateCoords.push(...feature.geometry.coordinates);
+                    } else if (isBRA) {
+                        braStateCoords.push(...feature.geometry.coordinates);
                     } else {
                         this.rawFeatures.set(code, feature.geometry);
                     }
@@ -334,6 +340,13 @@ export default class ThreeGlobe {
                 this.rawFeatures.set("USA", {
                     type: "MultiPolygon",
                     coordinates: usStateCoords,
+                });
+            }
+
+            if (braStateCoords.length > 0) {
+                this.rawFeatures.set("BRA", {
+                    type: "MultiPolygon",
+                    coordinates: braStateCoords,
                 });
             }
 
