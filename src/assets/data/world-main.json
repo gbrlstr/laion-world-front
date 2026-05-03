@@ -121447,7 +121447,7 @@
             "name": "Acre",
             "state": "AC",
             "subdivision": "state",
-            "iso_3166_2": "BR-AC"
+            "iso_3166_2": "Acre"
         }
     },
     {
@@ -124211,7 +124211,7 @@
             "name": "Alagoas",
             "state": "AL",
             "subdivision": "state",
-            "iso_3166_2": "BR-AL"
+            "iso_3166_2": "AL"
         }
     },
     {
@@ -136611,7 +136611,7 @@
             "name": "Amazonas",
             "state": "AM",
             "subdivision": "state",
-            "iso_3166_2": "BR-AM"
+            "iso_3166_2": "Amazonas"
         }
     },
     {
@@ -140971,7 +140971,7 @@
             "name": "Amapá",
             "state": "AP",
             "subdivision": "state",
-            "iso_3166_2": "BR-AP"
+            "iso_3166_2": "Amapá"
         }
     },
     {
@@ -157127,7 +157127,7 @@
             "name": "Bahia",
             "state": "BA",
             "subdivision": "state",
-            "iso_3166_2": "BR-BA"
+            "iso_3166_2": "BA"
         }
     },
     {
@@ -161707,7 +161707,7 @@
             "name": "Ceará",
             "state": "CE",
             "subdivision": "state",
-            "iso_3166_2": "BR-CE"
+            "iso_3166_2": "CE"
         }
     },
     {
@@ -166271,7 +166271,7 @@
             "name": "Distrito Federal",
             "state": "DF",
             "subdivision": "state",
-            "iso_3166_2": "BR-DF"
+            "iso_3166_2": "DF"
         }
     },
     {
@@ -170843,7 +170843,7 @@
             "name": "Espírito Santo",
             "state": "ES",
             "subdivision": "state",
-            "iso_3166_2": "BR-ES"
+            "iso_3166_2": "ES"
         }
     },
     {
@@ -188159,7 +188159,7 @@
             "name": "Goiás",
             "state": "GO",
             "subdivision": "state",
-            "iso_3166_2": "BR-GO"
+            "iso_3166_2": "GO"
         }
     },
     {
@@ -207375,7 +207375,7 @@
             "name": "Maranhão",
             "state": "MA",
             "subdivision": "state",
-            "iso_3166_2": "BR-MA"
+            "iso_3166_2": "MA"
         }
     },
     {
@@ -233255,7 +233255,7 @@
             "name": "Minas Gerais",
             "state": "MG",
             "subdivision": "state",
-            "iso_3166_2": "BR-MG"
+            "iso_3166_2": "MG"
         }
     },
     {
@@ -243291,7 +243291,7 @@
             "name": "Mato Grosso do Sul",
             "state": "MS",
             "subdivision": "state",
-            "iso_3166_2": "BR-MS"
+            "iso_3166_2": "Mato Grosso do Sul"
         }
     },
     {
@@ -256511,7 +256511,7 @@
             "name": "Mato Grosso",
             "state": "MT",
             "subdivision": "state",
-            "iso_3166_2": "BR-MT"
+            "iso_3166_2": "MT"
         }
     },
     {
@@ -272639,7 +272639,7 @@
             "name": "Pará",
             "state": "PA",
             "subdivision": "state",
-            "iso_3166_2": "BR-PA"
+            "iso_3166_2": "Pará"
         }
     },
     {
@@ -278271,7 +278271,7 @@
             "name": "Paraíba",
             "state": "PB",
             "subdivision": "state",
-            "iso_3166_2": "BR-PB"
+            "iso_3166_2": "PB"
         }
     },
     {
@@ -286343,7 +286343,7 @@
             "name": "Pernambuco",
             "state": "PE",
             "subdivision": "state",
-            "iso_3166_2": "BR-PE"
+            "iso_3166_2": "PE"
         }
     },
     {
@@ -293419,7 +293419,7 @@
             "name": "Piauí",
             "state": "PI",
             "subdivision": "state",
-            "iso_3166_2": "BR-PI"
+            "iso_3166_2": "PI"
         }
     },
     {
@@ -306319,7 +306319,7 @@
             "name": "Rio de Janeiro",
             "state": "RJ",
             "subdivision": "state",
-            "iso_3166_2": "BR-RJ"
+            "iso_3166_2": "RJ"
         }
     },
     {
@@ -309515,7 +309515,7 @@
             "name": "Rio Grande do Norte",
             "state": "RN",
             "subdivision": "state",
-            "iso_3166_2": "BR-RN"
+            "iso_3166_2": "RN"
         }
     },
     {
@@ -318703,7 +318703,7 @@
             "name": "Rondônia",
             "state": "RO",
             "subdivision": "state",
-            "iso_3166_2": "BR-RO"
+            "iso_3166_2": "Rondônia"
         }
     },
     {
@@ -326667,7 +326667,7 @@
             "name": "Roraima",
             "state": "RR",
             "subdivision": "state",
-            "iso_3166_2": "BR-RR"
+            "iso_3166_2": "Roraima"
         }
     },
     {
@@ -338487,7 +338487,7 @@
             "name": "Rio Grande do Sul",
             "state": "RS",
             "subdivision": "state",
-            "iso_3166_2": "BR-RS"
+            "iso_3166_2": "RS"
         }
     },
     {
@@ -352431,7 +352431,7 @@
             "name": "Santa Catarina",
             "state": "SC",
             "subdivision": "state",
-            "iso_3166_2": "BR-SC"
+            "iso_3166_2": "Santa Catarina"
         }
     },
     {
@@ -354663,7 +354663,7 @@
             "name": "Sergipe",
             "state": "SE",
             "subdivision": "state",
-            "iso_3166_2": "BR-SE"
+            "iso_3166_2": "SE"
         }
     },
     {
@@ -366343,7 +366343,7 @@
             "name": "Tocantins",
             "state": "TO",
             "subdivision": "state",
-            "iso_3166_2": "BR-TO"
+            "iso_3166_2": "Tocantins"
         }
     },
     {
@@ -443191,7 +443191,7 @@
             "name": "Paraná",
             "state": "PR",
             "subdivision": "state",
-            "iso_3166_2": "BR-PR"
+            "iso_3166_2": "PR"
         }
     },
     {
@@ -667647,7 +667647,7 @@
             "name": "São Paulo",
             "state": "SP",
             "subdivision": "state",
-            "iso_3166_2": "BR-SP"
+            "iso_3166_2": "SP"
         }
     },
   {
