@@ -73,10 +73,10 @@ const units = computed(() => {
     const diff = Math.max(0, LAUNCH_AT - now.value);
     const s = Math.floor(diff / 1000);
     return [
-        { label: "Days", value: Math.floor(s / 86400) },
+        { label: "Dias", value: Math.floor(s / 86400) },
         { label: "Hrs", value: Math.floor((s % 86400) / 3600) },
         { label: "Min", value: Math.floor((s % 3600) / 60) },
-        { label: "Sec", value: s % 60 },
+        { label: "Seg", value: s % 60 },
     ];
 });
 
@@ -104,9 +104,9 @@ function trackYouTubeClick() {
                     </div> -->
 
                     <h1 class="leading-[0.9] font-extrabold tracking-[-0.11em] uppercase lg:tracking-[-0.22em]">
-                        <span class="display-md font-normal text-fortaleza-blue">ACOMPANHE O MAIOR TIME DO
-                            NORDESTE</span><br />
-                        <FortalezaText class="mt-2 h-auto w-full text-fortaleza-red" />
+                        <span class="display-md font-normal text-white text-glow-blue">A JORNADA DO LEÃO PELO
+                            MUNDO</span><br />
+                        <FortalezaText class="mt-2 h-auto w-full text-fortaleza-red text-glow-red" />
                     </h1>
                 </div>
 
@@ -186,7 +186,7 @@ function trackYouTubeClick() {
                             </a>
                             <button id="ot-sdk-btn"
                                 class="ot-sdk-show-settings uppercase underline faded-text transition-opacity hover:opacity-100">
-                                Cookie Settings
+                                Configurações de Cookies
                             </button>
                             <a href="mailto:gabriel.developed@gmail.com"
                                 class="uppercase underline faded-text transition-opacity hover:opacity-100">
@@ -203,31 +203,30 @@ function trackYouTubeClick() {
 
             <div v-else class="flex h-svh flex-col items-center justify-center gap-12 text-center">
                 <h1 data-reveal class="leading-[0.9] font-extrabold tracking-[-0.11em] uppercase lg:tracking-[-0.22em]">
-                    <span class="display-md font-normal text-fortaleza-gradient">ACOMPANHE O MAIOR TIME DO
-                        NORDESTE</span><br />
-                    <FortalezaText class="mt-2 h-auto w-full text-fortaleza-red" />
+                    <span class="display-md font-normal text-white text-glow-blue">A JORNADA DO LEÃO PELO
+                        MUNDO</span><br />
+                    <FortalezaText class="mt-2 h-auto w-full text-fortaleza-red text-glow-red" />
                 </h1>
 
-                <div data-reveal class="flex flex-col items-center justify-center gap-4">
+                <div data-reveal class="flex max-w-2xl flex-col items-center justify-center gap-6">
                     <h2
-                        class="display-sm leading-[0.9] font-extrabold tracking-[-0.02em] uppercase text-fortaleza-blue">
-                        Time de glória e tradição
+                        class="display-sm leading-[0.9] font-extrabold tracking-[-0.02em] uppercase text-white text-glow-blue">
+                        A história escrita em cada continente
                     </h2>
-                    <!-- <div class="flex items-center gap-4">
-                        <Expedia class="h-6 w-auto" />
-                        <IconX class="size-5 text-yellow-400" />
-                        <Speed class="h-6 w-auto" />
-                    </div> -->
+                    <p class="body-lg text-white max-w-xl text-balance">
+                        Explore as conquistas internacionais, os estádios históricos e acompanhe a trajetória global do
+                        Tricolor de Aço.
+                    </p>
                 </div>
 
                 <Button data-reveal class="min-w-40" :disabled="!globalStore.globeReady"
                     @click="globalStore.startPlaying()">
                     <Transition name="fade" mode="out-in">
-                        <span v-if="globalStore.globeReady" key="start">
+                        <span v-if="globalStore.globeReady" key="start" class="cursor-pointer">
                             ACOMPANHAR AGORA
                         </span>
                         <span v-else key="loading" class="loading-dots">
-                            Loading<span class="transition-opacity duration-200"
+                            Preparando o Mapa<span class="transition-opacity duration-200"
                                 :class="{ 'opacity-0': dotCount < 1 }">.</span><span
                                 class="transition-opacity duration-200"
                                 :class="{ 'opacity-0': dotCount < 2 }">.</span><span

@@ -2116,10 +2116,18 @@
   }
 
   .text-fortaleza-gradient {
-    background: linear-gradient(to right, var(--color-fortaleza-blue), var(--color-fortaleza-red));
+    background: linear-gradient(to right, #ffffff, var(--color-fortaleza-blue), var(--color-fortaleza-red));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+  }
+
+  .text-glow-blue {
+    text-shadow: 0 0 20px rgba(0, 86, 150, 0.5);
+  }
+
+  .text-glow-red {
+    text-shadow: 0 0 20px rgba(225, 37, 27, 0.5);
   }
 
   .capitalize {
