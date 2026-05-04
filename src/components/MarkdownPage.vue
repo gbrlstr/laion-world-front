@@ -58,34 +58,74 @@ onMounted(async () => {
 </template>
 
 <style scoped>
-.markdown :deep(h1),
-.markdown :deep(h2),
-.markdown :deep(h3),
-.markdown :deep(h4) {
-    font-size: var(--text-body-md, 1rem);
-    line-height: 0.8;
+.markdown {
+    padding-bottom: 2rem;
+}
+
+.markdown :deep(h1) {
+    font-size: 1.25rem;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: #fff;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.markdown :deep(h2) {
+    font-size: 1rem;
+    line-height: 1.2;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: #fff;
     font-weight: 700;
     text-transform: uppercase;
-    color: #fff;
-    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 0.5rem;
+}
+
+.markdown :deep(h3) {
+    font-size: 0.875rem;
+    line-height: 1.2;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: var(--color-fortaleza-red, #e1251b);
+    font-weight: 700;
+    text-transform: uppercase;
 }
 
 .markdown :deep(p) {
-    margin-bottom: 1rem;
-}
-
-.markdown :deep(p:last-child) {
-    margin-bottom: 0;
-}
-
-.markdown :deep(ul) {
-    list-style: disc;
-    padding-left: 1.25rem;
-    margin-bottom: 1rem;
+    margin-bottom: 1.25rem;
+    line-height: 1.6;
 }
 
 .markdown :deep(strong) {
     color: #fff;
-    font-weight: 600;
+    font-weight: 700;
+}
+
+.markdown :deep(hr) {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 2rem 0;
+}
+
+.markdown :deep(a) {
+    color: var(--color-fortaleza-blue, #005696);
+    text-decoration: underline;
+    transition: opacity 0.2s;
+}
+
+.markdown :deep(a:hover) {
+    opacity: 0.8;
+}
+
+.markdown :deep(ul) {
+    margin-bottom: 1.5rem;
+    padding-left: 1.25rem;
+}
+
+.markdown :deep(li) {
+    margin-bottom: 0.5rem;
+    list-style-type: disc;
 }
 </style>

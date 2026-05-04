@@ -2,7 +2,7 @@
 
 Bem-vindo ao **Fortaleza Team World**, uma plataforma interativa criada para celebrar a grandeza do **Fortaleza Esporte Clube** e sua torcida apaixonada que ultrapassa fronteiras.
 
-Este projeto utiliza tecnologias modernas de visualização 3D para mapear a presença tricolor em cada continente, permitindo que torcedores de qualquer lugar do mundo se sintam parte dessa história centenária.
+O intuito deste projeto é mostrar os lugares históricos por onde o Fortaleza já passou — desde estádios em competições internacionais até locais marcantes da nossa trajetória. Além disso, queremos dar visibilidade aos torcedores espalhados pelo mundo: em breve, você poderá marcar sua localização e mostrar que torce pelo Leão, não importa onde esteja.
 
 ---
 
@@ -14,7 +14,7 @@ Este projeto utiliza tecnologias modernas de visualização 3D para mapear a pre
 
 ### 2. Como os dados são coletados?
 
-Os dados apresentados são baseados em métricas de engajamento da comunidade e interações voluntárias de torcedores mapeados ao redor do mundo.
+O projeto é alimentado por informações históricas de jogos do clube e, futuramente, por interações dos próprios usuários que poderão registrar seu apoio ao redor do mundo.
 
 ### 3. Quem desenvolveu este site?
 
