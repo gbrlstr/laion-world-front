@@ -65,7 +65,7 @@ function handleBack() {
                 class="body-xs border-marine-500 text-marine-800 relative isolate flex min-w-[calc(var(--cell-x)*2)] items-center justify-center gap-2 border-r bg-red-400 text-center font-bold uppercase"
                 @click="handleBack()">
                 <IconArrowLeft class="size-4" />
-                <span>Back</span>
+                <span class="mt-2">Voltar</span>
             </button>
             <button v-for="link in navLinks" :key="link.name" :class="[
                 'body-xs border-marine-500 before:from-marine-600 relative isolate flex min-w-[calc(var(--cell-x)*2)] items-center justify-center gap-2 border-r text-center font-bold uppercase transition-colors before:absolute before:inset-0 before:-z-1 before:bg-linear-to-t before:to-transparent before:opacity-0 before:transition-opacity',
@@ -74,7 +74,7 @@ function handleBack() {
                     : 'before:opacity-0 hover:before:opacity-50',
             ]" @click="navigate(link)">
                 <component :is="link.icon" class="size-4" />
-                {{ link.label }}
+                <span class="mt-2">{{ link.label }}</span>
             </button>
         </nav>
 

@@ -8,9 +8,9 @@ import IconSpeedIcon from '@/components/icons/SpeedIcon.vue'
 export const navLinks = [
   { label: 'Explore', name: 'explore', icon: IconMap },
   { label: 'Jogadores', name: 'players', icon: IconTrophy },
+  { label: 'Curiosidades', name: 'trivia', icon: IconFlame },
   { label: 'Settings', name: 'settings', icon: IconSettings },
   //   { label: 'Achievements', name: 'achievements', icon: IconTrophy },
-  //   { label: 'Trivia', name: 'trivia', icon: IconFlame },
   //   { label: 'Vote', name: 'vote', icon: IconCheckmark },
   //   { label: 'Meet Speed', name: 'help', icon: IconSpeedIcon },
 ]

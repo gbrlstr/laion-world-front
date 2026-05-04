@@ -8,6 +8,7 @@ import Explore from '@/pages/Explore.vue'
 import Settings from '@/pages/Settings.vue'
 import Players from '@/pages/Players.vue'
 import About from '@/pages/About.vue'
+import Trivia from '@/pages/Trivia.vue'
 
 const routes = [
   {
@@ -16,9 +17,10 @@ const routes = [
     children: [
       { path: "", name: "landing", component: { render: () => null } },
       { path: "explore", name: "explore", component: Explore },
-      { path: "settings", name: "settings", component: Settings },
+      { path: "trivia", name: "trivia", component: Trivia },
       { path: "players", name: "players", component: Players },
       { path: "about", name: "about", component: About },
+      { path: "settings", name: "settings", component: Settings },
       {
         path: "/:catchAll(.*)",
         name: "404",
