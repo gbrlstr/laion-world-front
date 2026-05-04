@@ -4,7 +4,8 @@ import {
     Scene,
     WebGLRenderer,
     Timer,
-    LinearSRGBColorSpace,
+    SRGBColorSpace,
+    ACESFilmicToneMapping,
 } from "three";
 
 export default class ThreeEngine {
@@ -54,7 +55,9 @@ export default class ThreeEngine {
 
         this.renderer.setSize(this.sizes.width, this.sizes.height);
         this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.75));
-        this.renderer.outputColorSpace = LinearSRGBColorSpace;
+        this.renderer.outputColorSpace = SRGBColorSpace;
+        this.renderer.toneMapping = ACESFilmicToneMapping;
+        this.renderer.toneMappingExposure = 1.25;
     }
 
     setupScene() {

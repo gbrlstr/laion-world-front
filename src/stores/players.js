@@ -242,7 +242,7 @@ export const usePlayersStore = defineStore('players', {
         position: 'Centroavante',
       },
     ],
-    selectedPlayerId: 'lucas-sasha',
+    selectedPlayerId: 'joao-ricardo',
   }),
 
   getters: {

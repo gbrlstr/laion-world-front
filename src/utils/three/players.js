@@ -1,5 +1,5 @@
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
-import { Group, AmbientLight, DirectionalLight, PointLight } from 'three'
+import { Group, AmbientLight, DirectionalLight, PointLight, HemisphereLight } from 'three'
 import { usePlayersStore } from '@/stores/players'
 import { watch } from 'vue'
 import { gsap } from 'gsap'
@@ -37,20 +37,25 @@ export default class ThreePlayers {
   }
 
   setupLights() {
-    const ambient = new AmbientLight(0xffffff, 1.5)
-    this.lights.add(ambient)
+    // Professional Studio Lighting Setup
+    // 1. Hemisphere Light: Natural environmental light
+    const hemiLight = new HemisphereLight(0xffffff, 0x444444, 2.0)
+    this.lights.add(hemiLight)
 
-    const directional = new DirectionalLight(0xffffff, 2.5)
-    directional.position.set(5, 10, 7.5)
-    this.lights.add(directional)
+    // 2. Key Light: Main frontal light
+    const keyLight = new DirectionalLight(0xffffff, 3.0)
+    keyLight.position.set(2, 5, 5)
+    this.lights.add(keyLight)
 
-    const directional2 = new DirectionalLight(0xffffff, 1.5)
-    directional2.position.set(-5, 5, -5)
-    this.lights.add(directional2)
+    // 3. Fill Light: Softens shadows from the side
+    const fillLight = new PointLight(0xffffff, 2.0)
+    fillLight.position.set(-5, 2, 5)
+    this.lights.add(fillLight)
 
-    const point = new PointLight(0xffffff, 10, 10)
-    point.position.set(0, 0, 5)
-    this.lights.add(point)
+    // 4. Rim Light: Highlights edges from behind
+    const rimLight = new DirectionalLight(0xffffff, 2.5)
+    rimLight.position.set(-2, 3, -5)
+    this.lights.add(rimLight)
   }
 
   async updatePlayer(id) {
