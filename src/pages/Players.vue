@@ -80,7 +80,7 @@ const globalStore = useGlobalStore();
 .sidebar-left {
   pointer-events: auto;
   width: 280px;
-  max-height: calc(100% - 15rem);
+  /* max-height: calc(100% - 16rem); */
   overflow: hidden;
   /* Constraint height to avoid footer */
   display: flex;
@@ -98,7 +98,7 @@ const globalStore = useGlobalStore();
 
 /* Sidebar Left Styles */
 .header-section {
-  margin-bottom: 2rem;
+  margin-top: 4rem;
 }
 
 .title {
@@ -115,7 +115,7 @@ const globalStore = useGlobalStore();
 }
 
 .subtitle {
-  color: var(--color-marine-300);
+  color: var(--color-marine-50);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 2px;
@@ -154,6 +154,7 @@ const globalStore = useGlobalStore();
 }
 
 .player-item {
+  width: 250px;
   background: rgba(2, 12, 27, 0.4);
   border: 1px solid rgba(255, 255, 255, 0.05);
   padding: 0.5rem 0.8rem;
@@ -290,5 +291,123 @@ const globalStore = useGlobalStore();
 .details-slide-leave-to {
   opacity: 0;
   transform: translateX(50px);
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+  .players-page {
+    padding: 2rem;
+  }
+
+  .sidebar-left {
+    width: 240px;
+  }
+
+  .sidebar-right {
+    width: 280px;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .player-full-name {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .players-page {
+    padding: 1rem;
+    padding-top: 5rem;
+    /* Space for a possible header */
+  }
+
+  .players-ui-layout {
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .sidebar-left {
+    width: 100%;
+    max-height: 250px;
+    margin-bottom: 1rem;
+    margin-top: -2.3rem;
+  }
+
+  .header-section {
+    margin-top: 1rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .subtitle {
+    text-align: center;
+  }
+
+  .list-container {
+    mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+  }
+
+  .players-list-v {
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 1rem 0;
+    gap: 1rem;
+    scrollbar-width: none;
+  }
+
+  .players-list-v::-webkit-scrollbar {
+    display: none;
+  }
+
+  .player-item {
+    width: 160px;
+    flex-shrink: 0;
+    transform: none !important;
+    padding: 0.8rem;
+    clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%);
+  }
+
+  .sidebar-right {
+    width: 100%;
+    padding-bottom: 2rem;
+  }
+
+  .details-panel {
+    padding: 1.5rem;
+    border-right: none;
+    border-top: 4px solid var(--color-fortaleza-red);
+    background: rgba(2, 12, 27, 0.9);
+  }
+
+  .player-full-name {
+    font-size: 1.8rem;
+  }
+
+  .stats-box {
+    margin-top: 1.5rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  .stat-row {
+    flex: 1 1 100px;
+  }
+
+  .large-number {
+    font-size: 5rem;
+  }
+}
+
+@media (max-height: 700px) and (min-width: 769px) {
+  .sidebar-left {
+    max-height: calc(100% - 10rem);
+  }
 }
 </style>

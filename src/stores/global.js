@@ -29,16 +29,14 @@ export const useGlobalStore = defineStore('global', {
       description: '',
       icon: '',
     },
+    currentPage: 'explore',
   }),
 
   getters: {
     isPlaying: (state) => state.mode === 'playing',
     isLanding: (state) => state.mode === 'landing',
 
-    activePage() {
-      const name = this.router?.currentRoute?.value?.name
-      return !name || name === 'landing' ? 'explore' : name
-    },
+    activePage: (state) => state.currentPage,
 
     panelActive: (state) => (name) => {
       const panel = state.panels[name]
@@ -51,6 +49,10 @@ export const useGlobalStore = defineStore('global', {
   actions: {
     setPage(page) {
       this.router.push({ name: page })
+    },
+
+    setCurrentPage(page) {
+      this.currentPage = !page || page === 'landing' ? 'explore' : page
     },
 
     toggleMobile(delta) {

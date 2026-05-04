@@ -110,7 +110,7 @@ export default class ThreePlayers {
     // Rise up effect
     model.position.y = -2.0 // Start below
     gsap.to(model.position, {
-      y: 0, // Final position (centered)
+      y: 1.0, // Final position (centered)
       duration: 0.8,
       ease: 'power2.out',
     })

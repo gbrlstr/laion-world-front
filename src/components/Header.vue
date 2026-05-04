@@ -78,7 +78,7 @@ function handleBack() {
             </button>
         </nav>
 
-        <!-- <div class="header--nav-brand flex items-center justify-center gap-4">
+        <div class="header--nav-brand flex items-center justify-center gap-4">
             <Expedia class="h-5 w-auto lg:h-6" />
             <IconX class="size-5 text-fortaleza-red lg:size-6" />
             <Speed class="h-5 w-auto lg:h-6" />
@@ -88,7 +88,7 @@ function handleBack() {
             @click="globalStore.toggleMenu()">
             <IconX v-if="globalStore.menuOpen" class="size-6 text-fortaleza-red" />
             <IconMenu v-else class="size-6 text-fortaleza-red" />
-        </button> -->
+        </button>
     </header>
 </template>
 
@@ -96,7 +96,7 @@ function handleBack() {
 header {
     grid-column: 1 / -1;
     grid-row: 1 / span 1;
-    z-index: 2;
+    z-index: 100;
 
     display: grid;
     grid-template-columns: subgrid;

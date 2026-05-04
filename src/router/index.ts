@@ -49,6 +49,9 @@ router.beforeEach((to) => {
   const global = useGlobalStore();
   const isPageRoute = to.name && to.name !== "landing" && to.name !== "404";
 
+  // Update current page for UI tracking
+  global.setCurrentPage(to.name);
+
   if (isPageRoute && global.mode === "landing") {
     if (global.globeReady) {
       global.mode = "playing";
