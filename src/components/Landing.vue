@@ -208,14 +208,14 @@ function trackYouTubeClick() {
                     <FortalezaText class="mt-2 h-auto w-full text-fortaleza-red text-glow-red" />
                 </h1>
 
-                <div data-reveal class="flex max-w-2xl flex-col items-center justify-center gap-6">
+                <div data-reveal class="flex max-w-197.5 flex-col items-center justify-center gap-6">
                     <h2
                         class="display-sm leading-[0.9] font-extrabold tracking-[-0.02em] uppercase text-white text-glow-blue">
-                        A história escrita em cada continente
+                        Do Castelão ao mundo, a força do Tricolor ressoa!
                     </h2>
                     <p class="body-lg text-white max-w-xl text-balance">
-                        Explore as conquistas internacionais, os estádios históricos e acompanhe a trajetória global do
-                        Tricolor de Aço.
+                        Explore os jogos atuais, os estádios históricos e acompanhe a trajetória global do
+                        Tricolor de Aço e seus torcedores.
                     </p>
                 </div>
 

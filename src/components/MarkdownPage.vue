@@ -15,20 +15,28 @@ const loading = ref(true);
 
 const resolvedTitle = computed(() => props.title ?? apiTitle.value);
 
-marked.setOptions({ gfm: true, breaks: true });
+// Dynamically import all markdown files from the assets folder
+const modules = import.meta.glob("../assets/markdown/*.md", {
+    query: "?raw",
+    import: "default",
+    eager: false,
+});
 
 onMounted(async () => {
     try {
-        const { data } = await window.axios.get(`/api/page/${props.slug}`);
-        console.log("DATA TESTE", data);
+        const path = `../assets/markdown/${props.slug}.md`;
+        const loadMd = modules[path];
 
-        if (typeof data === "string") {
+        if (loadMd) {
+            const data = await loadMd();
             html.value = data ? marked.parse(data) : "";
         } else {
-            apiTitle.value = data?.title ?? "";
-            const md = data?.content;
-            html.value = md ? marked.parse(md) : "";
+            console.error(`Markdown file not found: ${path}`);
+            html.value = `<p class="text-red-500">Erro: Arquivo "${props.slug}.md" não encontrado.</p>`;
         }
+    } catch (error) {
+        console.error("Failed to load markdown", error);
+        html.value = `<p class="text-red-500">Erro ao carregar o conteúdo.</p>`;
     } finally {
         loading.value = false;
     }
@@ -43,7 +51,7 @@ onMounted(async () => {
                 <path d="M22 12a10 10 0 0 0-10-10" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
             </svg>
         </div>
-        <section v-else class="markdown body-sm leading-[1.4] faded-text">
+        <section v-else class="markdown body-sm leading-[1.4] faded-text mt-10">
             <div v-html="html" />
         </section>
     </LegalPanel>

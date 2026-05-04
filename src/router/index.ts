@@ -6,6 +6,8 @@ import { useGlobalStore } from '@/stores/global'
 /* Pages */
 import Explore from '@/pages/Explore.vue'
 import Settings from '@/pages/Settings.vue'
+import Players from '@/pages/Players.vue'
+import About from '@/pages/About.vue'
 
 const routes = [
   {
@@ -15,7 +17,8 @@ const routes = [
       { path: "", name: "landing", component: { render: () => null } },
       { path: "explore", name: "explore", component: Explore },
       { path: "settings", name: "settings", component: Settings },
-      { path: "players", name: "players", component: () => import('@/pages/Players.vue') },
+      { path: "players", name: "players", component: Players },
+      { path: "about", name: "about", component: About },
       {
         path: "/:catchAll(.*)",
         name: "404",

@@ -182,11 +182,11 @@ onUnmounted(() => {
   <div class="grid" ref="grid">
     <div ref="cloudsLayer" class="clouds-layer pointer-events-none fixed inset-0">
       <img class="cloud absolute -top-[200px] -right-[150px] h-[702px] w-[1052px] opacity-10"
-        src="@/assets/images/elements/clouds.png" alt="" />
-      <img class="cloud absolute right-0 bottom-0 h-[379px] w-[568px] opacity-10"
-        src="@/assets/images/elements/clouds.png" alt="" />
+        src="@/assets/elements/clouds.png" alt="" />
+      <img class="cloud absolute right-0 bottom-0 h-[379px] w-[568px] opacity-10" src="@/assets/elements/clouds.png"
+        alt="" />
       <img class="cloud absolute -bottom-[43px] -left-[279px] h-[515px] w-[772px] opacity-10"
-        src="@/assets/images/elements/clouds.png" alt="" />
+        src="@/assets/elements/clouds.png" alt="" />
     </div>
     <Header v-if="!globalStore.isLanding" />
     <MobileMenu v-if="!globalStore.isLanding" />

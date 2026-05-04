@@ -22,9 +22,9 @@ function handleClose() {
                 {{ title }}
             </p>
             <button
-                class="border-fortaleza-blue-dark shadow-fortaleza-blue-dark flex size-8 shrink-0 items-center justify-center rounded-[4px] border-2 bg-fortaleza-red shadow-[0_4px_0]"
+                class="border-marine-600 shadow-marine-600 flex size-8 shrink-0 items-center justify-center rounded-[4px] border-2 bg-fortaleza-red shadow-[0_4px_0]"
                 @click="handleClose">
-                <IconX class="text-white size-3" />
+                <IconX class="text-marine-600 size-3" />
             </button>
         </div>
 

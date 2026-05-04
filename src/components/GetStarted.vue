@@ -35,18 +35,19 @@ const GET_STARTED_PAGES = ["explore", "achievements", "settings"];
                 </p>
             </div>
             <div class="body-xs flex w-full flex-col gap-2 leading-tight lg:gap-3">
-                <p class="opacity-60 mt-2">
+                <p class="text-md opacity-40 font-bold tracking-wider leading-tight mt-2">
+                    Este é um projeto experimental independente feito com amor pela nação tricolor.
+                    Não possuímos nenhum vínculo oficial com o Fortaleza Esporte Clube.
+                </p>
+                <p class="opacity-60">
                     &copy; {{ new Date().getFullYear() }} Desenvolvido por <a href="https://gbrldev.com" target="_blank"
                         class="text-white underline font-bold">GBRLDEV</a>.
                 </p>
-                <p class="text-[10px] opacity-40 uppercase font-bold tracking-wider leading-tight">
-                    Este é um projeto experimental independente feito com amor pela nação tricolor.
-                    Não possuímos vínculo oficial com o Fortaleza Esporte Clube.
-                </p>
-                <div class="flex flex-wrap gap-3">
-                    <span class="faded-text uppercase underline transition-opacity hover:opacity-100 cursor-pointer">
+                <div class="flex flex-wrap mt-2 gap-2">
+                    <router-link :to="{ name: 'about' }"
+                        class="faded-text uppercase underline transition-opacity hover:opacity-100">
                         Sobre
-                    </span>
+                    </router-link>
                     <!-- <a href="#" target="_blank"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
                         Termos e Condições
