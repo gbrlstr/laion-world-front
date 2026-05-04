@@ -19,46 +19,50 @@ const GET_STARTED_PAGES = ["explore", "achievements", "settings"];
             GET_STARTED_PAGES.includes(globalStore.activePage)
         "
             class="get-started bg-marine-800 border-marine-500 relative isolate flex flex-col justify-between border-r p-6">
-            <div class="border-marine-500 flex flex-col gap-2.5 lg:gap-8 lg:border-b lg:pb-7.5">
+            <div class="border-marine-500 flex flex-col gap-2.5 lg:gap-5 lg:border-b lg:pb-7.5">
                 <p class="h5 leading-[0.9] font-bold uppercase">
-                    Acompanhe o Leão
+                    O Fortaleza
                     <br />
                     <span class="font-extrabold text-fortaleza-red">
-                        de onde estiver
+                        em todo o mundo
                     </span>
                 </p>
-                <p class="body-sm leading-none">
-                    <a href="https://fortaleza1918.com.br" target="_blank" class="text-white underline">Apoie o seu time</a>
-                    e faça parte dessa história. Siga o
-                    <span class="text-fortaleza-blue underline">@FortalezaEC</span>
-                    nas redes sociais para atualizações.
+                <p class="body-sm leading-relaxed">
+                    Explore a presença da torcida tricolor em cada canto do planeta.
+                    <a href="https://fortaleza1918.com.br" target="_blank" class="text-white underline font-bold">Apoie
+                        o seu time</a>
+                    e ajude a expandir nossa história além das fronteiras.
                 </p>
             </div>
             <div class="body-xs flex w-full flex-col gap-2 leading-tight lg:gap-3">
-                <p>
-                    &copy; {{ new Date().getFullYear() }} GBRLDEV &amp;
-                    Fortaleza EC. Todos os direitos reservados.
+                <p class="opacity-60 mt-2">
+                    &copy; {{ new Date().getFullYear() }} Desenvolvido por <a href="https://gbrldev.com" target="_blank"
+                        class="text-white underline font-bold">GBRLDEV</a>.
+                </p>
+                <p class="text-[10px] opacity-40 uppercase font-bold tracking-wider leading-tight">
+                    Este é um projeto experimental independente feito com amor pela nação tricolor.
+                    Não possuímos vínculo oficial com o Fortaleza Esporte Clube.
                 </p>
                 <div class="flex flex-wrap gap-3">
                     <span class="faded-text uppercase underline transition-opacity hover:opacity-100 cursor-pointer">
                         Sobre
                     </span>
-                    <a href="#" target="_blank"
+                    <!-- <a href="#" target="_blank"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
                         Termos e Condições
-                    </a>
+                    </a> -->
                     <a href="#" target="_blank"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
                         Política de Privacidade
                     </a>
-                    <button id="ot-sdk-btn"
+                    <!-- <button id="ot-sdk-btn"
                         class="ot-sdk-show-settings faded-text uppercase underline transition-opacity hover:opacity-100">
                         Configurações de Cookies
-                    </button>
-                    <a href="mailto:gabriel.developed@gmail.com"
+                    </button> -->
+                    <!-- <a href="mailto:gabriel.developed@gmail.com"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
                         Fale Conosco
-                    </a>
+                    </a> -->
                 </div>
             </div>
             <IconArrowUpRight class="absolute top-4 right-4 h-5 text-fortaleza-red" />
