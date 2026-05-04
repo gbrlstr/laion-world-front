@@ -17,7 +17,7 @@ function close() {
         <div class="settings-panel bg-marine-800 border-marine-500 flex flex-col gap-10 p-6 lg:border-l">
             <div class="flex items-center justify-between">
                 <p class="h6 leading-[0.9] font-bold tracking-tight uppercase">
-                    Settings
+                    Configurações
                 </p>
                 <button
                     class="border-marine-600 shadow-marine-600 flex size-8 items-center justify-center rounded-[4px] border-2 bg-yellow-400 shadow-[0_4px_0]"
@@ -32,25 +32,25 @@ function close() {
                     :model-value="globeStore.showLocked"
                     @update:model-value="globeStore.toggleLocked()"
                 /> -->
-                <ToggleInput label="Show Routes" :model-value="globeStore.showLines"
+                <ToggleInput label="Voos" :model-value="globeStore.showLines"
                     @update:model-value="globeStore.toggleLines()" />
                 <!-- <ToggleInput
                     label="Sound"
                     :model-value="globalStore.soundOn"
                     @update:model-value="globalStore.toggleSound()"
                 /> -->
-                <ToggleInput label="Auto Rotate" :model-value="globeStore.autoRotateEnabled"
+                <ToggleInput label="Rotação Automática" :model-value="globeStore.autoRotateEnabled"
                     @update:model-value="globeStore.toggleAutoRotate()" />
             </div>
 
             <div class="flex flex-col gap-4">
-                <a href="https://www.expedia.com/lp/b/terms-of-service" target="_blank" rel="noopener noreferrer"
+                <a href="#" target="_blank" rel="noopener noreferrer"
                     class="body-sm font-extrabold tracking-wide text-yellow-400 uppercase">
-                    Terms and conditions
+                    Termos e Condições
                 </a>
-                <a href="https://www.expedia.com/legal/privacy" target="_blank" rel="noopener noreferrer"
+                <a href="#" target="_blank" rel="noopener noreferrer"
                     class="body-sm font-extrabold tracking-wide text-yellow-400 uppercase">
-                    Privacy Policy
+                    Política de Privacidade
                 </a>
             </div>
         </div>
