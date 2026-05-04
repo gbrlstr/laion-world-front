@@ -14,6 +14,7 @@ import {
   TextureLoader,
   Color,
 } from 'three'
+import { gsap } from 'gsap'
 
 import {
   computeBBox,
@@ -132,6 +133,8 @@ export default class ThreeGlobe {
     this._setupComplete = false
     this._engineReady = false
     this._voteMode = false
+    this._yOffset = 0
+    this._yOffsetTarget = 0
 
     this.markers = new GlobeMarkers()
     this._heatMap = new GlobeHeatMap(
@@ -500,6 +503,27 @@ export default class ThreeGlobe {
 
   setShowLines(show) {
     this.markers.setShowLines(show)
+  }
+
+  descend() {
+    console.log('[ThreeGlobe] DESCENDING')
+    this.setInteractionEnabled(false)
+    gsap.killTweensOf(this.object3D.position)
+    gsap.to(this.object3D.position, {
+      y: -15,
+      duration: 1.5,
+      ease: 'power2.inOut',
+    })
+  }
+
+  ascend() {
+    console.log('[ThreeGlobe] ASCENDING')
+    gsap.killTweensOf(this.object3D.position)
+    gsap.to(this.object3D.position, {
+      y: 0,
+      duration: 1.2,
+      ease: 'power2.out',
+    })
   }
 
   get morphT() {

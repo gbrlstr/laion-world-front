@@ -54,7 +54,9 @@ export function useCamera() {
                           ? "achievements"
                           : page === "vote"
                             ? "vote"
-                            : "default",
+                            : page === "players"
+                              ? "players"
+                              : "default",
                 );
                 cameraRig.transitionToPlaying();
             } else {
@@ -78,6 +80,8 @@ export function useCamera() {
                 cameraRig.setPlayingPreset("achievements");
             } else if (page === "vote") {
                 cameraRig.setPlayingPreset("vote");
+            } else if (page === "players") {
+                cameraRig.setPlayingPreset("players");
             } else if (
                 page === "explore" ||
                 prevPage === "trivia" ||

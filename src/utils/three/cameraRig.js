@@ -532,9 +532,10 @@ export default class CameraRig {
                     this._resetControlsVelocity();
                     this.controls.enabled = !this._controlsLocked;
                 }
-                if (this._pendingYRot) {
-                    this._yRotBaseCamPos.copy(this._playingPos);
-                    this._yRotBaseLookAt.copy(this._playingLookAt);
+                if (this._pendingYRot || (this._yRotAllowed && !this._yRotDragging)) {
+                    console.log(`[CameraRig] Enabling yRotation (pending: ${this._pendingYRot})`);
+                    this._yRotBaseCamPos.copy(this.engine.camera.position);
+                    this._yRotBaseLookAt.copy(this._currentLookAt);
                     this._yRotAngle = 0;
                     this._yRotAllowed = true;
                     this._pendingYRot = false;
@@ -629,6 +630,7 @@ export default class CameraRig {
     }
 
     _onPointerDown = (e) => {
+        console.log(`[CameraRig] PointerDown: yRotAllowed=${this._yRotAllowed}, transitioning=${this._transitioning}`);
         if (!this._yRotAllowed || this._transitioning) return;
         this._yRotDragging = true;
         this._yRotLastX = e.clientX;

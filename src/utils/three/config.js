@@ -97,4 +97,10 @@ export const PLAYING_PRESETS = {
         lookAt: new Vector3(0, 0, 0),
         lockControls: false,
     },
+    players: {
+        pos: new Vector3(0, 0, 4.5),
+        lookAt: new Vector3(0, 1.0, 0), // Look at chest level
+        lockControls: true,
+        yRotation: true,
+    },
 };

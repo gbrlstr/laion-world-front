@@ -15,6 +15,7 @@ const routes = [
       { path: "", name: "landing", component: { render: () => null } },
       { path: "explore", name: "explore", component: Explore },
       { path: "settings", name: "settings", component: Settings },
+      { path: "players", name: "players", component: () => import('@/pages/Players.vue') },
       {
         path: "/:catchAll(.*)",
         name: "404",

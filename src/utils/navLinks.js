@@ -11,5 +11,6 @@ export const navLinks = [
   //   { label: 'Trivia', name: 'trivia', icon: IconFlame },
   //   { label: 'Vote', name: 'vote', icon: IconCheckmark },
   { label: 'Settings', name: 'settings', icon: IconSettings },
+  { label: 'Jogadores', name: 'players', icon: IconTrophy },
   //   { label: 'Meet Speed', name: 'help', icon: IconSpeedIcon },
 ]
