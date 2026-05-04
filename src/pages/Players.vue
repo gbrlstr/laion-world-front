@@ -18,13 +18,9 @@ const globalStore = useGlobalStore();
 
         <div class="list-container">
           <div class="players-list-v">
-            <button
-              v-for="player in playersStore.allPlayers"
-              :key="player.id"
-              class="player-item"
+            <button v-for="player in playersStore.allPlayers" :key="player.id" class="player-item"
               :class="{ active: playersStore.selectedPlayerId === player.id }"
-              @click="playersStore.selectPlayer(player.id)"
-            >
+              @click="playersStore.selectPlayer(player.id)">
               <div class="item-number">{{ player.number }}</div>
               <div class="item-info">
                 <div class="item-name">{{ player.name }}</div>
@@ -54,7 +50,7 @@ const globalStore = useGlobalStore();
                 <span class="value">#{{ playersStore.selectedPlayer.number }}</span>
               </div>
             </div>
-            
+
             <div class="decoration-elements">
               <div class="large-number">{{ playersStore.selectedPlayer.number }}</div>
             </div>
@@ -71,7 +67,7 @@ const globalStore = useGlobalStore();
   inset: 0;
   pointer-events: none;
   z-index: 5;
-  padding: 4rem;
+  padding: 2rem 4rem;
 }
 
 .players-ui-layout {
@@ -81,11 +77,23 @@ const globalStore = useGlobalStore();
   width: 100%;
 }
 
-.sidebar-left, .sidebar-right {
+.sidebar-left {
+  pointer-events: auto;
+  width: 280px;
+  max-height: calc(100% - 15rem);
+  overflow: hidden;
+  /* Constraint height to avoid footer */
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-right {
   pointer-events: auto;
   width: 320px;
   display: flex;
   flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 6rem;
 }
 
 /* Sidebar Left Styles */
@@ -118,33 +126,43 @@ const globalStore = useGlobalStore();
   flex: 1;
   overflow: hidden;
   position: relative;
-  mask-image: linear-gradient(to bottom, transparent, black 5%, black 90%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, black 2%, black 98%, transparent);
 }
 
 .players-list-v {
   height: 100%;
   overflow-y: auto;
   padding: 1rem 0;
+  padding-right: 8px;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-  scrollbar-width: none;
+  gap: 0.4rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-fortaleza-red) rgba(255, 255, 255, 0.05);
 }
 
 .players-list-v::-webkit-scrollbar {
-  display: none;
+  width: 3px;
+}
+
+.players-list-v::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.players-list-v::-webkit-scrollbar-thumb {
+  background: var(--color-fortaleza-red);
 }
 
 .player-item {
   background: rgba(2, 12, 27, 0.4);
   border: 1px solid rgba(255, 255, 255, 0.05);
-  padding: 0.75rem 1rem;
+  padding: 0.5rem 0.8rem;
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.8rem;
   cursor: pointer;
   transition: all 0.3s ease;
-  clip-path: polygon(0 0, 100% 0, 95% 100%, 0 100%);
+  clip-path: polygon(0 0, 100% 0, 96% 100%, 0 100%);
   text-align: left;
 }
 
@@ -186,10 +204,8 @@ const globalStore = useGlobalStore();
   text-transform: uppercase;
 }
 
-/* Sidebar Right Styles */
 .sidebar-right {
-  justify-content: flex-end;
-  padding-bottom: 4rem;
+  /* Alinhado via grid, removido styles redundantes */
 }
 
 .details-panel {
@@ -261,7 +277,8 @@ const globalStore = useGlobalStore();
 }
 
 /* Animations */
-.details-slide-enter-active, .details-slide-leave-active {
+.details-slide-enter-active,
+.details-slide-leave-active {
   transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
