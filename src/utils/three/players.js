@@ -115,8 +115,10 @@ export default class ThreePlayers {
       ease: 'power2.out',
     })
 
-    // Reset rotation
-    this.activeModel.rotation.set(0, 0, 0)
+    // Ajuste a rotação inicial aqui!
+    // Como o modelo vem "de lado" no arquivo .glb original, aplicamos um ângulo para ele iniciar de frente.
+    // Tente valores como -Math.PI / 4, -Math.PI / 6, ou -0.8 etc para achar o centro exato do rosto.
+    this.activeModel.rotation.set(0, -1.5, 0)
   }
 
   ascend() {
@@ -139,9 +141,7 @@ export default class ThreePlayers {
   }
 
   update(delta) {
-    if (this.activeModel) {
-      this.activeModel.rotation.y += delta * 0.2
-    }
+    // O modelo fica parado, a câmera é quem vai girar em volta dele ao arrastar!
   }
 
   dispose() {

@@ -256,6 +256,7 @@ export default class CameraRig {
     }
 
     setPlayingPreset(name) {
+        this._activePreset = name;
         const preset = this.engine.isMobile
             ? (PLAYING_PRESETS[`${name}Mobile`] ?? PLAYING_PRESETS.default)
             : (PLAYING_PRESETS[name] ?? PLAYING_PRESETS.default);
@@ -661,6 +662,18 @@ export default class CameraRig {
 
         if (this._autoRotateEnabled) {
             this._yRotAngle += ACHIEVEMENT_AUTO_ROTATE_SPEED * delta;
+        }
+
+        // Se for a página de jogadores, travar o giro para não dar 360
+        if (this._activePreset === "players" || this._activePreset === "playersMobile") {
+            const maxAngle = Math.PI / 3; // 60 graus para cada lado
+            if (this._yRotAngle > maxAngle) {
+                this._yRotAngle = maxAngle;
+                this._yRotDelta = 0;
+            } else if (this._yRotAngle < -maxAngle) {
+                this._yRotAngle = -maxAngle;
+                this._yRotDelta = 0;
+            }
         }
 
         this._applyYRotation();

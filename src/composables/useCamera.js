@@ -28,6 +28,8 @@ export function useCamera() {
             );
         } else if (page === "settings") {
             cameraRig.setAutoRotate(globeStore.autoRotateEnabled);
+        } else if (page === "players") {
+            cameraRig.setAutoRotate(false);
         } else {
             cameraRig.setAutoRotate(true);
         }
