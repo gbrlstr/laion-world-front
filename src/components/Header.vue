@@ -7,6 +7,9 @@ import IconX from "@/components/icons/X.vue";
 import IconMenu from "@/components/icons/Menu.vue";
 import IconArrowLeft from "@/components/icons/ArrowLeft.vue";
 import { navLinks } from "../utils/navLinks";
+import imgPortal from "@/assets/elements/BANNER-PORTAL-LEAO-TRANSPARENTE-PNG.webp";
+import imgLeao from "@/assets/elements/leao.png";
+import imgSocio from "@/assets/elements/socioTorcedor.png";
 
 const globalStore = useGlobalStore();
 const triviaStore = useTriviaStore();
@@ -79,9 +82,19 @@ function handleBack() {
         </nav>
 
         <div class="header--nav-brand flex items-center justify-center gap-4">
-            <Expedia class="h-5 w-auto lg:h-6" />
-            <IconX class="size-5 text-fortaleza-red lg:size-6" />
-            <Speed class="h-5 w-auto lg:h-6" />
+
+            <div class="flex items-center gap-4 ml-5 border-l border-marine-500 pl-4">
+                <a href="https://www.leao1918.com.br" target="_blank" class="hover:scale-110 transition-transform">
+                    <img :src="imgLeao" alt="Fortaleza EC" class="h-8 lg:h-10 w-auto" />
+                </a>
+                <a href="https://sociofortaleza.com.br/" target="_blank" class="hover:scale-110 transition-transform">
+                    <img :src="imgSocio" alt="Sócio Torcedor" class="h-8 lg:h-10 w-auto" />
+                </a>
+                <a href="https://transparencia.fortaleza1918.com.br/portal-saf/" target="_blank"
+                    class="hover:scale-110 transition-transform">
+                    <img :src="imgPortal" alt="Portal do Leão" class="h-8 lg:h-10 w-10" />
+                </a>
+            </div>
         </div>
 
         <button class="header--burger border-marine-500 items-center justify-center border-l text-white"
