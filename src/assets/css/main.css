@@ -77,8 +77,7 @@
 
 @font-face {
   font-family: Centra No2;
-  src: url(https://speed-cdn.expedia.com/fonts/CentraNo2-Book-BF646c26909250a.otf)
-    format('opentype');
+  src: url(@/assets/fonts/CentraNo2-Book.otf) format('opentype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -86,8 +85,7 @@
 
 @font-face {
   font-family: Centra No2;
-  src: url(https://speed-cdn.expedia.com/fonts/CentraNo2-Medium-BF646c269063c2a.otf)
-    format('opentype');
+  src: url(@/assets/fonts/CentraNo2-Medium.otf) format('opentype');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -95,8 +93,7 @@
 
 @font-face {
   font-family: Centra No2;
-  src: url(https://speed-cdn.expedia.com/fonts/CentraNo2-Bold-BF646c26907bd1a.otf)
-    format('opentype');
+  src: url(@/assets/fonts/CentraNo2-Bold.otf) format('opentype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -104,8 +101,7 @@
 
 @font-face {
   font-family: Centra No2;
-  src: url(https://speed-cdn.expedia.com/fonts/CentraNo2-Extrabold-BF646c2690c2902.otf)
-    format('opentype');
+  src: url(@/assets/fonts/CentraNo2-Extrabold.otf) format('opentype');
   font-weight: 800;
   font-style: normal;
   font-display: swap;

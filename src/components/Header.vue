@@ -1,8 +1,6 @@
 <script setup>
 import { useGlobalStore } from "@/stores/global";
 import { useTriviaStore } from "@/stores/trivia";
-import Expedia from "@/components/logos/Expedia.vue";
-import Speed from "@/components/logos/Speed.vue";
 import IconX from "@/components/icons/X.vue";
 import IconMenu from "@/components/icons/Menu.vue";
 import IconArrowLeft from "@/components/icons/ArrowLeft.vue";
@@ -83,7 +81,7 @@ function handleBack() {
 
         <div class="header--nav-brand flex items-center justify-center gap-4">
 
-            <div class="flex items-center gap-4 ml-5 border-l border-marine-500 pl-4">
+            <div class="hidden md:flex items-center gap-4 ml-5 border-l border-marine-500 pl-4">
                 <a href="https://www.leao1918.com.br" target="_blank" class="hover:scale-110 transition-transform">
                     <img :src="imgLeao" alt="Fortaleza EC" class="h-8 lg:h-10 w-auto" />
                 </a>

@@ -1,10 +1,6 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted, nextTick, watch } from "vue";
 import { gsap } from "gsap";
-import Expedia from "@/components/logos/Expedia.vue";
-import Speed from "@/components/logos/Speed.vue";
-import IconX from "@/components/icons/X.vue";
-import SpeedText from "@/components/logos/SpeedText.vue";
 import FortalezaText from "@/components/logos/FortalezaText.vue";
 
 import Button from "@/components/Button.vue";
@@ -97,12 +93,6 @@ function trackYouTubeClick() {
         <Transition name="landing-fade" mode="out-in">
             <div v-if="globalStore.countdown" class="landing-grid">
                 <div data-reveal class="landing-grid__top flex flex-col items-center justify-center gap-10 text-center">
-                    <!-- <div class="flex items-center justify-center gap-4">
-                        <Expedia class="h-6 w-auto" />
-                        <IconX class="size-5 text-yellow-400" />
-                        <Speed class="h-6 w-auto" />
-                    </div> -->
-
                     <h1 class="leading-[0.9] font-extrabold tracking-[-0.11em] uppercase lg:tracking-[-0.22em]">
                         <span class="display-md font-normal text-white text-glow-blue">A JORNADA DO LEÃO PELO
                             MUNDO</span><br />
@@ -169,13 +159,6 @@ function trackYouTubeClick() {
                             &amp; Fortaleza EC. Todos os direitos reservados.
                         </p>
                         <div class="flex flex-wrap justify-center gap-3">
-                            <!-- <button
-                            type="button"
-                            class="uppercase underline faded-text transition-opacity hover:opacity-100"
-                            @click="showAbout = true"
-                        >
-                            About
-                        </button> -->
                             <a href="#" target="_blank"
                                 class="uppercase underline faded-text transition-opacity hover:opacity-100">
                                 Termos e Condições

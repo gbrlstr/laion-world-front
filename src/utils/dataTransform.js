@@ -40,7 +40,7 @@ export function mergeWorldTours(world, tours) {
           stopMap.set(key, {
             latitude: city.latitude,
             longitude: city.longitude,
-            speed: !!stop.speed,
+            laion: !!stop.laion,
             clips: stop.clips ?? [],
             stadium: stop.stadium ?? null,
             competition: stop.competition ?? null,
@@ -112,7 +112,7 @@ export function transformContinents(continents) {
         unlockDate: city.unlocked_at,
 
         description: city.description ?? null,
-        speed: !!city.speed,
+        laion: !!city.laion,
         clips: city.clips ?? [],
         activities: city.activities ?? [],
 

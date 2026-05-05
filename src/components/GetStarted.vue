@@ -46,30 +46,27 @@ const GET_STARTED_PAGES = ["explore", "achievements", "settings"];
                     de celebração da cultura tricolor.
                 </p>
                 <p class="opacity-60">
-                    &copy; {{ new Date().getFullYear() }} Desenvolvido por <a href="https://gbrldev.com" target="_blank"
-                        class="text-white underline font-bold">GBRLDEV</a>.
+                    &copy; {{ new Date().getFullYear() }} desenvolvido por <a href="https://gbrldev.com" target="_blank"
+                        class="text-white underline font-bold">GBRLDEV</a>. Todo o conteúdo relacionado ao Fortaleza
+                    EC é de propriedade do Fortaleza Esporte Clube.
                 </p>
                 <div class="flex flex-wrap mt-2 gap-2">
                     <router-link :to="{ name: 'about' }"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
                         Sobre
                     </router-link>
-                    <!-- <a href="#" target="_blank"
+                    <router-link :to="{ name: 'privacy' }"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
-                        Termos e Condições
-                    </a> -->
-                    <a href="#" target="_blank"
-                        class="faded-text uppercase underline transition-opacity hover:opacity-100">
-                        Política de Privacidade
-                    </a>
+                        Privacidade
+                    </router-link>
                     <!-- <button id="ot-sdk-btn"
                         class="ot-sdk-show-settings faded-text uppercase underline transition-opacity hover:opacity-100">
                         Configurações de Cookies
                     </button> -->
-                    <!-- <a href="mailto:gabriel.developed@gmail.com"
+                    <a href="mailto:gabriel.developed@gmail.com"
                         class="faded-text uppercase underline transition-opacity hover:opacity-100">
-                        Fale Conosco
-                    </a> -->
+                        Contato
+                    </a>
                 </div>
             </div>
             <IconArrowUpRight class="absolute top-4 right-4 h-5 text-fortaleza-red" />
@@ -98,6 +95,12 @@ const GET_STARTED_PAGES = ["explore", "achievements", "settings"];
 @media (max-width: 1024px) {
     .get-started {
         grid-column: 1 / -1;
+    }
+}
+
+@media (min-height: 768px) {
+    .get-started {
+        grid-row: -7 / -1;
     }
 }
 </style>

@@ -266,7 +266,7 @@ function trackFlight() {
                             ]
                             : []),
                         ...(activities.length > 0
-                            ? [{ id: 'speed', label: 'Activities' }]
+                            ? [{ id: 'laion', label: 'Activities' }]
                             : []),
                     ]" :key="tab.id" :class="[
                         'body-sm flex h-10 flex-1 items-center justify-center border-b-2 px-2 py-4 font-medium uppercase transition-colors lg:px-6',
@@ -279,8 +279,7 @@ function trackFlight() {
                 </div>
 
                 <!-- Summary block: description + stats (visible on hover & details) -->
-                <div v-if="!showDetails || activeTab === 'info'"
-                    class="flex shrink-0 flex-col gap-6 px-6 pb-4">
+                <div v-if="!showDetails || activeTab === 'info'" class="flex shrink-0 flex-col gap-6 px-6 pb-4">
                     <!-- Country description (hover/summary) -->
                     <p v-if="!showDetails && activeCountryData?.description" class="body-sm max-lg:pt-4">
                         {{ activeCountryData.description }}
@@ -311,12 +310,18 @@ function trackFlight() {
                     <!-- Conteúdo da Aba INFO -->
                     <div v-if="activeTab === 'info'" class="flex flex-col gap-10">
                         <div v-if="activeCity?.guide_url" data-reveal class="flex flex-col gap-3">
-                            <p class="body-sm faded-text leading-none font-bold uppercase">Stay like Speed</p>
-                            <a :href="expediaStore.href(activeCity.guide_url)" target="_blank" class="flex w-full items-center overflow-clip">
-                                <img v-if="activeCity.guide_image" :src="activeCity.guide_image" class="bg-marine-400 size-16 shrink-0 object-cover" />
-                                <div class="-hotel-card bg-marine-600 flex grow flex-col justify-center gap-2 px-6 py-4">
-                                    <p class="h8 leading-none font-extrabold text-yellow-400 uppercase">Book hotels in {{ activeCountry }}</p>
-                                    <p class="body-xs faded-text leading-none font-bold uppercase">Explore stays on Expedia</p>
+                            <p class="body-sm faded-text leading-none font-bold uppercase">Stay like Fortaleza</p>
+                            <a :href="expediaStore.href(activeCity.guide_url)" target="_blank"
+                                class="flex w-full items-center overflow-clip">
+                                <img v-if="activeCity.guide_image" :src="activeCity.guide_image"
+                                    class="bg-marine-400 size-16 shrink-0 object-cover" />
+                                <div
+                                    class="-hotel-card bg-marine-600 flex grow flex-col justify-center gap-2 px-6 py-4">
+                                    <p class="h8 leading-none font-extrabold text-yellow-400 uppercase">Book hotels in
+                                        {{ activeCountry
+                                        }}</p>
+                                    <p class="body-xs faded-text leading-none font-bold uppercase">Explore stays on
+                                        Expedia</p>
                                 </div>
                             </a>
                         </div>
@@ -325,7 +330,8 @@ function trackFlight() {
                             <p class="body-sm faded-text leading-none font-bold uppercase">Activities</p>
                             <ul class="flex w-full flex-col gap-1">
                                 <li v-for="activity in activities" :key="activity.id">
-                                    <a :href="expediaStore.href(activity.guide_url)" target="_blank" class="flex w-full items-center overflow-clip">
+                                    <a :href="expediaStore.href(activity.guide_url)" target="_blank"
+                                        class="flex w-full items-center overflow-clip">
                                         <img :src="activity.guide_image" class="size-16 shrink-0 object-cover" />
                                         <div class="flex grow flex-col gap-2 p-2">
                                             <p class="body-md leading-none font-bold uppercase">{{ activity.name }}</p>
@@ -341,47 +347,61 @@ function trackFlight() {
                     <div v-if="activeTab === 'fans'" class="flex flex-col gap-6">
                         <div class="flex items-center justify-between">
                             <p class="body-sm faded-text font-bold uppercase">Torcida em {{ activeCountry }}</p>
-                            <button v-if="!showFanForm" @click="showFanForm = true" class="body-xs bg-yellow-400 text-marine-800 px-3 py-1 font-bold rounded uppercase">
+                            <button v-if="!showFanForm" @click="showFanForm = true"
+                                class="body-xs bg-yellow-400 text-marine-800 px-3 py-1 font-bold rounded uppercase">
                                 Eu tô aqui!
                             </button>
                         </div>
 
-                        <div v-if="fanFormSuccess" class="bg-green-600/20 text-green-400 p-3 rounded text-center body-sm font-bold uppercase">
+                        <div v-if="fanFormSuccess"
+                            class="bg-green-600/20 text-green-400 p-3 rounded text-center body-sm font-bold uppercase">
                             Foto enviada! Aguardando aprovação.
                         </div>
 
-                        <div v-if="fansStore.error" class="bg-red-600/20 text-red-400 p-3 rounded text-center body-sm font-bold uppercase">
+                        <div v-if="fansStore.error"
+                            class="bg-red-600/20 text-red-400 p-3 rounded text-center body-sm font-bold uppercase">
                             {{ fansStore.error }}
                         </div>
 
-                        <div v-if="showFanForm" class="bg-marine-700 p-4 rounded flex flex-col gap-4 border border-marine-500">
-                            <input v-model="fanEmail" type="email" placeholder="Seu e-mail" class="bg-marine-800 border border-marine-500 p-2 rounded body-sm text-white focus:outline-none focus:border-yellow-400" />
-                            <input type="file" @change="onFileChange" accept="image/*" class="body-xs text-marine-400" />
+                        <div v-if="showFanForm"
+                            class="bg-marine-700 p-4 rounded flex flex-col gap-4 border border-marine-500">
+                            <input v-model="fanEmail" type="email" placeholder="Seu e-mail"
+                                class="bg-marine-800 border border-marine-500 p-2 rounded body-sm text-white focus:outline-none focus:border-yellow-400" />
+                            <input type="file" @change="onFileChange" accept="image/*"
+                                class="body-xs text-marine-400" />
                             <div class="flex gap-2">
-                                <button @click="submitFanForm" :disabled="fansStore.loading" class="flex-1 bg-yellow-400 text-marine-800 py-2 font-bold rounded uppercase disabled:opacity-50">
+                                <button @click="submitFanForm" :disabled="fansStore.loading"
+                                    class="flex-1 bg-yellow-400 text-marine-800 py-2 font-bold rounded uppercase disabled:opacity-50">
                                     {{ fansStore.loading ? 'Enviando...' : 'Enviar' }}
                                 </button>
-                                <button @click="showFanForm = false" class="px-4 border border-marine-500 py-2 font-bold rounded uppercase">
+                                <button @click="showFanForm = false"
+                                    class="px-4 border border-marine-500 py-2 font-bold rounded uppercase">
                                     X
                                 </button>
                             </div>
                         </div>
 
-                        <div v-if="fansStore.fans.length === 0 && !fansStore.loading" class="text-center py-10 opacity-50 border border-dashed border-marine-500 rounded">
+                        <div v-if="fansStore.fans.length === 0 && !fansStore.loading"
+                            class="text-center py-10 opacity-50 border border-dashed border-marine-500 rounded">
                             <p class="body-sm">Nenhum torcedor registrado ainda.</p>
                         </div>
 
                         <!-- Grid de fotos (Desktop) ou Carrossel (Mobile) -->
                         <div v-if="fansStore.fans.length > 0">
                             <div v-if="!isMobile" class="grid grid-cols-2 gap-4">
-                                <div v-for="fan in fansStore.fans" :key="fan.id" class="aspect-square bg-marine-700 rounded overflow-hidden cursor-pointer group" @click="openPhoto(fansStore.getPhotoUrl(fan.photoFilename))">
-                                    <img :src="fansStore.getPhotoUrl(fan.photoFilename)" class="w-full h-full object-cover transition-transform group-hover:scale-110" />
+                                <div v-for="fan in fansStore.fans" :key="fan.id"
+                                    class="aspect-square bg-marine-700 rounded overflow-hidden cursor-pointer group"
+                                    @click="openPhoto(fansStore.getPhotoUrl(fan.photoFilename))">
+                                    <img :src="fansStore.getPhotoUrl(fan.photoFilename)"
+                                        class="w-full h-full object-cover transition-transform group-hover:scale-110" />
                                 </div>
                             </div>
                             <Swiper v-else :slides-per-view="2.2" :space-between="12">
                                 <SwiperSlide v-for="fan in fansStore.fans" :key="fan.id">
-                                    <div class="aspect-square bg-marine-700 rounded overflow-hidden" @click="openPhoto(fansStore.getPhotoUrl(fan.photoFilename))">
-                                        <img :src="fansStore.getPhotoUrl(fan.photoFilename)" class="w-full h-full object-cover" />
+                                    <div class="aspect-square bg-marine-700 rounded overflow-hidden"
+                                        @click="openPhoto(fansStore.getPhotoUrl(fan.photoFilename))">
+                                        <img :src="fansStore.getPhotoUrl(fan.photoFilename)"
+                                            class="w-full h-full object-cover" />
                                     </div>
                                 </SwiperSlide>
                             </Swiper>
@@ -390,15 +410,18 @@ function trackFlight() {
 
                     <!-- Conteúdo da Aba CLIPS (Mobile) -->
                     <div v-if="activeTab === 'clips'" class="-mx-6">
-                        <Swiper :slides-per-view="1.2" :space-between="12" :slides-offset-before="24" :slides-offset-after="24">
+                        <Swiper :slides-per-view="1.2" :space-between="12" :slides-offset-before="24"
+                            :slides-offset-after="24">
                             <SwiperSlide v-for="(clip, i) in clips" :key="i">
-                                <button type="button" class="flex w-full cursor-pointer flex-col text-left" @click="openClip(clip)">
+                                <button type="button" class="flex w-full cursor-pointer flex-col text-left"
+                                    @click="openClip(clip)">
                                     <img :src="clip.poster" class="bg-marine-400 aspect-video w-full object-cover" />
                                     <div class="bg-marine-600 flex flex-col gap-2 p-3">
                                         <p class="body-md leading-none font-bold uppercase">{{ clip.title }}</p>
                                         <div v-if="clip.views" class="flex items-center gap-1">
                                             <IconEye class="size-3" />
-                                            <p class="body-sm leading-none font-bold uppercase">{{ clip.views }} Views</p>
+                                            <p class="body-sm leading-none font-bold uppercase">{{ clip.views }} Views
+                                            </p>
                                         </div>
                                     </div>
                                 </button>
@@ -407,10 +430,11 @@ function trackFlight() {
                     </div>
 
                     <!-- Conteúdo da Aba ACTIVITIES (Mobile) -->
-                    <div v-if="activeTab === 'speed' && activities.length > 0" class="flex flex-col gap-10">
+                    <div v-if="activeTab === 'laion' && activities.length > 0" class="flex flex-col gap-10">
                         <ul class="flex w-full flex-col gap-1">
                             <li v-for="activity in activities" :key="activity.id">
-                                <a :href="expediaStore.href(activity.guide_url)" target="_blank" class="flex w-full items-center overflow-clip">
+                                <a :href="expediaStore.href(activity.guide_url)" target="_blank"
+                                    class="flex w-full items-center overflow-clip">
                                     <img :src="activity.guide_image" class="size-16 shrink-0 object-cover" />
                                     <div class="flex grow flex-col gap-2 p-2">
                                         <p class="body-md leading-none font-bold uppercase">{{ activity.name }}</p>
@@ -425,11 +449,14 @@ function trackFlight() {
 
             <!-- Lightbox Modal -->
             <Transition name="fade">
-                <div v-if="selectedPhoto" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4 lg:p-10" @click="selectedPhoto = null">
+                <div v-if="selectedPhoto"
+                    class="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4 lg:p-10"
+                    @click="selectedPhoto = null">
                     <button class="absolute top-6 right-6 text-white hover:text-yellow-400">
                         <IconX class="size-8" />
                     </button>
-                    <img :src="selectedPhoto" class="max-w-full max-h-full object-contain shadow-2xl rounded-lg" @click.stop />
+                    <img :src="selectedPhoto" class="max-w-full max-h-full object-contain shadow-2xl rounded-lg"
+                        @click.stop />
                 </div>
             </Transition>
 
@@ -489,6 +516,7 @@ function trackFlight() {
             var(--color-marine-700) 5px,
             var(--color-marine-700) 6px);
 }
+
 .fade-enter-active,
 .fade-leave-active {
     transition: opacity 0.3s ease;
