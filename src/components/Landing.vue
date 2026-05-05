@@ -203,7 +203,7 @@ function trackYouTubeClick() {
 
             <div v-else class="flex h-svh flex-col items-center justify-center gap-12 text-center">
                 <h1 data-reveal class="leading-[0.9] font-extrabold tracking-[-0.11em] uppercase lg:tracking-[-0.22em]">
-                    <span class="display-md font-normal text-white text-glow-blue">A JORNADA DO LEÃO PELO
+                    <span class="display-md font-normal text-white text-glow-blue">O LEÃO CONQUISTA O
                         MUNDO</span><br />
                     <FortalezaText class="mt-2 h-auto w-full text-fortaleza-red text-glow-red" />
                 </h1>
@@ -211,11 +211,11 @@ function trackYouTubeClick() {
                 <div data-reveal class="flex max-w-197.5 flex-col items-center justify-center gap-6">
                     <h2
                         class="display-sm leading-[0.9] font-extrabold tracking-[-0.02em] uppercase text-white text-glow-blue">
-                        Do Castelão ao mundo, a força do Tricolor ressoa!
+                        Nossa torcida não tem fronteiras!
                     </h2>
                     <p class="body-lg text-white max-w-xl text-balance">
-                        Explore os jogos atuais, os estádios históricos e acompanhe a trajetória global do
-                        Tricolor de Aço e seus torcedores.
+                        Uma jornada épica do Pici para todos os continentes. Descubra onde pulsa o coração tricolor,
+                        registre sua presença e faça parte da maior rede de torcedores espalhada pelo planeta.
                     </p>
                 </div>
 
