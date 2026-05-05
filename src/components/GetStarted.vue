@@ -19,7 +19,7 @@ const GET_STARTED_PAGES = ["explore", "achievements", "settings"];
             GET_STARTED_PAGES.includes(globalStore.activePage)
         "
             class="get-started bg-marine-800 border-marine-500 relative isolate flex flex-col justify-between border-r p-6">
-            <div class="border-marine-500 flex flex-col gap-2.5 lg:gap-5 lg:border-b lg:pb-7.5">
+            <div class="border-marine-500 flex flex-col gap-2.5 lg:gap-2 lg:border-b lg:pb-3">
                 <p class="h5 leading-[0.9] font-bold uppercase">
                     O Fortaleza
                     <br />
@@ -38,6 +38,12 @@ const GET_STARTED_PAGES = ["explore", "achievements", "settings"];
                 <p class="text-md opacity-40 font-bold tracking-wider leading-tight mt-2">
                     Este é um projeto experimental independente feito com amor pela nação tricolor.
                     Não possuímos nenhum vínculo oficial com o Fortaleza Esporte Clube.
+                </p>
+                <p class="text-xs opacity-40 leading-tight">
+                    Todas as marcas, logos e imagens relacionadas ao Fortaleza Esporte Clube são de propriedade
+                    exclusiva do clube ou de seus respectivos licenciadores. Os modelos 3D dos jogadores foram criados
+                    de forma independente para este projeto, que utiliza os ativos do clube para fins demonstrativos e
+                    de celebração da cultura tricolor.
                 </p>
                 <p class="opacity-60">
                     &copy; {{ new Date().getFullYear() }} Desenvolvido por <a href="https://gbrldev.com" target="_blank"
@@ -74,7 +80,7 @@ const GET_STARTED_PAGES = ["explore", "achievements", "settings"];
 <style scoped>
 .get-started {
     grid-column: 1 / 7;
-    grid-row: -5 / -1;
+    grid-row: -6 / -1;
     z-index: 2;
 }
 
