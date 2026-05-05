@@ -24,12 +24,24 @@ export const useFansStore = defineStore("fans", {
             }
         },
 
-        async registerFan(email, region, photoFile) {
+        async fetchAllFans() {
+            try {
+                const { data } = await axios.get("/fans");
+                return data;
+            } catch (err) {
+                console.error("Failed to fetch all fans", err);
+                return [];
+            }
+        },
+
+        async registerFan(email, region, photoFile, lat, lng) {
             this.loading = true;
             this.error = null;
             const formData = new FormData();
             formData.append("email", email);
             formData.append("region", region);
+            formData.append("latitude", lat);
+            formData.append("longitude", lng);
             formData.append("photo", photoFile);
 
             try {

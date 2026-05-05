@@ -127,10 +127,26 @@ export function useCamera() {
             if (globalStore.activePage !== "explore") return;
 
             if (name) {
+                // Priority 1: Coordinates already in store (direct click)
+                if (globeStore.selectedLat !== null && globeStore.selectedLng !== null) {
+                    cameraRig.focusOnLatLng(globeStore.selectedLat, globeStore.selectedLng);
+                    return;
+                }
+
+                // Priority 2: Pinned cities (search or fixed points)
                 const city = dataStore.pinnedCities.find(
                     (c) => c.name === name,
                 );
-                if (city) cameraRig.focusOnLatLng(city.lat, city.lng);
+                if (city) {
+                    cameraRig.focusOnLatLng(city.lat, city.lng);
+                    return;
+                }
+
+                // Priority 3: World data (countries without fan markers yet)
+                const country = worldStore.searchableCountries.find(c => c.name === name);
+                if (country && country.latitude && country.longitude) {
+                    cameraRig.focusOnLatLng(Number(country.latitude), Number(country.longitude));
+                }
             } else {
                 cameraRig.clearFocus();
             }

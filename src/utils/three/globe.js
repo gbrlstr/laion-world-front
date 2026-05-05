@@ -106,9 +106,11 @@ export default class ThreeGlobe {
     this._isDragging = false
     this._isPointerOnGlobe = false
 
-    this.onCountryHover = null
-    this.onCountryClick = null
-    this.onPointerMissed = null
+    this.onCountryHover = null;
+    this.onCountryClick = null; // (name, locked, continent, lat, lng)
+    this.onPointerMissed = null;
+
+    this._lastPointerLatLng = { lat: 0, lng: 0 };
 
     this._interactionEnabled = false
     this._activePage = 'explore'
@@ -423,6 +425,22 @@ export default class ThreeGlobe {
     this.markers.hide()
   }
 
+  updateMarkers(dataStore) {
+    if (!this._setupComplete) return
+
+    const pinnedCities = JSON.parse(JSON.stringify(dataStore.pinnedCities))
+    const continentOrder = JSON.parse(JSON.stringify(dataStore.continentOrder))
+    const searchableCities = JSON.parse(JSON.stringify(dataStore.searchableCities))
+
+    this.pinnedMap = new Map(searchableCities.map((c) => [c.name, c]))
+    this.markers.loadData(pinnedCities, continentOrder, this.engine?.isLowPower ?? false)
+
+    // Se estivermos em uma página que deve mostrar marcadores, ativa-os
+    if (this._activePage === 'explore' || this._activePage === 'achievements') {
+      this.markers.show()
+    }
+  }
+
   setShowLocked(show) {
     this._showLocked = show
     this.markers.setShowLocked(show)
@@ -614,11 +632,19 @@ export default class ThreeGlobe {
           clickName,
           pinnedInfo?.locked ?? countryInfo?.locked ?? false,
           pinnedInfo?.continent ?? countryInfo?.continent ?? null,
+          this._lastPointerLatLng.lat,
+          this._lastPointerLatLng.lng,
         )
       } else {
         const pinnedInfo = this.pinnedMap.get(this.hoveredCountry)
         if (pinnedInfo && this.onCountryClick) {
-          this.onCountryClick(this.hoveredCountry, !!pinnedInfo.locked, pinnedInfo.continent)
+          this.onCountryClick(
+            this.hoveredCountry,
+            !!pinnedInfo.locked,
+            pinnedInfo.continent,
+            this._lastPointerLatLng.lat,
+            this._lastPointerLatLng.lng,
+          )
         }
       }
     } else {
@@ -906,6 +932,7 @@ export default class ThreeGlobe {
         let lng = Math.atan2(point.z, -point.x) * (180 / Math.PI) - 180
         if (lng < -180) lng += 360
 
+        this._lastPointerLatLng = { lat, lng }
         countryUnderMouse = findCountryAtLatLng(lat, lng, this.geoFeatures)
       }
     }

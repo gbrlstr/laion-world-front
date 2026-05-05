@@ -71,7 +71,13 @@ function onFileChange(e) {
 
 async function submitFanForm() {
     if (!fanEmail.value || !fanPhoto.value) return;
-    const success = await fansStore.registerFan(fanEmail.value, activeCountry.value, fanPhoto.value);
+    const success = await fansStore.registerFan(
+        fanEmail.value,
+        activeCountry.value,
+        fanPhoto.value,
+        globeStore.selectedLat,
+        globeStore.selectedLng
+    );
     if (success) {
         fanFormSuccess.value = true;
         fanEmail.value = "";
@@ -170,7 +176,7 @@ watch(
 
 watch(activeTab, async (newTab) => {
     if (newTab === 'fans') {
-        fansStore.fetchFans(activeCountry.value);
+        fansStore.fetchFans(activeCity.value?.countryName || activeCountry.value);
     }
     if (!isMobile.value || !showDetails.value) return;
     await nextTick();
@@ -239,7 +245,7 @@ function trackFlight() {
                                 </template>
                             </div>
                             <div class="country-name lg:h3 h4 leading-none font-extrabold text-yellow-400 uppercase">
-                                {{ activeCountry }}
+                                {{ activeCity?.displayName || activeCountry }}
                             </div>
                         </div>
                         <div class="size-8 shrink-0" v-if="showDetails">

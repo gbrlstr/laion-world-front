@@ -241,6 +241,13 @@ export const usePlayersStore = defineStore('players', {
         number: 9,
         position: 'Centroavante',
       },
+      {
+        id: 'caprine',
+        name: 'Thiago Caprine',
+        model: 'carprine.glb',
+        number: 99,
+        position: 'Treinador',
+      },
     ],
     selectedPlayerId: 'joao-ricardo',
   }),

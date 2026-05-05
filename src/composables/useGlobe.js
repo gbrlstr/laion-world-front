@@ -42,7 +42,7 @@ export function useGlobe() {
     }
   }
 
-  function _applyExploreClick(name, locked, continent) {
+  function _applyExploreClick(name, locked, continent, lat = null, lng = null) {
     // Google Analytics Tracking - Clicked Location Pin
     if (typeof window.gtag === 'function') {
       const pinnedCity = dataStore.pinnedCities.find((c) => c.name === name)
@@ -53,7 +53,7 @@ export function useGlobe() {
       })
     }
 
-    globeStore.selectCountry(name, locked, continent)
+    globeStore.selectCountry(name, locked, continent, lat, lng)
     globalStore.showPanel('countryInfo')
     globalStore.showPanel('clips')
 
@@ -70,7 +70,7 @@ export function useGlobe() {
     if (continent) achievementsStore.visit('continent-hopper', continent)
   }
 
-  globe.onCountryClick = (name, locked, continent) => {
+  globe.onCountryClick = (name, locked, continent, lat, lng) => {
     const now = Date.now()
     const isDoubleClick = name === lastClickName && now - lastClickTime < DOUBLE_CLICK_MS
     lastClickName = name
@@ -88,12 +88,12 @@ export function useGlobe() {
     }
 
     if (GLOBE_PAGES.includes(activePage)) {
-      _pendingCountryOnExplore = { name, locked, continent }
+      _pendingCountryOnExplore = { name, locked, continent, lat, lng }
       globalStore.setPage('explore')
       return
     }
 
-    globeStore.selectCountry(name, locked, continent)
+    globeStore.selectCountry(name, locked, continent, lat, lng)
 
     if (
       isDoubleClick &&
@@ -112,7 +112,7 @@ export function useGlobe() {
 
     if (activePage !== 'explore') return
 
-    _applyExploreClick(name, locked, continent)
+    _applyExploreClick(name, locked, continent, lat, lng)
   }
 
   globe.onPointerMissed = () => {
@@ -158,7 +158,7 @@ export function useGlobe() {
     if (page === 'explore') {
       globe.showMarkers()
       globe.setInteractionEnabled(true)
-      globe.setVoteMode(false)
+      globe.setVoteMode(true)
     } else if (page === 'achievements') {
       globe.showMarkers()
       globe.setInteractionEnabled(true)
@@ -204,13 +204,22 @@ export function useGlobe() {
       globalStore.hidePanel('countryInfo')
       globalStore.hidePanel('clips')
       syncMarkers()
-
       if (activePage === 'explore' && _pendingCountryOnExplore) {
-        const { name, locked, continent } = _pendingCountryOnExplore
+        const { name, locked, continent, lat, lng } = _pendingCountryOnExplore
         _pendingCountryOnExplore = null
-        _applyExploreClick(name, locked, continent)
+        _applyExploreClick(name, locked, continent, lat, lng)
       }
     },
+  )
+
+  watch(
+    () => dataStore.pinnedCities,
+    () => {
+      if (globe && globe.updateMarkers) {
+        globe.updateMarkers(dataStore)
+      }
+    },
+    { deep: true },
   )
 
   return { globe }

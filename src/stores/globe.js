@@ -16,6 +16,8 @@ export const useGlobeStore = defineStore("globe", {
         selectedCountry: null,
         selectedContinent: null,
         selectedLocked: false,
+        selectedLat: null,
+        selectedLng: null,
 
         searchOpen: false,
         searchQuery: "",
@@ -34,7 +36,7 @@ export const useGlobeStore = defineStore("globe", {
             if (!q) return [];
             const dataStore = useDataStore();
             return dataStore.searchableCities
-                .filter((c) => c.name.toLowerCase().includes(q))
+                .filter((c) => c.displayName.toLowerCase().includes(q))
                 .slice(0, 8);
         },
 
@@ -55,16 +57,20 @@ export const useGlobeStore = defineStore("globe", {
             this.hoveredContinent = null;
         },
 
-        selectCountry(name, locked, continent) {
+        selectCountry(name, locked, continent, lat = null, lng = null) {
             this.selectedCountry = name;
             this.selectedLocked = locked;
             this.selectedContinent = continent;
+            this.selectedLat = lat;
+            this.selectedLng = lng;
         },
 
         clearSelection() {
             this.selectedCountry = null;
             this.selectedLocked = false;
             this.selectedContinent = null;
+            this.selectedLat = null;
+            this.selectedLng = null;
         },
 
         openSearch() {

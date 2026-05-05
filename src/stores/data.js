@@ -1,37 +1,71 @@
-import { computed } from "vue";
+import { computed, ref, watch } from "vue";
 import { defineStore } from "pinia";
 
 import { useWorldStore } from "./world";
-import { useTourStore } from "./tour";
-import { mergeWorldTours, transformContinents } from "../utils/dataTransform";
+import { useFansStore } from "./fans";
+import { transformContinents } from "../utils/dataTransform";
 
 export const useDataStore = defineStore("data", () => {
     const worldStore = useWorldStore();
-    const tourStore = useTourStore();
+    const fansStore = useFansStore();
+    const approvedFans = ref([]);
 
     const loaded = computed(
-        () => worldStore.loaded && tourStore.tours.length > 0,
+        () => worldStore.loaded
     );
 
-    const _merged = computed(() => {
-        if (!loaded.value) return null;
-        return mergeWorldTours(worldStore.world, tourStore.tours);
+    async function loadFanMarkers() {
+        approvedFans.value = await fansStore.fetchAllFans();
+    }
+
+    watch(loaded, (val) => {
+        if (val) loadFanMarkers();
+    }, { immediate: true });
+
+    const pinnedCities = computed(() => {
+        return approvedFans.value.map(fan => ({
+            id: fan.id,
+            name: fan.region, 
+            displayName: fan.region,
+            countryName: fan.region,
+            countryCode: "BR", 
+            lat: fan.latitude,
+            lng: fan.longitude,
+            continent: "SA", 
+            laion: true,
+            photo: fan.photoFilename,
+            locked: false
+        }));
+    });
+    const continentOrder = computed(() => {
+        const order = {};
+        pinnedCities.value.forEach(c => {
+            if (!order["SA"]) order["SA"] = []; // Agrupando tudo em SA por enquanto ou por continente real
+            order["SA"].push(c.name);
+        });
+        return order;
     });
 
-    const _transformed = computed(() =>
-        _merged.value ? transformContinents(_merged.value) : null,
-    );
+    const searchableCities = computed(() => {
+        return pinnedCities.value.map(c => ({
+            id: c.id,
+            name: c.displayName, // Agora name e displayName são iguais para fans
+            displayName: c.displayName,
+            countryName: c.countryName,
+            countryCode: c.countryCode,
+            locked: c.locked,
+            continent: "SA"
+        }));
+    });
 
-    const pinnedCities = computed(() => _transformed.value?.pinnedCities ?? []);
-    const continentOrder = computed(
-        () => _transformed.value?.continentOrder ?? {},
-    );
-    const searchableCities = computed(
-        () => _transformed.value?.searchableCities ?? [],
-    );
-    const continentLabels = computed(
-        () => _transformed.value?.continentLabels ?? {},
-    );
+    const continentLabels = computed(() => ({
+        "SA": "South America",
+        "NA": "North America",
+        "EU": "Europe",
+        "AF": "Africa",
+        "AS": "Asia",
+        "OC": "Oceania"
+    }));
 
     const countryCodeMap = computed(() => {
         const map = new Map();
