@@ -4,15 +4,24 @@ import axios from 'axios';
 
 const nextMatch = ref(null);
 const lastMatches = ref([]);
+const agendaMatches = ref([]);
 const loading = ref(true);
 
 onMounted(async () => {
     try {
-        const [nextRes, lastRes] = await Promise.all([
-            axios.get('/matches/next'),
+        const [agendaRes, lastRes] = await Promise.all([
+            axios.get('/matches/agenda'),
             axios.get('/matches/last?limit=2')
         ]);
-        nextMatch.value = nextRes.data;
+        
+        const fullAgenda = agendaRes.data || [];
+        const scheduledMatches = fullAgenda.filter(m => m.status === 'scheduled');
+        
+        if (scheduledMatches.length > 0) {
+            nextMatch.value = scheduledMatches[0];
+            agendaMatches.value = scheduledMatches.slice(1, 5); // Show next 4 games in agenda
+        }
+        
         lastMatches.value = lastRes.data;
     } catch (error) {
         console.error("Failed to load matches", error);
@@ -98,6 +107,33 @@ function formatDate(isoString) {
                                 :class="{ 'winner': (match.placarVisitante ?? match.score?.away) > (match.placarMandante ?? match.score?.home) }">
                                 <span class="score-number">{{ match.placarVisitante ?? match.score?.away ?? '-'
                                     }}</span>
+                                <span class="match-team-name">{{ match.visitante || match.awayTeam?.name }}</span>
+                                <img :src="match.escudoVisitante || match.awayTeam?.logo" alt="Away" class="match-logo-small" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Agenda (Próximos Jogos) -->
+            <div class="match-section" v-if="agendaMatches.length > 0">
+                <h3 class="section-title">AGENDA</h3>
+                <div class="last-matches-list">
+                    <div v-for="match in agendaMatches" :key="match.id" class="match-card past-match">
+                        <div class="match-info">
+                            <span class="competition">{{ match.competition }}</span>
+                            <span class="date">{{ formatDate(match.data_realizacao || match.dateTime || match.date) }}</span>
+                        </div>
+
+                        <div class="teams-container past">
+                            <div class="team">
+                                <img :src="match.escudoMandante || match.homeTeam?.logo" alt="Home" class="match-logo-small" />
+                                <span class="match-team-name">{{ match.mandante || match.homeTeam?.name }}</span>
+                            </div>
+
+                            <div class="vs past-vs">x</div>
+
+                            <div class="team">
                                 <span class="match-team-name">{{ match.visitante || match.awayTeam?.name }}</span>
                                 <img :src="match.escudoVisitante || match.awayTeam?.logo" alt="Away" class="match-logo-small" />
                             </div>
