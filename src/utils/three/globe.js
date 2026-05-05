@@ -46,7 +46,8 @@ import {
   HEATMAP_PAINT_STRENGTH,
 } from './config'
 
-import worlddData from '@/assets/data/world-main.json'
+// @ts-ignore - Ignora o erro de tipagem e avisa o Vite para tratar como URL
+import worldDataUrl from '@/assets/data/world-main.json?url'
 
 function lerpToward(current, target, speed, delta, threshold = 0.001) {
   const diff = target - current
@@ -265,13 +266,20 @@ export default class ThreeGlobe {
 
   async fetchGeodata() {
     try {
-      const data = worlddData
+      const response = await fetch(worldDataUrl)
+      const data = await response.json()
 
       const countriesMap = new Map()
       const features = []
       const usStateCoords = []
 
+      let i = 0
       for (const feature of data) {
+        // Pausa a cada 20 itens para não congelar a Main Thread e permitir que a tela (LCP) seja desenhada!
+        if (i++ % 20 === 0) {
+          await new Promise(resolve => setTimeout(resolve, 0));
+        }
+
         let code = feature.properties?.code
         if (!code) continue
 
@@ -779,9 +787,9 @@ export default class ThreeGlobe {
       this.globeTextures[4],
       this._heatMap.texture,
       HEATMAP_LNG_SPACING,
-      this.engine.isLowPower ? 3 : 4,
-      this.engine.isLowPower ? 1 : 4,
-      this.engine.isLowPower ? 1.9 : 1.1,
+      this.engine?.isLowPower ? 3 : 4,
+      this.engine?.isLowPower ? 1 : 4,
+      this.engine?.isLowPower ? 1.9 : 1.1,
     )
 
     if (this.globe.material) {

@@ -45,16 +45,19 @@ export const useScene = () => {
     onMounted(async () => {
         await nextTick();
 
-        engine = new ThreeEngine(canvasRef);
+        // Atrasa levemente a inicialização pesada do WebGL para permitir que a interface e LCP sejam pintados
+        setTimeout(() => {
+            engine = new ThreeEngine(canvasRef);
 
-        engine.addObject(globe);
-        engine.addObject(players);
-        engine.addObject(cameraRig, false);
+            engine.addObject(globe);
+            engine.addObject(players);
+            engine.addObject(cameraRig, false);
 
-        globe.onReady = () =>
-            cameraRig.startEntrance(() => globalStore.setGlobeReady());
-        if (globe.isReady)
-            cameraRig.startEntrance(() => globalStore.setGlobeReady());
+            globe.onReady = () =>
+                cameraRig.startEntrance(() => globalStore.setGlobeReady());
+            if (globe.isReady)
+                cameraRig.startEntrance(() => globalStore.setGlobeReady());
+        }, 150);
     });
 
     onUnmounted(() => {
