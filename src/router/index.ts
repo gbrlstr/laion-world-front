@@ -9,6 +9,7 @@ import Settings from '@/pages/Settings.vue'
 import Players from '@/pages/Players.vue'
 import About from '@/pages/About.vue'
 import Trivia from '@/pages/Trivia.vue'
+import Campeonato from '@/pages/Campeonato.vue'
 
 const routes = [
   {
@@ -19,6 +20,7 @@ const routes = [
       { path: "explore", name: "explore", component: Explore },
       { path: "trivia", name: "trivia", component: Trivia },
       { path: "players", name: "players", component: Players },
+      { path: "campeonato", name: "campeonato", component: Campeonato },
       { path: "about", name: "about", component: About },
       { path: "settings", name: "settings", component: Settings },
       {
