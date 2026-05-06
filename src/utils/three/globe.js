@@ -161,6 +161,8 @@ export default class ThreeGlobe {
 
     this.pinnedMap = new Map(searchableCities.map((c) => [c.name, c]))
     this.countryCodeMap = dataStore.countryCodeMap ?? new Map()
+    
+    // Carrega dados iniciais dos marcadores
     this.markers.loadData(pinnedCities, continentOrder, this.engine?.isLowPower ?? false)
 
     await this._texturePromise
@@ -453,16 +455,15 @@ export default class ThreeGlobe {
   }
 
   updateMarkers(dataStore) {
-    if (!this._setupComplete) return
+    if (!this.markers) return
 
-    const pinnedCities = JSON.parse(JSON.stringify(dataStore.pinnedCities))
-    const continentOrder = JSON.parse(JSON.stringify(dataStore.continentOrder))
-    const searchableCities = JSON.parse(JSON.stringify(dataStore.searchableCities))
+    const pinnedCities = JSON.parse(JSON.stringify(dataStore.pinnedCities || []))
+    const continentOrder = JSON.parse(JSON.stringify(dataStore.continentOrder || {}))
+    const searchableCities = JSON.parse(JSON.stringify(dataStore.searchableCities || []))
 
     this.pinnedMap = new Map(searchableCities.map((c) => [c.name, c]))
     this.markers.loadData(pinnedCities, continentOrder, this.engine?.isLowPower ?? false)
 
-    // Ensure markers are visible if we are in an active page
     if (this._activePage === 'explore' || this._activePage === 'achievements') {
       this.markers.show()
     }

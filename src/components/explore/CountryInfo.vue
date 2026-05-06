@@ -77,14 +77,14 @@ async function submitFanForm() {
         fanPhoto.value,
         globeStore.selectedLat,
         globeStore.selectedLng,
-        globeStore.selectedActualCountry || activeCountry.value
+        globeStore.selectedActualCountry
     );
     if (success) {
         fanFormSuccess.value = true;
         fanEmail.value = "";
         fanPhoto.value = null;
         showFanForm.value = false;
-        
+
         // Atualiza os marcadores no globo e a lista lateral
         dataStore.loadFanMarkers();
         fansStore.fetchFans(activeCity.value?.countryName || activeCountry.value);
@@ -383,7 +383,8 @@ function trackFlight() {
 
                         <div v-if="showFanForm"
                             class="bg-marine-700 p-4 rounded flex flex-col gap-4 border border-marine-500">
-                            <p v-if="globeStore.selectedRegionName || globeStore.selectedRegion" class="body-xs text-yellow-400 font-bold uppercase">
+                            <p v-if="globeStore.selectedRegionName || globeStore.selectedRegion"
+                                class="body-xs text-yellow-400 font-bold uppercase">
                                 Local detectado: {{ globeStore.selectedRegionName || globeStore.selectedRegion }}
                             </p>
                             <input v-model="fanEmail" type="email" placeholder="Seu e-mail"

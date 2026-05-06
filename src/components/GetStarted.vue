@@ -98,7 +98,7 @@ const GET_STARTED_PAGES = ["explore", "achievements", "settings"];
     }
 }
 
-@media (min-height: 768px) {
+@media (max-width: 400px) {
     .get-started {
         grid-row: -7 / -1;
     }

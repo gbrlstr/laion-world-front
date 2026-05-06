@@ -79,20 +79,27 @@ function handleBack() {
             </button>
         </nav>
 
-        <div class="header--nav-brand flex items-center justify-center gap-4">
+        <div class="header--nav-brand flex items-center justify-end px-4 gap-4 h-full">
+            <div class="h-8 w-[1px] bg-marine-500/30 hidden lg:block"></div>
 
-            <div class="hidden md:flex items-center gap-4 ml-5 border-l border-marine-500 pl-4">
-                <a href="https://www.leao1918.com.br" target="_blank" class="hover:scale-110 transition-transform">
-                    <img :src="imgLeao" alt="Fortaleza EC" class="h-8 lg:h-10 w-auto" />
-                </a>
-                <a href="https://sociofortaleza.com.br/" target="_blank" class="hover:scale-110 transition-transform">
-                    <img :src="imgSocio" alt="Sócio Torcedor" class="h-8 lg:h-10 w-auto" />
-                </a>
-                <a href="https://transparencia.fortaleza1918.com.br/portal-saf/" target="_blank"
-                    class="hover:scale-110 transition-transform">
-                    <img :src="imgPortal" alt="Portal do Leão" class="h-8 lg:h-10 w-10" />
-                </a>
-            </div>
+            <a href="https://www.leao1918.com.br" target="_blank"
+                class="flex items-center opacity-70 hover:opacity-100 hover:scale-105 transition-all duration-300">
+                <img :src="imgLeao" alt="Fortaleza EC" class="h-6 lg:h-7 w-auto object-contain" />
+            </a>
+
+            <div class="h-4 w-[1px] bg-marine-500/30"></div>
+
+            <a href="https://sociofortaleza.com.br/" target="_blank"
+                class="flex items-center opacity-70 hover:opacity-100 hover:scale-105 transition-all duration-300">
+                <img :src="imgSocio" alt="Sócio Torcedor" class="h-6 lg:h-7 w-auto object-contain" />
+            </a>
+
+            <div class="h-4 w-[1px] bg-marine-500/30"></div>
+
+            <a href="https://transparencia.fortaleza1918.com.br/portal-saf/" target="_blank"
+                class="flex items-center opacity-70 hover:opacity-100 hover:scale-105 transition-all duration-300">
+                <img :src="imgPortal" alt="Portal do Leão" class="h-7 lg:h-9 w-20 lg:w-24 object-contain" />
+            </a>
         </div>
 
         <button class="header--burger border-marine-500 items-center justify-center border-l text-white"
