@@ -93,10 +93,14 @@ export default class ThreeGlobe {
     this._hoveredSource = null // 'surface' | 'marker'
     this._hoveredIsClipCard = false
     this._selectedCountry = null
+    this._selectedRegion = null
     this._showLocked = true
+    this._interactionEnabled = true
     this._countryMaterials = new Map()
     this._countryGroups = new Map()
     this._countryAnimStates = new Map()
+    this._regionToCountry = new Map()
+    this._regionNames = new Map()
 
     this._hasFinePointer = window.matchMedia('(pointer: fine)').matches
 
@@ -173,6 +177,10 @@ export default class ThreeGlobe {
     this.object3D.add(this.countriesGroup)
     this.object3D.add(this.markers.linesGroup)
     this.object3D.add(this.markers.markersGroup)
+    
+    if (this._activePage === 'explore') {
+      this.markers.show()
+    }
 
     this._setupComplete = true
     this._tryStartEntrance()
@@ -274,6 +282,7 @@ export default class ThreeGlobe {
       const countriesMap = new Map()
       const features = []
       const usStateCoords = []
+      const braStateCoords = []
 
       let i = 0
       for (const feature of data) {
@@ -285,12 +294,18 @@ export default class ThreeGlobe {
         let code = feature.properties?.code
         if (!code) continue
 
-        const isUS = code === 'USA'
-        const isBRA = code === 'BRA'
+        const parentCode = feature.properties?.code
+        const isUS = parentCode === 'USA'
+        const isBRA = parentCode === 'BRA'
 
         // If it's Brazil, use the state code (ISO 3166-2) as the primary identifier
         if (isBRA && feature.properties?.iso_3166_2) {
           code = feature.properties.iso_3166_2
+        }
+
+        this._regionToCountry.set(code, parentCode)
+        if (feature.properties?.name) {
+          this._regionNames.set(code, feature.properties.name)
         }
 
         let lines = []
@@ -305,9 +320,10 @@ export default class ThreeGlobe {
           })
           if (isUS) {
             usStateCoords.push(feature.geometry.coordinates)
-          } else {
-            this.rawFeatures.set(code, feature.geometry)
+          } else if (isBRA) {
+            braStateCoords.push(feature.geometry.coordinates)
           }
+          this.rawFeatures.set(code, feature.geometry)
         } else if (feature.geometry.type === 'MultiPolygon') {
           for (const poly of feature.geometry.coordinates) {
             lines.push(...buildMorphableCountryLines(poly, GLOBE_RADIUS))
@@ -320,9 +336,10 @@ export default class ThreeGlobe {
           })
           if (isUS) {
             usStateCoords.push(...feature.geometry.coordinates)
-          } else {
-            this.rawFeatures.set(code, feature.geometry)
+          } else if (isBRA) {
+            braStateCoords.push(...feature.geometry.coordinates)
           }
+          this.rawFeatures.set(code, feature.geometry)
         }
 
         if (!countriesMap.has(code)) {
@@ -335,6 +352,13 @@ export default class ThreeGlobe {
         this.rawFeatures.set('USA', {
           type: 'MultiPolygon',
           coordinates: usStateCoords,
+        })
+      }
+      
+      if (braStateCoords.length > 0) {
+        this.rawFeatures.set('BRA', {
+          type: 'MultiPolygon',
+          coordinates: braStateCoords,
         })
       }
 
@@ -363,6 +387,9 @@ export default class ThreeGlobe {
       const normalMap = await this.textureLoader.loadAsync(
         new URL('@/assets/threejs/textures/normal_map.webp', import.meta.url).href,
       )
+
+      // Carrega as texturas dos marcadores (pins)
+      await this.markers._loadTextures()
 
       for (const tex of [colorMap, seaMap, specularMap, bumpMap, normalMap]) {
         tex.minFilter = LinearFilter
@@ -435,7 +462,7 @@ export default class ThreeGlobe {
     this.pinnedMap = new Map(searchableCities.map((c) => [c.name, c]))
     this.markers.loadData(pinnedCities, continentOrder, this.engine?.isLowPower ?? false)
 
-    // Se estivermos em uma página que deve mostrar marcadores, ativa-os
+    // Ensure markers are visible if we are in an active page
     if (this._activePage === 'explore' || this._activePage === 'achievements') {
       this.markers.show()
     }
@@ -446,33 +473,49 @@ export default class ThreeGlobe {
     this.markers.setShowLocked(show)
   }
 
-  setSelectedCountry(name, activePage) {
-    const prev = this._selectedCountry
+  setSelectedCountry(name, activePage, region = null) {
+    const prevName = this._selectedCountry
+    const prevRegion = this._selectedRegion
+
+    if (prevName === name && prevRegion === region) return
 
     this._setHovered(null)
     this.markers.setHoveredMarker(null)
 
-    if (prev && prev !== name) {
-      this._setBorderOpacity(prev, RESTING_BORDER_OPACITY)
-      this._setCountryElevation(prev, false)
+    // Clear previous highlighting
+    const prevTarget = prevRegion || prevName
+    if (prevTarget && prevTarget !== (region || name)) {
+      this._setBorderOpacity(prevTarget, RESTING_BORDER_OPACITY)
+      this._setCountryElevation(prevTarget, false)
     }
 
     this._selectedCountry = name
+    this._selectedRegion = region
+    
     this.markers.setActiveMarker(name ?? null)
     this.markers.setActiveClipCard(name ?? null)
 
-    if (name) {
-      this._setBorderOpacity(name, 1)
-      this._setCountryElevation(name, true)
+    const highlightTarget = region || name
 
-      const geo = this.rawFeatures.get(this._toGeoName(name))
+    if (highlightTarget) {
+      this._setBorderOpacity(highlightTarget, 1)
+      this._setCountryElevation(highlightTarget, true)
+
+      // Se for uma região, destaca também o país pai
+      const parentCode = this._regionToCountry.get(this._toGeoName(highlightTarget))
+      if (parentCode && parentCode !== highlightTarget) {
+        this._setBorderOpacity(parentCode, 0.6) // Destaque suave para o país inteiro
+      }
+
+      const geoCode = this._toGeoName(highlightTarget)
+      const geo = this.rawFeatures.get(geoCode)
+      
       if (geo && this._selectedFillCtx) {
-        const pinnedInfo = this.pinnedMap.get(name)
+        const pinnedInfo = this.pinnedMap.get(highlightTarget)
         const isLocked = pinnedInfo?.locked ?? false
 
         if (this._fillAnim.selectedOpacity < 0.05) {
           drawCountryFill(this._selectedFillCtx, geo, isLocked)
-
           this._selectedFillTexture.needsUpdate = true
           this._fillAnim.selectedTarget = FILL_MAX_OPACITY
           this._pendingSelectedFill = null
@@ -482,7 +525,6 @@ export default class ThreeGlobe {
         }
       }
     } else {
-      if (prev) this._setCountryElevation(prev, false)
       this._pendingSelectedFill = null
       this._fillAnim.selectedTarget = 0
     }
@@ -623,30 +665,32 @@ export default class ThreeGlobe {
     }
 
     if (this.hoveredCountry && this.hoveredCountry !== this._selectedCountry) {
-      if (this._voteMode) {
-        const pinnedInfo = this.pinnedMap.get(this.hoveredCountry)
-        const geoCode = this._toGeoName(this.hoveredCountry)
-        const countryInfo = this.countryCodeMap.get(geoCode)
-        const clickName = pinnedInfo?.countryName ?? countryInfo?.name ?? this.hoveredCountry
-        this.onCountryClick?.(
-          clickName,
-          pinnedInfo?.locked ?? countryInfo?.locked ?? false,
-          pinnedInfo?.continent ?? countryInfo?.continent ?? null,
-          this._lastPointerLatLng.lat,
-          this._lastPointerLatLng.lng,
-        )
-      } else {
-        const pinnedInfo = this.pinnedMap.get(this.hoveredCountry)
-        if (pinnedInfo && this.onCountryClick) {
-          this.onCountryClick(
-            this.hoveredCountry,
-            !!pinnedInfo.locked,
-            pinnedInfo.continent,
-            this._lastPointerLatLng.lat,
-            this._lastPointerLatLng.lng,
-          )
-        }
-      }
+      const geoCode = this._toGeoName(this.hoveredCountry)
+      const pinnedInfo = this.pinnedMap.get(this.hoveredCountry)
+      const countryInfo = this.countryCodeMap.get(geoCode)
+      const parentCode = this._regionToCountry.get(geoCode)
+      const parentInfo = parentCode ? this.countryCodeMap.get(parentCode) : null
+
+      const isMarker = this._hoveredSource === 'marker'
+      const clickName = isMarker 
+        ? this.hoveredCountry 
+        : (this._regionNames.get(geoCode) ?? pinnedInfo?.countryName ?? countryInfo?.name ?? parentInfo?.name ?? this.hoveredCountry)
+      
+      const clickLat = pinnedInfo?.lat ?? this._lastPointerLatLng.lat
+      const clickLng = pinnedInfo?.lng ?? this._lastPointerLatLng.lng
+
+      const actualCountry = pinnedInfo?.countryName ?? parentInfo?.name ?? countryInfo?.name ?? clickName
+      
+      this.onCountryClick?.(
+        clickName,
+        pinnedInfo?.locked ?? countryInfo?.locked ?? false,
+        pinnedInfo?.continent ?? countryInfo?.continent ?? parentInfo?.continent ?? 'SA',
+        clickLat,
+        clickLng,
+        geoCode,
+        this._regionNames.get(geoCode),
+        actualCountry
+      )
     } else {
       this.onPointerMissed?.()
     }
@@ -848,7 +892,11 @@ export default class ThreeGlobe {
       if (info.name === name) return code
     }
 
-    // Special handling for Brazil states if needed (already covered by countryCodeMap)
+    // NEW: Check in region names (e.g., Brazil states)
+    for (const [code, regName] of this._regionNames) {
+      if (regName === name) return code
+    }
+
     return name
   }
 
@@ -992,10 +1040,13 @@ export default class ThreeGlobe {
 
       this.hoveredCountry = name
 
+      const parentCode = this._regionToCountry.get(geoCode)
+      const parentInfo = parentCode ? this.countryCodeMap.get(parentCode) : null
+
       const displayName =
         source === 'marker'
-          ? (pinnedInfo?.countryName ?? countryInfo?.name ?? name)
-          : (countryInfo?.name ?? name)
+          ? (pinnedInfo?.countryName ?? countryInfo?.name ?? parentInfo?.name ?? name)
+          : (countryInfo?.name ?? parentInfo?.name ?? name)
 
       this.onCountryHover?.(
         displayName,

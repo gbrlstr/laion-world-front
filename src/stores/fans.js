@@ -34,7 +34,7 @@ export const useFansStore = defineStore("fans", {
             }
         },
 
-        async registerFan(email, region, photoFile, lat, lng) {
+        async registerFan(email, region, photoFile, lat, lng, country) {
             this.loading = true;
             this.error = null;
             const formData = new FormData();
@@ -42,6 +42,7 @@ export const useFansStore = defineStore("fans", {
             formData.append("region", region);
             formData.append("latitude", lat);
             formData.append("longitude", lng);
+            formData.append("country", country);
             formData.append("photo", photoFile);
 
             try {

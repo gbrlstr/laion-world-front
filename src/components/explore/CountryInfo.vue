@@ -73,16 +73,22 @@ async function submitFanForm() {
     if (!fanEmail.value || !fanPhoto.value) return;
     const success = await fansStore.registerFan(
         fanEmail.value,
-        activeCountry.value,
+        globeStore.selectedRegion || activeCountry.value,
         fanPhoto.value,
         globeStore.selectedLat,
-        globeStore.selectedLng
+        globeStore.selectedLng,
+        globeStore.selectedActualCountry || activeCountry.value
     );
     if (success) {
         fanFormSuccess.value = true;
         fanEmail.value = "";
         fanPhoto.value = null;
         showFanForm.value = false;
+        
+        // Atualiza os marcadores no globo e a lista lateral
+        dataStore.loadFanMarkers();
+        fansStore.fetchFans(activeCity.value?.countryName || activeCountry.value);
+
         setTimeout(() => {
             fanFormSuccess.value = false;
         }, 5000);
@@ -176,11 +182,17 @@ watch(
 
 watch(activeTab, async (newTab) => {
     if (newTab === 'fans') {
-        fansStore.fetchFans(activeCity.value?.countryName || activeCountry.value);
+        fansStore.fetchFans(activeCountry.value);
     }
     if (!isMobile.value || !showDetails.value) return;
     await nextTick();
     playReveal({ excludePersistent: true });
+});
+
+watch(() => activeCountry.value, (newCountry) => {
+    if (activeTab.value === 'fans' && newCountry) {
+        fansStore.fetchFans(newCountry);
+    }
 });
 
 watch(
@@ -371,6 +383,9 @@ function trackFlight() {
 
                         <div v-if="showFanForm"
                             class="bg-marine-700 p-4 rounded flex flex-col gap-4 border border-marine-500">
+                            <p v-if="globeStore.selectedRegionName || globeStore.selectedRegion" class="body-xs text-yellow-400 font-bold uppercase">
+                                Local detectado: {{ globeStore.selectedRegionName || globeStore.selectedRegion }}
+                            </p>
                             <input v-model="fanEmail" type="email" placeholder="Seu e-mail"
                                 class="bg-marine-800 border border-marine-500 p-2 rounded body-sm text-white focus:outline-none focus:border-yellow-400" />
                             <input type="file" @change="onFileChange" accept="image/*"

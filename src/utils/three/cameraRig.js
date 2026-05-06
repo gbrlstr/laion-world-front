@@ -478,14 +478,21 @@ export default class CameraRig {
 
         if (this._focusTime >= CAMERA_DURATION) {
             this._focusTransitioning = false;
+            this._focusLocked = false;
+            this._currentSpeed = 0;
+
+            if (this.controls) {
+                if (this._focusReturning) {
+                    this.controls.target.set(0, 0, 0);
+                } else {
+                    this.controls.target.copy(this._focusLookAt);
+                }
+                this._resetControlsVelocity();
+                this.controls.enabled = true;
+            }
 
             if (this._focusReturning) {
                 this._focusReturning = false;
-                this._focusLocked = false;
-                this._currentSpeed = 0;
-                if (this.controls) this.controls.target.set(0, 0, 0);
-                this._resetControlsVelocity();
-                this.controls.enabled = true;
             }
         }
     }

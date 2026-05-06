@@ -23,25 +23,29 @@ export const useDataStore = defineStore("data", () => {
     }, { immediate: true });
 
     const pinnedCities = computed(() => {
-        return approvedFans.value.map(fan => ({
-            id: fan.id,
-            name: fan.region, 
-            displayName: fan.region,
-            countryName: fan.region,
-            countryCode: "BR", 
-            lat: fan.latitude,
-            lng: fan.longitude,
-            continent: "SA", 
-            laion: true,
-            photo: fan.photoFilename,
-            locked: false
-        }));
+        return approvedFans.value.map(fan => {
+            const normalizedCountry = fan.country?.toLowerCase() === 'brasil' ? 'brazil' : fan.country;
+            const countryData = worldStore.searchableCountries.find(c => c.name.toLowerCase() === (normalizedCountry?.toLowerCase() || fan.region?.toLowerCase()));
+            return {
+                id: fan.id,
+                name: fan.region || fan.country,
+                displayName: fan.region || fan.country,
+                countryName: fan.country || fan.region,
+                countryCode: countryData?.code || "BR",
+                lat: fan.latitude,
+                lng: fan.longitude,
+                continent: countryData?.continent || "SAM",
+                laion: true,
+                photo: fan.photoFilename,
+                locked: false
+            };
+        });
     });
     const continentOrder = computed(() => {
         const order = {};
         pinnedCities.value.forEach(c => {
-            if (!order["SA"]) order["SA"] = []; // Agrupando tudo em SA por enquanto ou por continente real
-            order["SA"].push(c.name);
+            if (!order["SAM"]) order["SAM"] = []; // Agrupando tudo em SAM por enquanto ou por continente real
+            order["SAM"].push(c.name);
         });
         return order;
     });
@@ -54,12 +58,12 @@ export const useDataStore = defineStore("data", () => {
             countryName: c.countryName,
             countryCode: c.countryCode,
             locked: c.locked,
-            continent: "SA"
+            continent: "SAM"
         }));
     });
 
     const continentLabels = computed(() => ({
-        "SA": "South America",
+        "SAM": "South America",
         "NA": "North America",
         "EU": "Europe",
         "AF": "Africa",

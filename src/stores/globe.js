@@ -14,6 +14,9 @@ export const useGlobeStore = defineStore("globe", {
         hoveredContinent: null,
 
         selectedCountry: null,
+        selectedRegion: null,
+        selectedRegionName: null,
+        selectedActualCountry: null,
         selectedContinent: null,
         selectedLocked: false,
         selectedLat: null,
@@ -57,8 +60,11 @@ export const useGlobeStore = defineStore("globe", {
             this.hoveredContinent = null;
         },
 
-        selectCountry(name, locked, continent, lat = null, lng = null) {
+        selectCountry(name, locked, continent, lat = null, lng = null, geoCode = null, regionName = null, actualCountry = null) {
             this.selectedCountry = name;
+            this.selectedRegion = geoCode;
+            this.selectedRegionName = regionName;
+            this.selectedActualCountry = actualCountry;
             this.selectedLocked = locked;
             this.selectedContinent = continent;
             this.selectedLat = lat;
@@ -67,6 +73,9 @@ export const useGlobeStore = defineStore("globe", {
 
         clearSelection() {
             this.selectedCountry = null;
+            this.selectedRegion = null;
+            this.selectedRegionName = null;
+            this.selectedActualCountry = null;
             this.selectedLocked = false;
             this.selectedContinent = null;
             this.selectedLat = null;

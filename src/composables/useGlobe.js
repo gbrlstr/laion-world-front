@@ -70,7 +70,7 @@ export function useGlobe() {
     if (continent) achievementsStore.visit('continent-hopper', continent)
   }
 
-  globe.onCountryClick = (name, locked, continent, lat, lng) => {
+  globe.onCountryClick = (name, locked, continent, lat, lng, geoCode, regionName, actualCountry) => {
     const now = Date.now()
     const isDoubleClick = name === lastClickName && now - lastClickTime < DOUBLE_CLICK_MS
     lastClickName = name
@@ -88,12 +88,12 @@ export function useGlobe() {
     }
 
     if (GLOBE_PAGES.includes(activePage)) {
-      _pendingCountryOnExplore = { name, locked, continent, lat, lng }
+      _pendingCountryOnExplore = { name, locked, continent, lat, lng, geoCode, regionName, actualCountry }
       globalStore.setPage('explore')
       return
     }
 
-    globeStore.selectCountry(name, locked, continent, lat, lng)
+    globeStore.selectCountry(name, locked, continent, lat, lng, geoCode, regionName, actualCountry)
 
     if (
       isDoubleClick &&
@@ -127,16 +127,6 @@ export function useGlobe() {
       if (loaded) globe.startSetup(dataStore)
     },
     { immediate: true },
-  )
-
-  watch(
-    () => globeStore.selectedCountry,
-    (name) => globe.setSelectedCountry(name, globalStore.activePage),
-  )
-
-  watch(
-    () => globeStore.showLocked,
-    (show) => globe.setShowLocked(show),
   )
 
   watch(
@@ -219,7 +209,22 @@ export function useGlobe() {
         globe.updateMarkers(dataStore)
       }
     },
-    { deep: true },
+    { deep: true, immediate: true },
+  )
+
+  watch(
+    [() => globeStore.selectedCountry, () => globeStore.selectedRegion],
+    ([name, region]) => {
+      if (globe) {
+        globe.setSelectedCountry(name, globalStore.activePage, region);
+      }
+    },
+    { immediate: true }
+  )
+
+  watch(
+    () => globeStore.showLocked,
+    (show) => globe.setShowLocked(show),
   )
 
   return { globe }

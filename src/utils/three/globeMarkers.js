@@ -307,7 +307,8 @@ export default class GlobeMarkers {
 
     this._proximityOffsets.clear()
     for (let i = 0; i < n; i++) {
-      this._proximityOffsets.set(cities[i].name, {
+      const key = cities[i].id || cities[i].name
+      this._proximityOffsets.set(key, {
         lat: latOff[i],
         lng: lngOff[i],
       })
@@ -352,6 +353,7 @@ export default class GlobeMarkers {
       mesh.renderOrder = isLaion ? 99 : 10
       mesh.scale.setScalar(0)
       mesh.userData.countryName = country.name
+      mesh.userData.markerId = country.id || country.name
       this.markersGroup.add(mesh)
 
       let hoverMesh = null
@@ -370,7 +372,8 @@ export default class GlobeMarkers {
         this.markersGroup.add(hoverMesh)
       }
 
-      const _off = this._proximityOffsets.get(country.name)
+      const markerId = country.id || country.name
+      const _off = this._proximityOffsets.get(markerId)
       this._markers.push({
         mesh,
         hoverMesh,
