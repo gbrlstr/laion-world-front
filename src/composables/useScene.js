@@ -1,7 +1,7 @@
 import { nextTick, onMounted, onUnmounted, ref, watch } from "vue";
 import { useRoute } from "vue-router";
 
-import ThreeEngine from "../utils/three/ThreeEngine";
+import ThreeEngine from "../utils/three/threeEngine";
 import ThreePlayers from "../utils/three/players";
 
 import { useGlobalStore } from "../stores/global";

@@ -18070,7 +18070,7 @@ header[data-v-550866ee] {
 }
 
 .landing-fade-enter-active[data-v-ab5218b6],.landing-fade-leave-active[data-v-ab5218b6] {
-    transition: opacity .6s ease
+    transition:opacity .6s ease
 }
 
 .landing-fade-enter-from[data-v-ab5218b6],.landing-fade-leave-to[data-v-ab5218b6] {
@@ -18178,11 +18178,11 @@ header[data-v-550866ee] {
 }
 
 .modal-enter-active,.modal-leave-active {
-    transition: opacity .25s ease,backdrop-filter .25s ease
+    transition:opacity .25s ease,backdrop-filter .25s ease
 }
 
 .modal-enter-active .modal-content,.modal-leave-active .modal-content {
-    transition: opacity .25s ease,transform .25s ease
+    transition:opacity .25s ease,transform .25s ease
 }
 
 .modal-enter-from,.modal-leave-to {
@@ -18210,7 +18210,7 @@ header[data-v-550866ee] {
 }
 
 .toast-enter-active[data-v-1ac153ab],.toast-leave-active[data-v-1ac153ab] {
-    transition: opacity .25s ease,transform .25s ease
+    transition:opacity .25s ease,transform .25s ease
 }
 
 .toast-enter-from[data-v-1ac153ab],.toast-leave-to[data-v-1ac153ab] {
@@ -18243,7 +18243,7 @@ header[data-v-550866ee] {
 
 .grid[data-v-0ceb49bd] {
     position: relative;
-    isolation: isolate;
+    isolation:isolate;
     display: grid;
     grid-template-columns: repeat(var(--cols),var(--cell-x));
     grid-template-rows: repeat(var(--rows),var(--cell-y));
@@ -18275,7 +18275,7 @@ header[data-v-550866ee] {
     inset: 0;
     background-image: repeating-linear-gradient(135deg,transparent 0,transparent 5px,var(--color-marine-500) 5px,var(--color-marine-500) 6px);
     opacity: 0;
-    transition: opacity .5s ease-in-out;
+    transition:opacity .5s ease-in-out;
     pointer-events: none
 }
 
@@ -18449,7 +18449,7 @@ header[data-v-550866ee] {
 .swiper-css-mode.swiper-centered.swiper-horizontal>.swiper-wrapper>.swiper-slide:first-child {
     margin-inline-start:var(--swiper-centered-offset-before)}
 
-.swiper-css-mode.swiper-centered.swiper-horizontal>.swiper-wrapper: before {
+.swiper-css-mode.swiper-centered.swiper-horizontal>.swiper-wrapper:before {
     height:100%;
     min-height: 1px;
     width: var(--swiper-centered-offset-after)
@@ -18458,7 +18458,7 @@ header[data-v-550866ee] {
 .swiper-css-mode.swiper-centered.swiper-vertical>.swiper-wrapper>.swiper-slide:first-child {
     margin-block-start:var(--swiper-centered-offset-before)}
 
-.swiper-css-mode.swiper-centered.swiper-vertical>.swiper-wrapper: before {
+.swiper-css-mode.swiper-centered.swiper-vertical>.swiper-wrapper:before {
     width:100%;
     min-width: 1px;
     height: var(--swiper-centered-offset-after)

@@ -66,7 +66,7 @@ router.beforeEach((to) => {
       global.mode = "playing";
       return true;
     } else {
-      global.pendingRoute = to.name;
+      global.pendingRoute = to.name as any;
       return { name: "landing" };
     }
   } else if (to.name === "landing" && global.mode === "playing") {
